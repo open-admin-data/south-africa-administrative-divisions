@@ -28,7 +28,11 @@
       "lon": "26.591"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/eastern-cape-za2/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   },
   {
     "id": "ZA4",
@@ -59,7 +63,11 @@
       "lon": "26.628"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/free-state-za4/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   },
   {
     "id": "ZA7",
@@ -90,7 +98,11 @@
       "lon": "28.012"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/gauteng-za7/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   },
   {
     "id": "ZA5",
@@ -121,7 +133,11 @@
       "lon": "30.461"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/kwazulu-natal-za5/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   },
   {
     "id": "ZA9",
@@ -152,7 +168,11 @@
       "lon": "29.342"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/limpopo-za9/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   },
   {
     "id": "ZA8",
@@ -183,7 +203,11 @@
       "lon": "30.147"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/mpumalanga-za8/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   },
   {
     "id": "ZA6",
@@ -214,7 +238,11 @@
       "lon": "25.237"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/north-west-za6/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   },
   {
     "id": "ZA3",
@@ -245,7 +273,11 @@
       "lon": "22.021"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/nothern-cape-za3/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   },
   {
     "id": "ZA1",
@@ -276,6 +308,10 @@
       "lon": "22.226"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/za/provinces/western-cape-za1/",
+      "api": "https://openadmindata.org/api/za/"
+    }
   }
 ]

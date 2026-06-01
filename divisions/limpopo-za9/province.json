@@ -27,5 +27,9 @@
     "lon": "29.342"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/za/provinces/limpopo-za9/",
+    "api": "https://openadmindata.org/api/za/"
+  }
 }

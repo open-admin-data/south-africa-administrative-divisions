@@ -1,275 +1,276 @@
-id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.province,children_count.district,children_count.municipality,children_count.ward,zip_codes,geo.lat,geo.lon
-ZA1,1,Province,Province,WC,Western Cape,western-cape-za1,ZA1,,,,,,6,25,402,,-32.632,22.226
-ZA101,2,District,District,DC1,West Coast,west-coast-za101,ZA101,,ZA1,WC,Western Cape,,,5,47,,-32.059,18.882
-ZA1011,3,Municipality,Municipality,WC011,Matzikama,matzikama-za1011,ZA1011,,ZA101,DC1,West Coast,,,,8,,-31.218,18.382
-ZA1012,3,Municipality,Municipality,WC012,Cederberg,cederberg-za1012,ZA1012,,ZA101,DC1,West Coast,,,,6,,-32.361,18.876
-ZA1013,3,Municipality,Municipality,WC013,Bergrivier,bergrivier-za1013,ZA1013,,ZA101,DC1,West Coast,,,,7,,-32.811,18.585
-ZA1014,3,Municipality,Municipality,WC014,Saldanha Bay,saldanha-bay-za1014,ZA1014,,ZA101,DC1,West Coast,,,,14,,-33.011,18.273
-ZA1015,3,Municipality,Municipality,WC015,Swartland,swartland-za1015,ZA1015,,ZA101,DC1,West Coast,,,,12,,-33.294,18.599
-ZA102,2,District,District,DC2,Cape Winelands,cape-winelands-za102,ZA102,,ZA1,WC,Western Cape,,,5,100,,-33.151,19.616
-ZA1022,3,Municipality,Municipality,WC022,Witzenberg,witzenberg-za1022,ZA1022,,ZA102,DC2,Cape Winelands,,,,12,,-32.904,19.77
-ZA1023,3,Municipality,Municipality,WC023,Drakenstein,drakenstein-za1023,ZA1023,,ZA102,DC2,Cape Winelands,,,,33,,-33.504,19.023
-ZA1024,3,Municipality,Municipality,WC024,Stellenbosch,stellenbosch-za1024,ZA1024,,ZA102,DC2,Cape Winelands,,,,22,,-33.928,18.977
-ZA1025,3,Municipality,Municipality,WC025,Breede Valley,breede-valley-za1025,ZA1025,,ZA102,DC2,Cape Winelands,,,,21,,-33.584,19.511
-ZA1026,3,Municipality,Municipality,WC026,Langeberg,langeberg-za1026,ZA1026,,ZA102,DC2,Cape Winelands,,,,12,,-33.791,20.082
-ZA103,2,District,District,DC3,Overberg,overberg-za103,ZA103,,ZA1,WC,Western Cape,,,4,39,,-34.228,19.773
-ZA1031,3,Municipality,Municipality,WC031,Theewaterskloof,theewaterskloof-za1031,ZA1031,,ZA103,DC3,Overberg,,,,14,,-34.154,19.48
-ZA1032,3,Municipality,Municipality,WC032,Overstrand,overstrand-za1032,ZA1032,,ZA103,DC3,Overberg,,,,13,,-34.496,19.531
-ZA1033,3,Municipality,Municipality,WC033,Cape Agulhas,cape-agulhas-za1033,ZA1033,,ZA103,DC3,Overberg,,,,6,,-34.519,20.062
-ZA1034,3,Municipality,Municipality,WC034,Swellendam,swellendam-za1034,ZA1034,,ZA103,DC3,Overberg,,,,6,,-34.037,20.497
-ZA104,2,District,District,DC4,Eden,eden-za104,ZA104,,ZA1,WC,Western Cape,,,7,85,,-33.877,22.313
-ZA1041,3,Municipality,Municipality,WC041,Kannaland,kannaland-za1041,ZA1041,,ZA104,DC4,Eden,,,,4,,-33.619,21.228
-ZA1042,3,Municipality,Municipality,WC042,Hessequa,hessequa-za1042,ZA1042,,ZA104,DC4,Eden,,,,9,,-34.118,21.179
-ZA1043,3,Municipality,Municipality,WC043,Mossel Bay,mossel-bay-za1043,ZA1043,,ZA104,DC4,Eden,,,,14,,-34.096,21.947
-ZA1044,3,Municipality,Municipality,WC044,George,george-za1044,ZA1044,,ZA104,DC4,Eden,,,,27,,-33.724,22.892
-ZA1045,3,Municipality,Municipality,WC045,Oudtshoorn,oudtshoorn-za1045,ZA1045,,ZA104,DC4,Eden,,,,13,,-33.598,22.334
-ZA1047,3,Municipality,Municipality,WC047,Bitou,bitou-za1047,ZA1047,,ZA104,DC4,Eden,,,,7,,-33.947,23.432
-ZA1048,3,Municipality,Municipality,WC048,Knysna,knysna-za1048,ZA1048,,ZA104,DC4,Eden,,,,11,,-33.947,22.976
-ZA105,2,District,District,DC5,Central Karoo,central-karoo-za105,ZA105,,ZA1,WC,Western Cape,,,3,15,,-32.556,22.224
-ZA1051,3,Municipality,Municipality,WC051,Laingsburg,laingsburg-za1051,ZA1051,,ZA105,DC5,Central Karoo,,,,4,,-33.016,20.937
-ZA1052,3,Municipality,Municipality,WC052,Prince Albert,prince-albert-za1052,ZA1052,,ZA105,DC5,Central Karoo,,,,4,,-32.993,22.122
-ZA1053,3,Municipality,Municipality,WC053,Beaufort West,beaufort-west-za1053,ZA1053,,ZA105,DC5,Central Karoo,,,,7,,-32.307,22.609
-ZA191,2,District,District,CPT,City of Cape Town,city-of-cape-town-za191,ZA191,,ZA1,WC,Western Cape,,,1,116,,-33.915,18.583
-ZA1910,3,Municipality,Municipality,CPT,City of Cape Town,city-of-cape-town-za1910,ZA1910,,ZA191,CPT,City of Cape Town,,,,116,,-33.915,18.583
-ZA2,1,Province,Province,EC,Eastern Cape,eastern-cape-za2,ZA2,,,,,,8,33,705,,-32.108,26.591
-ZA210,2,District,District,DC10,Cacadu,cacadu-za210,ZA210,,ZA2,EC,Eastern Cape,,,7,73,,-32.951,24.655
-ZA2101,3,Municipality,Municipality,EC101,Dr Beyers Naude,dr-beyers-naude-za2101,ZA2101,,ZA210,DC10,Cacadu,,,,14,,-32.733,23.884
-ZA2102,3,Municipality,Municipality,EC102,Blue Crane Route,blue-crane-route-za2102,ZA2102,,ZA210,DC10,Cacadu,,,,6,,-32.774,25.488
-ZA2104,3,Municipality,Municipality,EC104,Makana,makana-za2104,ZA2104,,ZA210,DC10,Cacadu,,,,14,,-33.252,26.512
-ZA2105,3,Municipality,Municipality,EC105,Ndlambe,ndlambe-za2105,ZA2105,,ZA210,DC10,Cacadu,,,,10,,-33.51,26.852
-ZA2106,3,Municipality,Municipality,EC106,Sundays River Valley,sundays-river-valley-za2106,ZA2106,,ZA210,DC10,Cacadu,,,,8,,-33.543,25.521
-ZA2108,3,Municipality,Municipality,EC108,Kouga,kouga-za2108,ZA2108,,ZA210,DC10,Cacadu,,,,15,,-33.912,24.85
-ZA2109,3,Municipality,Municipality,EC109,Kou-Kamma,kou-kamma-za2109,ZA2109,,ZA210,DC10,Cacadu,,,,6,,-33.851,24.148
-ZA212,2,District,District,DC12,Amathole,amathole-za212,ZA212,,ZA2,EC,Eastern Cape,,,6,120,,-32.641,27.237
-ZA2121,3,Municipality,Municipality,EC121,Mbhashe,mbhashe-za2121,ZA2121,,ZA212,DC12,Amathole,,,,32,,-32.118,28.642
-ZA2122,3,Municipality,Municipality,EC122,Mnquma,mnquma-za2122,ZA2122,,ZA212,DC12,Amathole,,,,31,,-32.353,28.068
-ZA2123,3,Municipality,Municipality,EC123,Great Kei,great-kei-za2123,ZA2123,,ZA212,DC12,Amathole,,,,7,,-32.682,28.053
-ZA2124,3,Municipality,Municipality,EC124,Amahlathi,amahlathi-za2124,ZA2124,,ZA212,DC12,Amathole,,,,15,,-32.516,27.389
-ZA2126,3,Municipality,Municipality,EC126,Ngqushwa,ngqushwa-za2126,ZA2126,,ZA212,DC12,Amathole,,,,12,,-33.193,27.182
-ZA2129,3,Municipality,Municipality,EC129,Raymond Mhlaba,raymond-mhlaba-za2129,ZA2129,,ZA212,DC12,Amathole,,,,23,,-32.698,26.553
-ZA213,2,District,District,DC13,Chris Hani,chris-hani-za213,ZA213,,ZA2,EC,Eastern Cape,,,6,110,,-31.861,26.563
-ZA2131,3,Municipality,Municipality,EC131,Inxuba Yethemba,inxuba-yethemba-za2131,ZA2131,,ZA213,DC13,Chris Hani,,,,9,,-31.864,25.271
-ZA2135,3,Municipality,Municipality,EC135,Intsika Yethu,intsika-yethu-za2135,ZA2135,,ZA213,DC13,Chris Hani,,,,21,,-31.992,27.67
-ZA2136,3,Municipality,Municipality,EC136,Emalahleni,emalahleni-za2136,ZA2136,,ZA213,DC13,Chris Hani,,,,17,,-31.586,27.151
-ZA2137,3,Municipality,Municipality,EC137,Engcobo,engcobo-za2137,ZA2137,,ZA213,DC13,Chris Hani,,,,20,,-31.707,28.064
-ZA2138,3,Municipality,Municipality,EC138,Sakhisizwe,sakhisizwe-za2138,ZA2138,,ZA213,DC13,Chris Hani,,,,9,,-31.468,27.784
-ZA2139,3,Municipality,Municipality,EC139,Enoch Mgijima,enoch-mgijima-za2139,ZA2139,,ZA213,DC13,Chris Hani,,,,34,,-31.805,26.271
-ZA214,2,District,District,DC14,Joe Gqabi,joe-gqabi-za214,ZA214,,ZA2,EC,Eastern Cape,,,3,45,,-30.899,27.08
-ZA2141,3,Municipality,Municipality,EC141,Elundini,elundini-za2141,ZA2141,,ZA214,DC14,Joe Gqabi,,,,17,,-30.927,28.344
-ZA2142,3,Municipality,Municipality,EC142,Senqu,senqu-za2142,ZA2142,,ZA214,DC14,Joe Gqabi,,,,17,,-30.866,27.628
-ZA2145,3,Municipality,Municipality,EC145,Walter Sisulu,walter-sisulu-za2145,ZA2145,,ZA214,DC14,Joe Gqabi,,,,11,,-30.985,26.322
-ZA215,2,District,District,DC15,O.R.Tambo,ortambo-za215,ZA215,,ZA2,EC,Eastern Cape,,,5,146,,-31.416,29.15
-ZA2153,3,Municipality,Municipality,EC153,Ngquza Hill,ngquza-hill-za2153,ZA2153,,ZA215,DC15,O.R.Tambo,,,,32,,-31.221,29.624
-ZA2154,3,Municipality,Municipality,EC154,Port St Johns,port-st-johns-za2154,ZA2154,,ZA215,DC15,O.R.Tambo,,,,20,,-31.551,29.472
-ZA2155,3,Municipality,Municipality,EC155,Nyandeni,nyandeni-za2155,ZA2155,,ZA215,DC15,O.R.Tambo,,,,32,,-31.61,29.052
-ZA2156,3,Municipality,Municipality,EC156,Mhlontlo,mhlontlo-za2156,ZA2156,,ZA215,DC15,O.R.Tambo,,,,26,,-31.14,28.909
-ZA2157,3,Municipality,Municipality,EC157,King Sabata Dalindyebo,king-sabata-dalindyebo-za2157,ZA2157,,ZA215,DC15,O.R.Tambo,,,,36,,-31.751,28.614
-ZA244,2,District,District,DC44,Alfred Nzo,alfred-nzo-za244,ZA244,,ZA2,EC,Eastern Cape,,,4,101,,-30.65,28.942
-ZA2441,3,Municipality,Municipality,EC441,Matatiele,matatiele-za2441,ZA2441,,ZA244,DC44,Alfred Nzo,,,,26,,-30.349,28.78
-ZA2442,3,Municipality,Municipality,EC442,Umzimvubu,umzimvubu-za2442,ZA2442,,ZA244,DC44,Alfred Nzo,,,,27,,-30.825,28.922
-ZA2443,3,Municipality,Municipality,EC443,Mbizana,mbizana-za2443,ZA2443,,ZA244,DC44,Alfred Nzo,,,,31,,-30.947,29.847
-ZA2444,3,Municipality,Municipality,EC444,Ntabankulu,ntabankulu-za2444,ZA2444,,ZA244,DC44,Alfred Nzo,,,,17,,-30.997,29.28
-ZA292,2,District,District,BUF,Buffalo City,buffalo-city-za292,ZA292,,ZA2,EC,Eastern Cape,,,1,50,,-32.98,27.681
-ZA2920,3,Municipality,Municipality,BUF,Buffalo City,buffalo-city-za2920,ZA2920,,ZA292,BUF,Buffalo City,,,,50,,-32.98,27.681
-ZA293,2,District,District,NMA,Nelson Mandela Bay,nelson-mandela-bay-za293,ZA293,,ZA2,EC,Eastern Cape,,,1,60,,-33.802,25.475
-ZA2930,3,Municipality,Municipality,NMA,Nelson Mandela Bay,nelson-mandela-bay-za2930,ZA2930,,ZA293,NMA,Nelson Mandela Bay,,,,60,,-33.802,25.475
-ZA3,1,Province,Province,NC,Nothern Cape,nothern-cape-za3,ZA3,,,,,,5,26,204,,-28.855,22.021
-ZA306,2,District,District,DC6,Namakwa,namakwa-za306,ZA306,,ZA3,NC,Nothern Cape,,,6,30,,-30.489,19.942
-ZA3061,3,Municipality,Municipality,NC061,Richtersveld,richtersveld-za3061,ZA3061,,ZA306,DC6,Namakwa,,,,4,,-28.774,16.971
-ZA3062,3,Municipality,Municipality,NC062,Nama Khoi,nama-khoi-za3062,ZA3062,,ZA306,DC6,Namakwa,,,,9,,-29.391,18.102
-ZA3064,3,Municipality,Municipality,NC064,Kamiesberg,kamiesberg-za3064,ZA3064,,ZA306,DC6,Namakwa,,,,4,,-30.504,17.89
-ZA3065,3,Municipality,Municipality,NC065,Hantam,hantam-za3065,ZA3065,,ZA306,DC6,Namakwa,,,,5,,-31.136,19.663
-ZA3066,3,Municipality,Municipality,NC066,Karoo Hoogland,karoo-hoogland-za3066,ZA3066,,ZA306,DC6,Namakwa,,,,4,,-31.671,21.268
-ZA3067,3,Municipality,Municipality,NC067,Khâi-Ma,khi-ma-za3067,ZA3067,,ZA306,DC6,Namakwa,,,,4,,-29.495,19.267
-ZA307,2,District,District,DC7,Pixley ka Seme,pixley-ka-seme-za307,ZA307,,ZA3,NC,Nothern Cape,,,8,42,,-30.211,23.04
-ZA3071,3,Municipality,Municipality,NC071,Ubuntu,ubuntu-za3071,ZA3071,,ZA307,DC7,Pixley ka Seme,,,,4,,-31.402,23.141
-ZA3072,3,Municipality,Municipality,NC072,Umsobomvu,umsobomvu-za3072,ZA3072,,ZA307,DC7,Pixley ka Seme,,,,6,,-30.823,25.08
-ZA3073,3,Municipality,Municipality,NC073,Emthanjeni,emthanjeni-za3073,ZA3073,,ZA307,DC7,Pixley ka Seme,,,,8,,-30.692,23.762
-ZA3074,3,Municipality,Municipality,NC074,Kareeberg,kareeberg-za3074,ZA3074,,ZA307,DC7,Pixley ka Seme,,,,4,,-30.61,22.192
-ZA3075,3,Municipality,Municipality,NC075,Renosterberg,renosterberg-za3075,ZA3075,,ZA307,DC7,Pixley ka Seme,,,,4,,-30.285,24.407
-ZA3076,3,Municipality,Municipality,NC076,Thembelihle,thembelihle-za3076,ZA3076,,ZA307,DC7,Pixley ka Seme,,,,4,,-29.641,23.782
-ZA3077,3,Municipality,Municipality,NC077,Siyathemba,siyathemba-za3077,ZA3077,,ZA307,DC7,Pixley ka Seme,,,,5,,-29.592,22.52
-ZA3078,3,Municipality,Municipality,NC078,Siyancuma,siyancuma-za3078,ZA3078,,ZA307,DC7,Pixley ka Seme,,,,7,,-29.052,23.445
-ZA308,2,District,District,DC8,Z F Mgcawu,z-f-mgcawu-za308,ZA308,,ZA3,NC,Nothern Cape,,,5,41,,-27.398,21.335
-ZA3082,3,Municipality,Municipality,NC082,Kai Garib,kai-garib-za3082,ZA3082,,ZA308,DC8,Z F Mgcawu,,,,10,,-28.884,20.473
-ZA3084,3,Municipality,Municipality,NC084,Kheis,kheis-za3084,ZA3084,,ZA308,DC8,Z F Mgcawu,,,,4,,-29.213,21.583
-ZA3085,3,Municipality,Municipality,NC085,Tsantsabane,tsantsabane-za3085,ZA3085,,ZA308,DC8,Z F Mgcawu,,,,7,,-27.9,22.294
-ZA3086,3,Municipality,Municipality,NC086,Kgatelopele,kgatelopele-za3086,ZA3086,,ZA308,DC8,Z F Mgcawu,,,,4,,-28.233,23.64
-ZA3087,3,Municipality,Municipality,NC087,Dawid Kruiper,dawid-kruiper-za3087,ZA3087,,ZA308,DC8,Z F Mgcawu,,,,16,,-26.739,20.315
-ZA309,2,District,District,DC9,Frances Baard,frances-baard-za309,ZA309,,ZA3,NC,Nothern Cape,,,4,55,,-28.33,24.376
-ZA3091,3,Municipality,Municipality,NC091,Sol Plaatjie,sol-plaatjie-za3091,ZA3091,,ZA309,DC9,Frances Baard,,,,33,,-28.737,24.466
-ZA3092,3,Municipality,Municipality,NC092,Dikgatlong,dikgatlong-za3092,ZA3092,,ZA309,DC9,Frances Baard,,,,7,,-28.196,24.255
-ZA3093,3,Municipality,Municipality,NC093,Magareng,magareng-za3093,ZA3093,,ZA309,DC9,Frances Baard,,,,5,,-28.175,24.804
-ZA3094,3,Municipality,Municipality,NC094,Phokwane,phokwane-za3094,ZA3094,,ZA309,DC9,Frances Baard,,,,10,,-27.799,24.811
-ZA345,2,District,District,DC45,John Taolo Gaetsewe,john-taolo-gaetsewe-za345,ZA345,,ZA3,NC,Nothern Cape,,,3,36,,-26.986,22.995
-ZA3451,3,Municipality,Municipality,NC451,Joe Morolong,joe-morolong-za3451,ZA3451,,ZA345,DC45,John Taolo Gaetsewe,,,,15,,-26.768,22.672
-ZA3452,3,Municipality,Municipality,NC452,Ga-Segonyana,ga-segonyana-za3452,ZA3452,,ZA345,DC45,John Taolo Gaetsewe,,,,14,,-27.549,23.513
-ZA3453,3,Municipality,Municipality,NC453,Gamagara,gamagara-za3453,ZA3453,,ZA345,DC45,John Taolo Gaetsewe,,,,7,,-27.672,22.979
-ZA4,1,Province,Province,FS,Free State,free-state-za4,ZA4,,,,,,5,19,309,,-28.681,26.628
-ZA416,2,District,District,DC16,Xhariep,xhariep-za416,ZA416,,ZA4,FS,Free State,,,3,20,,-29.761,25.581
-ZA4161,3,Municipality,Municipality,FS161,Letsemeng,letsemeng-za4161,ZA4161,,ZA416,DC16,Xhariep,,,,6,,-29.431,25.001
-ZA4162,3,Municipality,Municipality,FS162,Kopanong,kopanong-za4162,ZA4162,,ZA416,DC16,Xhariep,,,,8,,-29.945,25.541
-ZA4163,3,Municipality,Municipality,FS163,Mohokare,mohokare-za4163,ZA4163,,ZA416,DC16,Xhariep,,,,6,,-30.129,26.741
-ZA418,2,District,District,DC18,Lejweleputswa,lejweleputswa-za418,ZA418,,ZA4,FS,Free State,,,5,70,,-28.099,26.243
-ZA4181,3,Municipality,Municipality,FS181,Masilonyana,masilonyana-za4181,ZA4181,,ZA418,DC18,Lejweleputswa,,,,10,,-28.627,26.59
-ZA4182,3,Municipality,Municipality,FS182,Tokologo,tokologo-za4182,ZA4182,,ZA418,DC18,Lejweleputswa,,,,4,,-28.375,25.327
-ZA4183,3,Municipality,Municipality,FS183,Tswelopele,tswelopele-za4183,ZA4183,,ZA418,DC18,Lejweleputswa,,,,8,,-28.077,25.974
-ZA4184,3,Municipality,Municipality,FS184,Matjhabeng,matjhabeng-za4184,ZA4184,,ZA418,DC18,Lejweleputswa,,,,36,,-28.048,26.968
-ZA4185,3,Municipality,Municipality,FS185,Nala,nala-za4185,ZA4185,,ZA418,DC18,Lejweleputswa,,,,12,,-27.601,26.468
-ZA419,2,District,District,DC19,Thabo Mofutsanyane,thabo-mofutsanyane-za419,ZA419,,ZA4,FS,Free State,,,6,98,,-28.289,28.378
-ZA4191,3,Municipality,Municipality,FS191,Setsoto,setsoto-za4191,ZA4191,,ZA419,DC19,Thabo Mofutsanyane,,,,17,,-28.57,27.552
-ZA4192,3,Municipality,Municipality,FS192,Dihlabeng,dihlabeng-za4192,ZA4192,,ZA419,DC19,Thabo Mofutsanyane,,,,20,,-28.371,28.249
-ZA4193,3,Municipality,Municipality,FS193,Nketoana,nketoana-za4193,ZA4193,,ZA419,DC19,Thabo Mofutsanyane,,,,9,,-27.865,28.325
-ZA4194,3,Municipality,Municipality,FS194,Maluti a Phofung,maluti-a-phofung-za4194,ZA4194,,ZA419,DC19,Thabo Mofutsanyane,,,,35,,-28.374,29.007
-ZA4195,3,Municipality,Municipality,FS195,Phumelela,phumelela-za4195,ZA4195,,ZA419,DC19,Thabo Mofutsanyane,,,,8,,-27.635,29.223
-ZA4196,3,Municipality,Municipality,FS196,Mantsopa,mantsopa-za4196,ZA4196,,ZA419,DC19,Thabo Mofutsanyane,,,,9,,-29.15,27.289
-ZA420,2,District,District,DC20,Fezile Dabi,fezile-dabi-za420,ZA420,,ZA4,FS,Free State,,,4,71,,-27.475,27.778
-ZA4201,3,Municipality,Municipality,FS201,Moqhaka,moqhaka-za4201,ZA4201,,ZA420,DC20,Fezile Dabi,,,,23,,-27.568,27.205
-ZA4203,3,Municipality,Municipality,FS203,Ngwathe,ngwathe-za4203,ZA4203,,ZA420,DC20,Fezile Dabi,,,,18,,-27.282,27.808
-ZA4204,3,Municipality,Municipality,FS204,Metsimaholo,metsimaholo-za4204,ZA4204,,ZA420,DC20,Fezile Dabi,,,,21,,-26.928,28.031
-ZA4205,3,Municipality,Municipality,FS205,Mafube,mafube-za4205,ZA4205,,ZA420,DC20,Fezile Dabi,,,,9,,-27.281,28.6
-ZA494,2,District,District,MAN,Mangaung,mangaung-za494,ZA494,,ZA4,FS,Free State,,,1,50,,-29.382,26.464
-ZA4940,3,Municipality,Municipality,MAN,Mangaung,mangaung-za4940,ZA4940,,ZA494,MAN,Mangaung,,,,50,,-29.382,26.464
-ZA5,1,Province,Province,KZN,KwaZulu-Natal,kwazulu-natal-za5,ZA5,,,,,,11,44,870,,-28.943,30.461
-ZA521,2,District,District,DC21,Ugu,ugu-za521,ZA521,,ZA5,KZN,KwaZulu-Natal,,,4,85,,-30.583,30.264
-ZA5212,3,Municipality,Municipality,KZN212,Umdoni,umdoni-za5212,ZA5212,,ZA521,DC21,Ugu,,,,19,,-30.294,30.55
-ZA5213,3,Municipality,Municipality,KZN213,Umzumbe,umzumbe-za5213,ZA5213,,ZA521,DC21,Ugu,,,,20,,-30.486,30.353
-ZA5214,3,Municipality,Municipality,KZN214,uMuziwabantu,umuziwabantu-za5214,ZA5214,,ZA521,DC21,Ugu,,,,10,,-30.648,29.798
-ZA5216,3,Municipality,Municipality,KZN216,Ray Nkonyeni,ray-nkonyeni-za5216,ZA5216,,ZA521,DC21,Ugu,,,,36,,-30.81,30.201
-ZA522,2,District,District,DC22,Umgungundlovu,umgungundlovu-za522,ZA522,,ZA5,KZN,KwaZulu-Natal,,,7,88,,-29.53,30.057
-ZA5221,3,Municipality,Municipality,KZN221,uMshwathi,umshwathi-za5221,ZA5221,,ZA522,DC22,Umgungundlovu,,,,14,,-29.395,30.612
-ZA5222,3,Municipality,Municipality,KZN222,uMngeni,umngeni-za5222,ZA5222,,ZA522,DC22,Umgungundlovu,,,,12,,-29.443,30.066
-ZA5223,3,Municipality,Municipality,KZN223,Mpofana,mpofana-za5223,ZA5223,,ZA522,DC22,Umgungundlovu,,,,5,,-29.165,30.112
-ZA5224,3,Municipality,Municipality,KZN224,Impendle,impendle-za5224,ZA5224,,ZA522,DC22,Umgungundlovu,,,,4,,-29.572,29.788
-ZA5225,3,Municipality,Municipality,KZN225,The Msunduzi,the-msunduzi-za5225,ZA5225,,ZA522,DC22,Umgungundlovu,,,,39,,-29.674,30.273
-ZA5226,3,Municipality,Municipality,KZN226,Mkhambathini,mkhambathini-za5226,ZA5226,,ZA522,DC22,Umgungundlovu,,,,7,,-29.846,30.49
-ZA5227,3,Municipality,Municipality,KZN227,Richmond,richmond-za5227,ZA5227,,ZA522,DC22,Umgungundlovu,,,,7,,-29.918,30.291
-ZA523,2,District,District,DC23,Uthukela,uthukela-za523,ZA523,,ZA5,KZN,KwaZulu-Natal,,,3,74,,-28.737,29.586
-ZA5235,3,Municipality,Municipality,KZN235,Okhahlamba,okhahlamba-za5235,ZA5235,,ZA523,DC23,Uthukela,,,,15,,-28.761,29.337
-ZA5237,3,Municipality,Municipality,KZN237,Inkosi Langalibalele,inkosi-langalibalele-za5237,ZA5237,,ZA523,DC23,Uthukela,,,,23,,-28.996,29.796
-ZA5238,3,Municipality,Municipality,KZN238,Alfred Duma,alfred-duma-za5238,ZA5238,,ZA523,DC23,Uthukela,,,,36,,-28.446,29.9
-ZA524,2,District,District,DC24,Umzinyathi,umzinyathi-za524,ZA524,,ZA5,KZN,KwaZulu-Natal,,,4,56,,-28.614,30.518
-ZA5241,3,Municipality,Municipality,KZN241,Endumeni,endumeni-za5241,ZA5241,,ZA524,DC24,Umzinyathi,,,,7,,-28.185,30.26
-ZA5242,3,Municipality,Municipality,KZN242,Nqutu,nqutu-za5242,ZA5242,,ZA524,DC24,Umzinyathi,,,,17,,-28.298,30.742
-ZA5244,3,Municipality,Municipality,KZN244,Msinga,msinga-za5244,ZA5244,,ZA524,DC24,Umzinyathi,,,,18,,-28.604,30.424
-ZA5245,3,Municipality,Municipality,KZN245,Umvoti,umvoti-za5245,ZA5245,,ZA524,DC24,Umzinyathi,,,,14,,-29.006,30.653
-ZA525,2,District,District,DC25,Amajuba,amajuba-za525,ZA525,,ZA5,KZN,KwaZulu-Natal,,,3,53,,-27.741,30.166
-ZA5252,3,Municipality,Municipality,KZN252,Newcastle,newcastle-za5252,ZA5252,,ZA525,DC25,Amajuba,,,,34,,-27.696,29.873
-ZA5253,3,Municipality,Municipality,KZN253,Emadlangeni,emadlangeni-za5253,ZA5253,,ZA525,DC25,Amajuba,,,,6,,-27.638,30.305
-ZA5254,3,Municipality,Municipality,KZN254,Dannhauser,dannhauser-za5254,ZA5254,,ZA525,DC25,Amajuba,,,,13,,-28.002,30.067
-ZA526,2,District,District,DC26,Zululand,zululand-za526,ZA526,,ZA5,KZN,KwaZulu-Natal,,,5,90,,-27.898,31.294
-ZA5261,3,Municipality,Municipality,KZN261,eDumbe,edumbe-za5261,ZA5261,,ZA526,DC26,Zululand,,,,8,,-27.484,30.843
-ZA5262,3,Municipality,Municipality,KZN262,uPhongolo,uphongolo-za5262,ZA5262,,ZA526,DC26,Zululand,,,,15,,-27.54,31.708
-ZA5263,3,Municipality,Municipality,KZN263,Abaqulusi,abaqulusi-za5263,ZA5263,,ZA526,DC26,Zululand,,,,22,,-27.807,31.068
-ZA5265,3,Municipality,Municipality,KZN265,Nongoma,nongoma-za5265,ZA5265,,ZA526,DC26,Zululand,,,,21,,-27.906,31.745
-ZA5266,3,Municipality,Municipality,KZN266,Ulundi,ulundi-za5266,ZA5266,,ZA526,DC26,Zululand,,,,24,,-28.205,31.337
-ZA527,2,District,District,DC27,Umkhanyakude,umkhanyakude-za527,ZA527,,ZA5,KZN,KwaZulu-Natal,,,4,71,,-27.662,32.331
-ZA5271,3,Municipality,Municipality,KZN271,Umhlabuyalingana,umhlabuyalingana-za5271,ZA5271,,ZA527,DC27,Umkhanyakude,,,,18,,-27.327,32.516
-ZA5272,3,Municipality,Municipality,KZN272,Jozini,jozini-za5272,ZA5272,,ZA527,DC27,Umkhanyakude,,,,20,,-27.368,32.116
-ZA5275,3,Municipality,Municipality,KZN275,Mtubatuba,mtubatuba-za5275,ZA5275,,ZA527,DC27,Umkhanyakude,,,,20,,-28.281,32.277
-ZA5276,3,Municipality,Municipality,KZN276,Big Five Hlabisa,big-five-hlabisa-za5276,ZA5276,,ZA527,DC27,Umkhanyakude,,,,13,,-28.043,32.144
-ZA528,2,District,District,DC28,Uthungulu,uthungulu-za528,ZA528,,ZA5,KZN,KwaZulu-Natal,,,5,105,,-28.763,31.516
-ZA5281,3,Municipality,Municipality,KZN281,Mfolozi,mfolozi-za5281,ZA5281,,ZA528,DC28,Uthungulu,,,,17,,-28.554,32.131
-ZA5282,3,Municipality,Municipality,KZN282,uMhlathuze,umhlathuze-za5282,ZA5282,,ZA528,DC28,Uthungulu,,,,34,,-28.717,31.932
-ZA5284,3,Municipality,Municipality,KZN284,uMlalazi,umlalazi-za5284,ZA5284,,ZA528,DC28,Uthungulu,,,,27,,-28.936,31.407
-ZA5285,3,Municipality,Municipality,KZN285,Mthonjaneni,mthonjaneni-za5285,ZA5285,,ZA528,DC28,Uthungulu,,,,13,,-28.573,31.429
-ZA5286,3,Municipality,Municipality,KZN286,Nkandla,nkandla-za5286,ZA5286,,ZA528,DC28,Uthungulu,,,,14,,-28.647,30.965
-ZA529,2,District,District,DC29,iLembe,ilembe-za529,ZA529,,ZA5,KZN,KwaZulu-Natal,,,4,77,,-29.241,31.234
-ZA5291,3,Municipality,Municipality,KZN291,Mandeni,mandeni-za5291,ZA5291,,ZA529,DC29,iLembe,,,,18,,-29.12,31.474
-ZA5292,3,Municipality,Municipality,KZN292,KwaDukuza,kwadukuza-za5292,ZA5292,,ZA529,DC29,iLembe,,,,29,,-29.354,31.28
-ZA5293,3,Municipality,Municipality,KZN293,Ndwedwe,ndwedwe-za5293,ZA5293,,ZA529,DC29,iLembe,,,,19,,-29.402,31.027
-ZA5294,3,Municipality,Municipality,KZN294,Maphumulo,maphumulo-za5294,ZA5294,,ZA529,DC29,iLembe,,,,11,,-29.104,31.06
-ZA543,2,District,District,DC43,Sisonke,sisonke-za543,ZA543,,ZA5,KZN,KwaZulu-Natal,,,4,61,,-30.084,29.746
-ZA5433,3,Municipality,Municipality,KZN433,Greater Kokstad,greater-kokstad-za5433,ZA5433,,ZA543,DC43,Sisonke,,,,10,,-30.288,29.386
-ZA5434,3,Municipality,Municipality,KZN434,Ubuhlebezwe,ubuhlebezwe-za5434,ZA5434,,ZA543,DC43,Sisonke,,,,14,,-30.225,30.167
-ZA5435,3,Municipality,Municipality,KZN435,Umzimkhulu,umzimkhulu-za5435,ZA5435,,ZA543,DC43,Sisonke,,,,22,,-30.275,29.723
-ZA5436,3,Municipality,Municipality,KZN436,Dr Nkosazana Dlamini Zuma,dr-nkosazana-dlamini-zuma-za5436,ZA5436,,ZA543,DC43,Sisonke,,,,15,,-29.807,29.542
-ZA595,2,District,District,ETH,eThekwini,ethekwini-za595,ZA595,,ZA5,KZN,KwaZulu-Natal,,,1,110,,-29.885,30.838
-ZA5950,3,Municipality,Municipality,ETH,eThekwini,ethekwini-za5950,ZA5950,,ZA595,ETH,eThekwini,,,,110,,-29.885,30.838
-ZA6,1,Province,Province,NW,North West,north-west-za6,ZA6,,,,,,4,18,407,,-26.371,25.237
-ZA637,2,District,District,DC37,Bojanala,bojanala-za637,ZA637,,ZA6,NW,North West,,,5,154,,-25.43,27.195
-ZA6371,3,Municipality,Municipality,NW371,Moretele,moretele-za6371,ZA6371,,ZA637,DC37,Bojanala,,,,26,,-25.181,27.992
-ZA6372,3,Municipality,Municipality,NW372,Local Municipality of Madibeng,local-municipality-of-madibeng-za6372,ZA6372,,ZA637,DC37,Bojanala,,,,41,,-25.431,27.774
-ZA6373,3,Municipality,Municipality,NW373,Rustenburg,rustenburg-za6373,ZA6373,,ZA637,DC37,Bojanala,,,,45,,-25.702,27.333
-ZA6374,3,Municipality,Municipality,NW374,Kgetlengrivier,kgetlengrivier-za6374,ZA6374,,ZA637,DC37,Bojanala,,,,8,,-25.751,26.805
-ZA6375,3,Municipality,Municipality,NW375,Moses Kotane,moses-kotane-za6375,ZA6375,,ZA637,DC37,Bojanala,,,,34,,-25.121,26.952
-ZA638,2,District,District,DC38,Ngaka Modiri Molema,ngaka-modiri-molema-za638,ZA638,,ZA6,NW,North West,,,5,103,,-25.802,25.754
-ZA6381,3,Municipality,Municipality,NW381,Ratlou,ratlou-za6381,ZA6381,,ZA638,DC38,Ngaka Modiri Molema,,,,14,,-26.137,25.116
-ZA6382,3,Municipality,Municipality,NW382,Tswaing,tswaing-za6382,ZA6382,,ZA638,DC38,Ngaka Modiri Molema,,,,15,,-26.585,25.675
-ZA6383,3,Municipality,Municipality,NW383,Mafikeng,mafikeng-za6383,ZA6383,,ZA638,DC38,Ngaka Modiri Molema,,,,35,,-25.947,25.6
-ZA6384,3,Municipality,Municipality,NW384,Ditsobotla,ditsobotla-za6384,ZA6384,,ZA638,DC38,Ngaka Modiri Molema,,,,20,,-26.129,26.191
-ZA6385,3,Municipality,Municipality,NW385,Ramotshere Moiloa,ramotshere-moiloa-za6385,ZA6385,,ZA638,DC38,Ngaka Modiri Molema,,,,19,,-25.206,26.082
-ZA639,2,District,District,DC39,Dr Ruth Segomotsi Mompati,dr-ruth-segomotsi-mompati-za639,ZA639,,ZA6,NW,North West,,,5,66,,-26.694,24.34
-ZA6392,3,Municipality,Municipality,NW392,Naledi,naledi-za6392,ZA6392,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,10,,-26.814,24.788
-ZA6393,3,Municipality,Municipality,NW393,Mamusa,mamusa-za6393,ZA6393,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,9,,-27.2,25.36
-ZA6394,3,Municipality,Municipality,NW394,Greater Taung,greater-taung-za6394,ZA6394,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,24,,-27.55,24.532
-ZA6396,3,Municipality,Municipality,NW396,Lekwa-Teemane,lekwa-teemane-za6396,ZA6396,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,8,,-27.661,25.334
-ZA6397,3,Municipality,Municipality,NW397,Kagisano/Molopo,kagisanomolopo-za6397,ZA6397,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,15,,-26.199,24.04
-ZA640,2,District,District,DC40,Dr Kenneth Kaunda,dr-kenneth-kaunda-za640,ZA640,,ZA6,NW,North West,,,3,84,,-26.884,26.448
-ZA6403,3,Municipality,Municipality,NW403,City of Matlosana,city-of-matlosana-za6403,ZA6403,,ZA640,DC40,Dr Kenneth Kaunda,,,,39,,-26.832,26.496
-ZA6404,3,Municipality,Municipality,NW404,Maquassi Hills,maquassi-hills-za6404,ZA6404,,ZA640,DC40,Dr Kenneth Kaunda,,,,11,,-27.286,26.145
-ZA6405,3,Municipality,Municipality,NW405,Ventersdorp/Tlokwe,ventersdorptlokwe-za6405,ZA6405,,ZA640,DC40,Dr Kenneth Kaunda,,,,34,,-26.506,26.908
-ZA7,1,Province,Province,GT,Gauteng,gauteng-za7,ZA7,,,,,,5,9,529,,-26.018,28.012
-ZA742,2,District,District,DC42,Sedibeng,sedibeng-za742,ZA742,,ZA7,GT,Gauteng,,,3,73,,-26.548,28.102
-ZA7421,3,Municipality,Municipality,GT421,Emfuleni,emfuleni-za7421,ZA7421,,ZA742,DC42,Sedibeng,,,,45,,-26.609,27.825
-ZA7422,3,Municipality,Municipality,GT422,Midvaal,midvaal-za7422,ZA7422,,ZA742,DC42,Sedibeng,,,,15,,-26.629,28.089
-ZA7423,3,Municipality,Municipality,GT423,Lesedi,lesedi-za7423,ZA7423,,ZA742,DC42,Sedibeng,,,,13,,-26.424,28.656
-ZA748,2,District,District,DC48,West Rand,west-rand-za748,ZA748,,ZA7,GT,Gauteng,,,3,102,,-26.223,27.513
-ZA7481,3,Municipality,Municipality,GT481,Mogale City,mogale-city-za7481,ZA7481,,ZA748,DC48,West Rand,,,,39,,-26.004,27.687
-ZA7484,3,Municipality,Municipality,GT484,Merafong City,merafong-city-za7484,ZA7484,,ZA748,DC48,West Rand,,,,28,,-26.369,27.374
-ZA7485,3,Municipality,Municipality,GT485,Rand West City,rand-west-city-za7485,ZA7485,,ZA748,DC48,West Rand,,,,35,,-26.334,27.668
-ZA797,2,District,District,EKU,Ekurhuleni,ekurhuleni-za797,ZA797,,ZA7,GT,Gauteng,,,1,112,,-26.185,28.321
-ZA7970,3,Municipality,Municipality,EKU,Ekurhuleni,ekurhuleni-za7970,ZA7970,,ZA797,EKU,Ekurhuleni,,,,112,,-26.185,28.321
-ZA798,2,District,District,JHB,City of Johannesburg,city-of-johannesburg-za798,ZA798,,ZA7,GT,Gauteng,,,1,135,,-26.215,27.919
-ZA7980,3,Municipality,Municipality,JHB,City of Johannesburg,city-of-johannesburg-za7980,ZA7980,,ZA798,JHB,City of Johannesburg,,,,135,,-26.215,27.919
-ZA799,2,District,District,TSH,City of Tshwane,city-of-tshwane-za799,ZA799,,ZA7,GT,Gauteng,,,1,107,,-25.594,28.303
-ZA7990,3,Municipality,Municipality,TSH,City of Tshwane,city-of-tshwane-za7990,ZA7990,,ZA799,TSH,City of Tshwane,,,,107,,-25.594,28.303
-ZA8,1,Province,Province,MP,Mpumalanga,mpumalanga-za8,ZA8,,,,,,3,17,400,,-25.745,30.147
-ZA830,2,District,District,DC30,Gert Sibande,gert-sibande-za830,ZA830,,ZA8,MP,Mpumalanga,,,7,127,,-26.609,29.642
-ZA8301,3,Municipality,Municipality,MP301,Chief Albert Luthuli,chief-albert-luthuli-za8301,ZA8301,,ZA830,DC30,Gert Sibande,,,,25,,-26.112,30.428
-ZA8302,3,Municipality,Municipality,MP302,Msukaligwa,msukaligwa-za8302,ZA8302,,ZA830,DC30,Gert Sibande,,,,19,,-26.515,30.083
-ZA8303,3,Municipality,Municipality,MP303,Mkhondo,mkhondo-za8303,ZA8303,,ZA830,DC30,Gert Sibande,,,,19,,-26.927,30.621
-ZA8304,3,Municipality,Municipality,MP304,Dr Pixley Ka Isaka Seme,dr-pixley-ka-isaka-seme-za8304,ZA8304,,ZA830,DC30,Gert Sibande,,,,11,,-27.102,29.994
-ZA8305,3,Municipality,Municipality,MP305,Lekwa,lekwa-za8305,ZA8305,,ZA830,DC30,Gert Sibande,,,,15,,-26.896,29.27
-ZA8306,3,Municipality,Municipality,MP306,Dipaleseng,dipaleseng-za8306,ZA8306,,ZA830,DC30,Gert Sibande,,,,6,,-26.784,28.626
-ZA8307,3,Municipality,Municipality,MP307,Govan Mbeki,govan-mbeki-za8307,ZA8307,,ZA830,DC30,Gert Sibande,,,,32,,-26.452,29.196
-ZA831,2,District,District,DC31,Nkangala,nkangala-za831,ZA831,,ZA8,MP,Mpumalanga,,,6,143,,-25.643,29.839
-ZA8311,3,Municipality,Municipality,MP311,Victor Khanye,victor-khanye-za8311,ZA8311,,ZA831,DC31,Nkangala,,,,9,,-26.106,28.72
-ZA8312,3,Municipality,Municipality,MP312,Emalahleni,emalahleni-za8312,ZA8312,,ZA831,DC31,Nkangala,,,,34,,-26.018,29.161
-ZA8313,3,Municipality,Municipality,MP313,Steve Tshwete,steve-tshwete-za8313,ZA8313,,ZA831,DC31,Nkangala,,,,29,,-25.831,29.558
-ZA8314,3,Municipality,Municipality,MP314,Emakhazeni,emakhazeni-za8314,ZA8314,,ZA831,DC31,Nkangala,,,,8,,-25.569,30.131
-ZA8315,3,Municipality,Municipality,MP315,Thembisile,thembisile-za8315,ZA8315,,ZA831,DC31,Nkangala,,,,32,,-25.49,28.937
-ZA8316,3,Municipality,Municipality,MP316,Dr JS Moroka,dr-js-moroka-za8316,ZA8316,,ZA831,DC31,Nkangala,,,,31,,-25.115,28.936
-ZA832,2,District,District,DC32,Ehlanzeni,ehlanzeni-za832,ZA832,,ZA8,MP,Mpumalanga,,,4,130,,-24.993,31.101
-ZA8321,3,Municipality,Municipality,MP321,Thaba Chweu,thaba-chweu-za8321,ZA8321,,ZA832,DC32,Ehlanzeni,,,,14,,-24.975,30.601
-ZA8324,3,Municipality,Municipality,MP324,Nkomazi,nkomazi-za8324,ZA8324,,ZA832,DC32,Ehlanzeni,,,,33,,-25.476,31.747
-ZA8325,3,Municipality,Municipality,MP325,Bushbuckridge,bushbuckridge-za8325,ZA8325,,ZA832,DC32,Ehlanzeni,,,,38,,-24.585,31.408
-ZA8326,3,Municipality,Municipality,MP326,Mbombela,mbombela-za8326,ZA8326,,ZA832,DC32,Ehlanzeni,,,,45,,-25.447,30.999
-ZA9,1,Province,Province,LIM,Limpopo,limpopo-za9,ZA9,,,,,,5,22,566,,-23.774,29.342
-ZA933,2,District,District,DC33,Mopani,mopani-za933,ZA933,,ZA9,LIM,Limpopo,,,5,129,,-23.825,30.815
-ZA9331,3,Municipality,Municipality,LIM331,Greater Giyani,greater-giyani-za9331,ZA9331,,ZA933,DC33,Mopani,,,,31,,-23.386,30.839
-ZA9332,3,Municipality,Municipality,LIM332,Greater Letaba,greater-letaba-za9332,ZA9332,,ZA933,DC33,Mopani,,,,30,,-23.534,30.228
-ZA9333,3,Municipality,Municipality,LIM333,Greater Tzaneen,greater-tzaneen-za9333,ZA9333,,ZA933,DC33,Mopani,,,,35,,-23.833,30.231
-ZA9334,3,Municipality,Municipality,LIM334,Ba-Phalaborwa,ba-phalaborwa-za9334,ZA9334,,ZA933,DC33,Mopani,,,,19,,-23.681,31.331
-ZA9335,3,Municipality,Municipality,LIM335,Maruleng,maruleng-za9335,ZA9335,,ZA933,DC33,Mopani,,,,14,,-24.27,30.711
-ZA934,2,District,District,DC34,Vhembe,vhembe-za934,ZA934,,ZA9,LIM,Limpopo,,,4,127,,-22.79,30.329
-ZA9341,3,Municipality,Municipality,LIM341,Musina,musina-za9341,ZA9341,,ZA934,DC34,Vhembe,,,,12,,-22.472,30.122
-ZA9343,3,Municipality,Municipality,LIM343,Thulamela,thulamela-za9343,ZA9343,,ZA934,DC34,Vhembe,,,,41,,-22.785,30.512
-ZA9344,3,Municipality,Municipality,LIM344,Makhado,makhado-za9344,ZA9344,,ZA934,DC34,Vhembe,,,,38,,-23.02,29.804
-ZA9345,3,Municipality,Municipality,LIM345,Collins Chabane,collins-chabane-za9345,ZA9345,,ZA934,DC34,Vhembe,,,,36,,-22.96,31.06
-ZA935,2,District,District,DC35,Capricorn,capricorn-za935,ZA935,,ZA9,LIM,Limpopo,,,4,113,,-23.543,29.476
-ZA9351,3,Municipality,Municipality,LIM351,Blouberg,blouberg-za9351,ZA9351,,ZA935,DC35,Capricorn,,,,22,,-23.018,28.757
-ZA9353,3,Municipality,Municipality,LIM353,Molemole,molemole-za9353,ZA9353,,ZA935,DC35,Capricorn,,,,16,,-23.525,29.55
-ZA9354,3,Municipality,Municipality,LIM354,Polokwane,polokwane-za9354,ZA9354,,ZA935,DC35,Capricorn,,,,45,,-23.912,29.468
-ZA9355,3,Municipality,Municipality,LIM355,Lepele-Nkumpi,lepele-nkumpi-za9355,ZA9355,,ZA935,DC35,Capricorn,,,,30,,-24.292,29.55
-ZA936,2,District,District,DC36,Waterberg,waterberg-za936,ZA936,,ZA9,LIM,Limpopo,,,5,80,,-24.067,28.021
-ZA9361,3,Municipality,Municipality,LIM361,Thabazimbi,thabazimbi-za9361,ZA9361,,ZA936,DC36,Waterberg,,,,12,,-24.393,27.069
-ZA9362,3,Municipality,Municipality,LIM362,Lephalale,lephalale-za9362,ZA9362,,ZA936,DC36,Waterberg,,,,13,,-23.634,27.619
-ZA9366,3,Municipality,Municipality,LIM366,Bela-Bela,bela-bela-za9366,ZA9366,,ZA936,DC36,Waterberg,,,,9,,-24.95,28.349
-ZA9367,3,Municipality,Municipality,LIM367,Mogalakwena,mogalakwena-za9367,ZA9367,,ZA936,DC36,Waterberg,,,,32,,-23.873,28.653
-ZA9368,3,Municipality,Municipality,LIM368,Modimolle/Mookgophong,modimollemookgophong-za9368,ZA9368,,ZA936,DC36,Waterberg,,,,14,,-24.484,28.526
-ZA947,2,District,District,DC47,Sekhukhune,sekhukhune-za947,ZA947,,ZA9,LIM,Limpopo,,,4,117,,-24.828,29.936
-ZA9471,3,Municipality,Municipality,LIM471,Ephraim Mogale,ephraim-mogale-za9471,ZA9471,,ZA947,DC47,Sekhukhune,,,,16,,-24.858,29.458
-ZA9472,3,Municipality,Municipality,LIM472,Elias Motsoaledi,elias-motsoaledi-za9472,ZA9472,,ZA947,DC47,Sekhukhune,,,,31,,-25.17,29.525
-ZA9473,3,Municipality,Municipality,LIM473,Makhuduthamaga,makhuduthamaga-za9473,ZA9473,,ZA947,DC47,Sekhukhune,,,,31,,-24.737,29.799
-ZA9476,3,Municipality,Municipality,LIM476,Greater Tubatse/Fetakgomo,greater-tubatsefetakgomo-za9476,ZA9476,,ZA947,DC47,Sekhukhune,,,,39,,-24.664,30.406
+# Data from Open Admin Data (https://openadmindata.org/za/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/south-africa-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.province,children_count.district,children_count.municipality,children_count.ward,zip_codes,geo.lat,geo.lon,source_url
+ZA1,1,Province,Province,WC,Western Cape,western-cape-za1,ZA1,,,,,,6,25,402,,-32.632,22.226,https://openadmindata.org/za/provinces/western-cape-za1/
+ZA101,2,District,District,DC1,West Coast,west-coast-za101,ZA101,,ZA1,WC,Western Cape,,,5,47,,-32.059,18.882,
+ZA1011,3,Municipality,Municipality,WC011,Matzikama,matzikama-za1011,ZA1011,,ZA101,DC1,West Coast,,,,8,,-31.218,18.382,
+ZA1012,3,Municipality,Municipality,WC012,Cederberg,cederberg-za1012,ZA1012,,ZA101,DC1,West Coast,,,,6,,-32.361,18.876,
+ZA1013,3,Municipality,Municipality,WC013,Bergrivier,bergrivier-za1013,ZA1013,,ZA101,DC1,West Coast,,,,7,,-32.811,18.585,
+ZA1014,3,Municipality,Municipality,WC014,Saldanha Bay,saldanha-bay-za1014,ZA1014,,ZA101,DC1,West Coast,,,,14,,-33.011,18.273,
+ZA1015,3,Municipality,Municipality,WC015,Swartland,swartland-za1015,ZA1015,,ZA101,DC1,West Coast,,,,12,,-33.294,18.599,
+ZA102,2,District,District,DC2,Cape Winelands,cape-winelands-za102,ZA102,,ZA1,WC,Western Cape,,,5,100,,-33.151,19.616,
+ZA1022,3,Municipality,Municipality,WC022,Witzenberg,witzenberg-za1022,ZA1022,,ZA102,DC2,Cape Winelands,,,,12,,-32.904,19.77,
+ZA1023,3,Municipality,Municipality,WC023,Drakenstein,drakenstein-za1023,ZA1023,,ZA102,DC2,Cape Winelands,,,,33,,-33.504,19.023,
+ZA1024,3,Municipality,Municipality,WC024,Stellenbosch,stellenbosch-za1024,ZA1024,,ZA102,DC2,Cape Winelands,,,,22,,-33.928,18.977,
+ZA1025,3,Municipality,Municipality,WC025,Breede Valley,breede-valley-za1025,ZA1025,,ZA102,DC2,Cape Winelands,,,,21,,-33.584,19.511,
+ZA1026,3,Municipality,Municipality,WC026,Langeberg,langeberg-za1026,ZA1026,,ZA102,DC2,Cape Winelands,,,,12,,-33.791,20.082,
+ZA103,2,District,District,DC3,Overberg,overberg-za103,ZA103,,ZA1,WC,Western Cape,,,4,39,,-34.228,19.773,
+ZA1031,3,Municipality,Municipality,WC031,Theewaterskloof,theewaterskloof-za1031,ZA1031,,ZA103,DC3,Overberg,,,,14,,-34.154,19.48,
+ZA1032,3,Municipality,Municipality,WC032,Overstrand,overstrand-za1032,ZA1032,,ZA103,DC3,Overberg,,,,13,,-34.496,19.531,
+ZA1033,3,Municipality,Municipality,WC033,Cape Agulhas,cape-agulhas-za1033,ZA1033,,ZA103,DC3,Overberg,,,,6,,-34.519,20.062,
+ZA1034,3,Municipality,Municipality,WC034,Swellendam,swellendam-za1034,ZA1034,,ZA103,DC3,Overberg,,,,6,,-34.037,20.497,
+ZA104,2,District,District,DC4,Eden,eden-za104,ZA104,,ZA1,WC,Western Cape,,,7,85,,-33.877,22.313,
+ZA1041,3,Municipality,Municipality,WC041,Kannaland,kannaland-za1041,ZA1041,,ZA104,DC4,Eden,,,,4,,-33.619,21.228,
+ZA1042,3,Municipality,Municipality,WC042,Hessequa,hessequa-za1042,ZA1042,,ZA104,DC4,Eden,,,,9,,-34.118,21.179,
+ZA1043,3,Municipality,Municipality,WC043,Mossel Bay,mossel-bay-za1043,ZA1043,,ZA104,DC4,Eden,,,,14,,-34.096,21.947,
+ZA1044,3,Municipality,Municipality,WC044,George,george-za1044,ZA1044,,ZA104,DC4,Eden,,,,27,,-33.724,22.892,
+ZA1045,3,Municipality,Municipality,WC045,Oudtshoorn,oudtshoorn-za1045,ZA1045,,ZA104,DC4,Eden,,,,13,,-33.598,22.334,
+ZA1047,3,Municipality,Municipality,WC047,Bitou,bitou-za1047,ZA1047,,ZA104,DC4,Eden,,,,7,,-33.947,23.432,
+ZA1048,3,Municipality,Municipality,WC048,Knysna,knysna-za1048,ZA1048,,ZA104,DC4,Eden,,,,11,,-33.947,22.976,
+ZA105,2,District,District,DC5,Central Karoo,central-karoo-za105,ZA105,,ZA1,WC,Western Cape,,,3,15,,-32.556,22.224,
+ZA1051,3,Municipality,Municipality,WC051,Laingsburg,laingsburg-za1051,ZA1051,,ZA105,DC5,Central Karoo,,,,4,,-33.016,20.937,
+ZA1052,3,Municipality,Municipality,WC052,Prince Albert,prince-albert-za1052,ZA1052,,ZA105,DC5,Central Karoo,,,,4,,-32.993,22.122,
+ZA1053,3,Municipality,Municipality,WC053,Beaufort West,beaufort-west-za1053,ZA1053,,ZA105,DC5,Central Karoo,,,,7,,-32.307,22.609,
+ZA191,2,District,District,CPT,City of Cape Town,city-of-cape-town-za191,ZA191,,ZA1,WC,Western Cape,,,1,116,,-33.915,18.583,
+ZA1910,3,Municipality,Municipality,CPT,City of Cape Town,city-of-cape-town-za1910,ZA1910,,ZA191,CPT,City of Cape Town,,,,116,,-33.915,18.583,
+ZA2,1,Province,Province,EC,Eastern Cape,eastern-cape-za2,ZA2,,,,,,8,33,705,,-32.108,26.591,https://openadmindata.org/za/provinces/eastern-cape-za2/
+ZA210,2,District,District,DC10,Cacadu,cacadu-za210,ZA210,,ZA2,EC,Eastern Cape,,,7,73,,-32.951,24.655,
+ZA2101,3,Municipality,Municipality,EC101,Dr Beyers Naude,dr-beyers-naude-za2101,ZA2101,,ZA210,DC10,Cacadu,,,,14,,-32.733,23.884,
+ZA2102,3,Municipality,Municipality,EC102,Blue Crane Route,blue-crane-route-za2102,ZA2102,,ZA210,DC10,Cacadu,,,,6,,-32.774,25.488,
+ZA2104,3,Municipality,Municipality,EC104,Makana,makana-za2104,ZA2104,,ZA210,DC10,Cacadu,,,,14,,-33.252,26.512,
+ZA2105,3,Municipality,Municipality,EC105,Ndlambe,ndlambe-za2105,ZA2105,,ZA210,DC10,Cacadu,,,,10,,-33.51,26.852,
+ZA2106,3,Municipality,Municipality,EC106,Sundays River Valley,sundays-river-valley-za2106,ZA2106,,ZA210,DC10,Cacadu,,,,8,,-33.543,25.521,
+ZA2108,3,Municipality,Municipality,EC108,Kouga,kouga-za2108,ZA2108,,ZA210,DC10,Cacadu,,,,15,,-33.912,24.85,
+ZA2109,3,Municipality,Municipality,EC109,Kou-Kamma,kou-kamma-za2109,ZA2109,,ZA210,DC10,Cacadu,,,,6,,-33.851,24.148,
+ZA212,2,District,District,DC12,Amathole,amathole-za212,ZA212,,ZA2,EC,Eastern Cape,,,6,120,,-32.641,27.237,
+ZA2121,3,Municipality,Municipality,EC121,Mbhashe,mbhashe-za2121,ZA2121,,ZA212,DC12,Amathole,,,,32,,-32.118,28.642,
+ZA2122,3,Municipality,Municipality,EC122,Mnquma,mnquma-za2122,ZA2122,,ZA212,DC12,Amathole,,,,31,,-32.353,28.068,
+ZA2123,3,Municipality,Municipality,EC123,Great Kei,great-kei-za2123,ZA2123,,ZA212,DC12,Amathole,,,,7,,-32.682,28.053,
+ZA2124,3,Municipality,Municipality,EC124,Amahlathi,amahlathi-za2124,ZA2124,,ZA212,DC12,Amathole,,,,15,,-32.516,27.389,
+ZA2126,3,Municipality,Municipality,EC126,Ngqushwa,ngqushwa-za2126,ZA2126,,ZA212,DC12,Amathole,,,,12,,-33.193,27.182,
+ZA2129,3,Municipality,Municipality,EC129,Raymond Mhlaba,raymond-mhlaba-za2129,ZA2129,,ZA212,DC12,Amathole,,,,23,,-32.698,26.553,
+ZA213,2,District,District,DC13,Chris Hani,chris-hani-za213,ZA213,,ZA2,EC,Eastern Cape,,,6,110,,-31.861,26.563,
+ZA2131,3,Municipality,Municipality,EC131,Inxuba Yethemba,inxuba-yethemba-za2131,ZA2131,,ZA213,DC13,Chris Hani,,,,9,,-31.864,25.271,
+ZA2135,3,Municipality,Municipality,EC135,Intsika Yethu,intsika-yethu-za2135,ZA2135,,ZA213,DC13,Chris Hani,,,,21,,-31.992,27.67,
+ZA2136,3,Municipality,Municipality,EC136,Emalahleni,emalahleni-za2136,ZA2136,,ZA213,DC13,Chris Hani,,,,17,,-31.586,27.151,
+ZA2137,3,Municipality,Municipality,EC137,Engcobo,engcobo-za2137,ZA2137,,ZA213,DC13,Chris Hani,,,,20,,-31.707,28.064,
+ZA2138,3,Municipality,Municipality,EC138,Sakhisizwe,sakhisizwe-za2138,ZA2138,,ZA213,DC13,Chris Hani,,,,9,,-31.468,27.784,
+ZA2139,3,Municipality,Municipality,EC139,Enoch Mgijima,enoch-mgijima-za2139,ZA2139,,ZA213,DC13,Chris Hani,,,,34,,-31.805,26.271,
+ZA214,2,District,District,DC14,Joe Gqabi,joe-gqabi-za214,ZA214,,ZA2,EC,Eastern Cape,,,3,45,,-30.899,27.08,
+ZA2141,3,Municipality,Municipality,EC141,Elundini,elundini-za2141,ZA2141,,ZA214,DC14,Joe Gqabi,,,,17,,-30.927,28.344,
+ZA2142,3,Municipality,Municipality,EC142,Senqu,senqu-za2142,ZA2142,,ZA214,DC14,Joe Gqabi,,,,17,,-30.866,27.628,
+ZA2145,3,Municipality,Municipality,EC145,Walter Sisulu,walter-sisulu-za2145,ZA2145,,ZA214,DC14,Joe Gqabi,,,,11,,-30.985,26.322,
+ZA215,2,District,District,DC15,O.R.Tambo,ortambo-za215,ZA215,,ZA2,EC,Eastern Cape,,,5,146,,-31.416,29.15,
+ZA2153,3,Municipality,Municipality,EC153,Ngquza Hill,ngquza-hill-za2153,ZA2153,,ZA215,DC15,O.R.Tambo,,,,32,,-31.221,29.624,
+ZA2154,3,Municipality,Municipality,EC154,Port St Johns,port-st-johns-za2154,ZA2154,,ZA215,DC15,O.R.Tambo,,,,20,,-31.551,29.472,
+ZA2155,3,Municipality,Municipality,EC155,Nyandeni,nyandeni-za2155,ZA2155,,ZA215,DC15,O.R.Tambo,,,,32,,-31.61,29.052,
+ZA2156,3,Municipality,Municipality,EC156,Mhlontlo,mhlontlo-za2156,ZA2156,,ZA215,DC15,O.R.Tambo,,,,26,,-31.14,28.909,
+ZA2157,3,Municipality,Municipality,EC157,King Sabata Dalindyebo,king-sabata-dalindyebo-za2157,ZA2157,,ZA215,DC15,O.R.Tambo,,,,36,,-31.751,28.614,
+ZA244,2,District,District,DC44,Alfred Nzo,alfred-nzo-za244,ZA244,,ZA2,EC,Eastern Cape,,,4,101,,-30.65,28.942,
+ZA2441,3,Municipality,Municipality,EC441,Matatiele,matatiele-za2441,ZA2441,,ZA244,DC44,Alfred Nzo,,,,26,,-30.349,28.78,
+ZA2442,3,Municipality,Municipality,EC442,Umzimvubu,umzimvubu-za2442,ZA2442,,ZA244,DC44,Alfred Nzo,,,,27,,-30.825,28.922,
+ZA2443,3,Municipality,Municipality,EC443,Mbizana,mbizana-za2443,ZA2443,,ZA244,DC44,Alfred Nzo,,,,31,,-30.947,29.847,
+ZA2444,3,Municipality,Municipality,EC444,Ntabankulu,ntabankulu-za2444,ZA2444,,ZA244,DC44,Alfred Nzo,,,,17,,-30.997,29.28,
+ZA292,2,District,District,BUF,Buffalo City,buffalo-city-za292,ZA292,,ZA2,EC,Eastern Cape,,,1,50,,-32.98,27.681,
+ZA2920,3,Municipality,Municipality,BUF,Buffalo City,buffalo-city-za2920,ZA2920,,ZA292,BUF,Buffalo City,,,,50,,-32.98,27.681,
+ZA293,2,District,District,NMA,Nelson Mandela Bay,nelson-mandela-bay-za293,ZA293,,ZA2,EC,Eastern Cape,,,1,60,,-33.802,25.475,
+ZA2930,3,Municipality,Municipality,NMA,Nelson Mandela Bay,nelson-mandela-bay-za2930,ZA2930,,ZA293,NMA,Nelson Mandela Bay,,,,60,,-33.802,25.475,
+ZA3,1,Province,Province,NC,Nothern Cape,nothern-cape-za3,ZA3,,,,,,5,26,204,,-28.855,22.021,https://openadmindata.org/za/provinces/nothern-cape-za3/
+ZA306,2,District,District,DC6,Namakwa,namakwa-za306,ZA306,,ZA3,NC,Nothern Cape,,,6,30,,-30.489,19.942,
+ZA3061,3,Municipality,Municipality,NC061,Richtersveld,richtersveld-za3061,ZA3061,,ZA306,DC6,Namakwa,,,,4,,-28.774,16.971,
+ZA3062,3,Municipality,Municipality,NC062,Nama Khoi,nama-khoi-za3062,ZA3062,,ZA306,DC6,Namakwa,,,,9,,-29.391,18.102,
+ZA3064,3,Municipality,Municipality,NC064,Kamiesberg,kamiesberg-za3064,ZA3064,,ZA306,DC6,Namakwa,,,,4,,-30.504,17.89,
+ZA3065,3,Municipality,Municipality,NC065,Hantam,hantam-za3065,ZA3065,,ZA306,DC6,Namakwa,,,,5,,-31.136,19.663,
+ZA3066,3,Municipality,Municipality,NC066,Karoo Hoogland,karoo-hoogland-za3066,ZA3066,,ZA306,DC6,Namakwa,,,,4,,-31.671,21.268,
+ZA3067,3,Municipality,Municipality,NC067,Khâi-Ma,khi-ma-za3067,ZA3067,,ZA306,DC6,Namakwa,,,,4,,-29.495,19.267,
+ZA307,2,District,District,DC7,Pixley ka Seme,pixley-ka-seme-za307,ZA307,,ZA3,NC,Nothern Cape,,,8,42,,-30.211,23.04,
+ZA3071,3,Municipality,Municipality,NC071,Ubuntu,ubuntu-za3071,ZA3071,,ZA307,DC7,Pixley ka Seme,,,,4,,-31.402,23.141,
+ZA3072,3,Municipality,Municipality,NC072,Umsobomvu,umsobomvu-za3072,ZA3072,,ZA307,DC7,Pixley ka Seme,,,,6,,-30.823,25.08,
+ZA3073,3,Municipality,Municipality,NC073,Emthanjeni,emthanjeni-za3073,ZA3073,,ZA307,DC7,Pixley ka Seme,,,,8,,-30.692,23.762,
+ZA3074,3,Municipality,Municipality,NC074,Kareeberg,kareeberg-za3074,ZA3074,,ZA307,DC7,Pixley ka Seme,,,,4,,-30.61,22.192,
+ZA3075,3,Municipality,Municipality,NC075,Renosterberg,renosterberg-za3075,ZA3075,,ZA307,DC7,Pixley ka Seme,,,,4,,-30.285,24.407,
+ZA3076,3,Municipality,Municipality,NC076,Thembelihle,thembelihle-za3076,ZA3076,,ZA307,DC7,Pixley ka Seme,,,,4,,-29.641,23.782,
+ZA3077,3,Municipality,Municipality,NC077,Siyathemba,siyathemba-za3077,ZA3077,,ZA307,DC7,Pixley ka Seme,,,,5,,-29.592,22.52,
+ZA3078,3,Municipality,Municipality,NC078,Siyancuma,siyancuma-za3078,ZA3078,,ZA307,DC7,Pixley ka Seme,,,,7,,-29.052,23.445,
+ZA308,2,District,District,DC8,Z F Mgcawu,z-f-mgcawu-za308,ZA308,,ZA3,NC,Nothern Cape,,,5,41,,-27.398,21.335,
+ZA3082,3,Municipality,Municipality,NC082,Kai Garib,kai-garib-za3082,ZA3082,,ZA308,DC8,Z F Mgcawu,,,,10,,-28.884,20.473,
+ZA3084,3,Municipality,Municipality,NC084,Kheis,kheis-za3084,ZA3084,,ZA308,DC8,Z F Mgcawu,,,,4,,-29.213,21.583,
+ZA3085,3,Municipality,Municipality,NC085,Tsantsabane,tsantsabane-za3085,ZA3085,,ZA308,DC8,Z F Mgcawu,,,,7,,-27.9,22.294,
+ZA3086,3,Municipality,Municipality,NC086,Kgatelopele,kgatelopele-za3086,ZA3086,,ZA308,DC8,Z F Mgcawu,,,,4,,-28.233,23.64,
+ZA3087,3,Municipality,Municipality,NC087,Dawid Kruiper,dawid-kruiper-za3087,ZA3087,,ZA308,DC8,Z F Mgcawu,,,,16,,-26.739,20.315,
+ZA309,2,District,District,DC9,Frances Baard,frances-baard-za309,ZA309,,ZA3,NC,Nothern Cape,,,4,55,,-28.33,24.376,
+ZA3091,3,Municipality,Municipality,NC091,Sol Plaatjie,sol-plaatjie-za3091,ZA3091,,ZA309,DC9,Frances Baard,,,,33,,-28.737,24.466,
+ZA3092,3,Municipality,Municipality,NC092,Dikgatlong,dikgatlong-za3092,ZA3092,,ZA309,DC9,Frances Baard,,,,7,,-28.196,24.255,
+ZA3093,3,Municipality,Municipality,NC093,Magareng,magareng-za3093,ZA3093,,ZA309,DC9,Frances Baard,,,,5,,-28.175,24.804,
+ZA3094,3,Municipality,Municipality,NC094,Phokwane,phokwane-za3094,ZA3094,,ZA309,DC9,Frances Baard,,,,10,,-27.799,24.811,
+ZA345,2,District,District,DC45,John Taolo Gaetsewe,john-taolo-gaetsewe-za345,ZA345,,ZA3,NC,Nothern Cape,,,3,36,,-26.986,22.995,
+ZA3451,3,Municipality,Municipality,NC451,Joe Morolong,joe-morolong-za3451,ZA3451,,ZA345,DC45,John Taolo Gaetsewe,,,,15,,-26.768,22.672,
+ZA3452,3,Municipality,Municipality,NC452,Ga-Segonyana,ga-segonyana-za3452,ZA3452,,ZA345,DC45,John Taolo Gaetsewe,,,,14,,-27.549,23.513,
+ZA3453,3,Municipality,Municipality,NC453,Gamagara,gamagara-za3453,ZA3453,,ZA345,DC45,John Taolo Gaetsewe,,,,7,,-27.672,22.979,
+ZA4,1,Province,Province,FS,Free State,free-state-za4,ZA4,,,,,,5,19,309,,-28.681,26.628,https://openadmindata.org/za/provinces/free-state-za4/
+ZA416,2,District,District,DC16,Xhariep,xhariep-za416,ZA416,,ZA4,FS,Free State,,,3,20,,-29.761,25.581,
+ZA4161,3,Municipality,Municipality,FS161,Letsemeng,letsemeng-za4161,ZA4161,,ZA416,DC16,Xhariep,,,,6,,-29.431,25.001,
+ZA4162,3,Municipality,Municipality,FS162,Kopanong,kopanong-za4162,ZA4162,,ZA416,DC16,Xhariep,,,,8,,-29.945,25.541,
+ZA4163,3,Municipality,Municipality,FS163,Mohokare,mohokare-za4163,ZA4163,,ZA416,DC16,Xhariep,,,,6,,-30.129,26.741,
+ZA418,2,District,District,DC18,Lejweleputswa,lejweleputswa-za418,ZA418,,ZA4,FS,Free State,,,5,70,,-28.099,26.243,
+ZA4181,3,Municipality,Municipality,FS181,Masilonyana,masilonyana-za4181,ZA4181,,ZA418,DC18,Lejweleputswa,,,,10,,-28.627,26.59,
+ZA4182,3,Municipality,Municipality,FS182,Tokologo,tokologo-za4182,ZA4182,,ZA418,DC18,Lejweleputswa,,,,4,,-28.375,25.327,
+ZA4183,3,Municipality,Municipality,FS183,Tswelopele,tswelopele-za4183,ZA4183,,ZA418,DC18,Lejweleputswa,,,,8,,-28.077,25.974,
+ZA4184,3,Municipality,Municipality,FS184,Matjhabeng,matjhabeng-za4184,ZA4184,,ZA418,DC18,Lejweleputswa,,,,36,,-28.048,26.968,
+ZA4185,3,Municipality,Municipality,FS185,Nala,nala-za4185,ZA4185,,ZA418,DC18,Lejweleputswa,,,,12,,-27.601,26.468,
+ZA419,2,District,District,DC19,Thabo Mofutsanyane,thabo-mofutsanyane-za419,ZA419,,ZA4,FS,Free State,,,6,98,,-28.289,28.378,
+ZA4191,3,Municipality,Municipality,FS191,Setsoto,setsoto-za4191,ZA4191,,ZA419,DC19,Thabo Mofutsanyane,,,,17,,-28.57,27.552,
+ZA4192,3,Municipality,Municipality,FS192,Dihlabeng,dihlabeng-za4192,ZA4192,,ZA419,DC19,Thabo Mofutsanyane,,,,20,,-28.371,28.249,
+ZA4193,3,Municipality,Municipality,FS193,Nketoana,nketoana-za4193,ZA4193,,ZA419,DC19,Thabo Mofutsanyane,,,,9,,-27.865,28.325,
+ZA4194,3,Municipality,Municipality,FS194,Maluti a Phofung,maluti-a-phofung-za4194,ZA4194,,ZA419,DC19,Thabo Mofutsanyane,,,,35,,-28.374,29.007,
+ZA4195,3,Municipality,Municipality,FS195,Phumelela,phumelela-za4195,ZA4195,,ZA419,DC19,Thabo Mofutsanyane,,,,8,,-27.635,29.223,
+ZA4196,3,Municipality,Municipality,FS196,Mantsopa,mantsopa-za4196,ZA4196,,ZA419,DC19,Thabo Mofutsanyane,,,,9,,-29.15,27.289,
+ZA420,2,District,District,DC20,Fezile Dabi,fezile-dabi-za420,ZA420,,ZA4,FS,Free State,,,4,71,,-27.475,27.778,
+ZA4201,3,Municipality,Municipality,FS201,Moqhaka,moqhaka-za4201,ZA4201,,ZA420,DC20,Fezile Dabi,,,,23,,-27.568,27.205,
+ZA4203,3,Municipality,Municipality,FS203,Ngwathe,ngwathe-za4203,ZA4203,,ZA420,DC20,Fezile Dabi,,,,18,,-27.282,27.808,
+ZA4204,3,Municipality,Municipality,FS204,Metsimaholo,metsimaholo-za4204,ZA4204,,ZA420,DC20,Fezile Dabi,,,,21,,-26.928,28.031,
+ZA4205,3,Municipality,Municipality,FS205,Mafube,mafube-za4205,ZA4205,,ZA420,DC20,Fezile Dabi,,,,9,,-27.281,28.6,
+ZA494,2,District,District,MAN,Mangaung,mangaung-za494,ZA494,,ZA4,FS,Free State,,,1,50,,-29.382,26.464,
+ZA4940,3,Municipality,Municipality,MAN,Mangaung,mangaung-za4940,ZA4940,,ZA494,MAN,Mangaung,,,,50,,-29.382,26.464,
+ZA5,1,Province,Province,KZN,KwaZulu-Natal,kwazulu-natal-za5,ZA5,,,,,,11,44,870,,-28.943,30.461,https://openadmindata.org/za/provinces/kwazulu-natal-za5/
+ZA521,2,District,District,DC21,Ugu,ugu-za521,ZA521,,ZA5,KZN,KwaZulu-Natal,,,4,85,,-30.583,30.264,
+ZA5212,3,Municipality,Municipality,KZN212,Umdoni,umdoni-za5212,ZA5212,,ZA521,DC21,Ugu,,,,19,,-30.294,30.55,
+ZA5213,3,Municipality,Municipality,KZN213,Umzumbe,umzumbe-za5213,ZA5213,,ZA521,DC21,Ugu,,,,20,,-30.486,30.353,
+ZA5214,3,Municipality,Municipality,KZN214,uMuziwabantu,umuziwabantu-za5214,ZA5214,,ZA521,DC21,Ugu,,,,10,,-30.648,29.798,
+ZA5216,3,Municipality,Municipality,KZN216,Ray Nkonyeni,ray-nkonyeni-za5216,ZA5216,,ZA521,DC21,Ugu,,,,36,,-30.81,30.201,
+ZA522,2,District,District,DC22,Umgungundlovu,umgungundlovu-za522,ZA522,,ZA5,KZN,KwaZulu-Natal,,,7,88,,-29.53,30.057,
+ZA5221,3,Municipality,Municipality,KZN221,uMshwathi,umshwathi-za5221,ZA5221,,ZA522,DC22,Umgungundlovu,,,,14,,-29.395,30.612,
+ZA5222,3,Municipality,Municipality,KZN222,uMngeni,umngeni-za5222,ZA5222,,ZA522,DC22,Umgungundlovu,,,,12,,-29.443,30.066,
+ZA5223,3,Municipality,Municipality,KZN223,Mpofana,mpofana-za5223,ZA5223,,ZA522,DC22,Umgungundlovu,,,,5,,-29.165,30.112,
+ZA5224,3,Municipality,Municipality,KZN224,Impendle,impendle-za5224,ZA5224,,ZA522,DC22,Umgungundlovu,,,,4,,-29.572,29.788,
+ZA5225,3,Municipality,Municipality,KZN225,The Msunduzi,the-msunduzi-za5225,ZA5225,,ZA522,DC22,Umgungundlovu,,,,39,,-29.674,30.273,
+ZA5226,3,Municipality,Municipality,KZN226,Mkhambathini,mkhambathini-za5226,ZA5226,,ZA522,DC22,Umgungundlovu,,,,7,,-29.846,30.49,
+ZA5227,3,Municipality,Municipality,KZN227,Richmond,richmond-za5227,ZA5227,,ZA522,DC22,Umgungundlovu,,,,7,,-29.918,30.291,
+ZA523,2,District,District,DC23,Uthukela,uthukela-za523,ZA523,,ZA5,KZN,KwaZulu-Natal,,,3,74,,-28.737,29.586,
+ZA5235,3,Municipality,Municipality,KZN235,Okhahlamba,okhahlamba-za5235,ZA5235,,ZA523,DC23,Uthukela,,,,15,,-28.761,29.337,
+ZA5237,3,Municipality,Municipality,KZN237,Inkosi Langalibalele,inkosi-langalibalele-za5237,ZA5237,,ZA523,DC23,Uthukela,,,,23,,-28.996,29.796,
+ZA5238,3,Municipality,Municipality,KZN238,Alfred Duma,alfred-duma-za5238,ZA5238,,ZA523,DC23,Uthukela,,,,36,,-28.446,29.9,
+ZA524,2,District,District,DC24,Umzinyathi,umzinyathi-za524,ZA524,,ZA5,KZN,KwaZulu-Natal,,,4,56,,-28.614,30.518,
+ZA5241,3,Municipality,Municipality,KZN241,Endumeni,endumeni-za5241,ZA5241,,ZA524,DC24,Umzinyathi,,,,7,,-28.185,30.26,
+ZA5242,3,Municipality,Municipality,KZN242,Nqutu,nqutu-za5242,ZA5242,,ZA524,DC24,Umzinyathi,,,,17,,-28.298,30.742,
+ZA5244,3,Municipality,Municipality,KZN244,Msinga,msinga-za5244,ZA5244,,ZA524,DC24,Umzinyathi,,,,18,,-28.604,30.424,
+ZA5245,3,Municipality,Municipality,KZN245,Umvoti,umvoti-za5245,ZA5245,,ZA524,DC24,Umzinyathi,,,,14,,-29.006,30.653,
+ZA525,2,District,District,DC25,Amajuba,amajuba-za525,ZA525,,ZA5,KZN,KwaZulu-Natal,,,3,53,,-27.741,30.166,
+ZA5252,3,Municipality,Municipality,KZN252,Newcastle,newcastle-za5252,ZA5252,,ZA525,DC25,Amajuba,,,,34,,-27.696,29.873,
+ZA5253,3,Municipality,Municipality,KZN253,Emadlangeni,emadlangeni-za5253,ZA5253,,ZA525,DC25,Amajuba,,,,6,,-27.638,30.305,
+ZA5254,3,Municipality,Municipality,KZN254,Dannhauser,dannhauser-za5254,ZA5254,,ZA525,DC25,Amajuba,,,,13,,-28.002,30.067,
+ZA526,2,District,District,DC26,Zululand,zululand-za526,ZA526,,ZA5,KZN,KwaZulu-Natal,,,5,90,,-27.898,31.294,
+ZA5261,3,Municipality,Municipality,KZN261,eDumbe,edumbe-za5261,ZA5261,,ZA526,DC26,Zululand,,,,8,,-27.484,30.843,
+ZA5262,3,Municipality,Municipality,KZN262,uPhongolo,uphongolo-za5262,ZA5262,,ZA526,DC26,Zululand,,,,15,,-27.54,31.708,
+ZA5263,3,Municipality,Municipality,KZN263,Abaqulusi,abaqulusi-za5263,ZA5263,,ZA526,DC26,Zululand,,,,22,,-27.807,31.068,
+ZA5265,3,Municipality,Municipality,KZN265,Nongoma,nongoma-za5265,ZA5265,,ZA526,DC26,Zululand,,,,21,,-27.906,31.745,
+ZA5266,3,Municipality,Municipality,KZN266,Ulundi,ulundi-za5266,ZA5266,,ZA526,DC26,Zululand,,,,24,,-28.205,31.337,
+ZA527,2,District,District,DC27,Umkhanyakude,umkhanyakude-za527,ZA527,,ZA5,KZN,KwaZulu-Natal,,,4,71,,-27.662,32.331,
+ZA5271,3,Municipality,Municipality,KZN271,Umhlabuyalingana,umhlabuyalingana-za5271,ZA5271,,ZA527,DC27,Umkhanyakude,,,,18,,-27.327,32.516,
+ZA5272,3,Municipality,Municipality,KZN272,Jozini,jozini-za5272,ZA5272,,ZA527,DC27,Umkhanyakude,,,,20,,-27.368,32.116,
+ZA5275,3,Municipality,Municipality,KZN275,Mtubatuba,mtubatuba-za5275,ZA5275,,ZA527,DC27,Umkhanyakude,,,,20,,-28.281,32.277,
+ZA5276,3,Municipality,Municipality,KZN276,Big Five Hlabisa,big-five-hlabisa-za5276,ZA5276,,ZA527,DC27,Umkhanyakude,,,,13,,-28.043,32.144,
+ZA528,2,District,District,DC28,Uthungulu,uthungulu-za528,ZA528,,ZA5,KZN,KwaZulu-Natal,,,5,105,,-28.763,31.516,
+ZA5281,3,Municipality,Municipality,KZN281,Mfolozi,mfolozi-za5281,ZA5281,,ZA528,DC28,Uthungulu,,,,17,,-28.554,32.131,
+ZA5282,3,Municipality,Municipality,KZN282,uMhlathuze,umhlathuze-za5282,ZA5282,,ZA528,DC28,Uthungulu,,,,34,,-28.717,31.932,
+ZA5284,3,Municipality,Municipality,KZN284,uMlalazi,umlalazi-za5284,ZA5284,,ZA528,DC28,Uthungulu,,,,27,,-28.936,31.407,
+ZA5285,3,Municipality,Municipality,KZN285,Mthonjaneni,mthonjaneni-za5285,ZA5285,,ZA528,DC28,Uthungulu,,,,13,,-28.573,31.429,
+ZA5286,3,Municipality,Municipality,KZN286,Nkandla,nkandla-za5286,ZA5286,,ZA528,DC28,Uthungulu,,,,14,,-28.647,30.965,
+ZA529,2,District,District,DC29,iLembe,ilembe-za529,ZA529,,ZA5,KZN,KwaZulu-Natal,,,4,77,,-29.241,31.234,
+ZA5291,3,Municipality,Municipality,KZN291,Mandeni,mandeni-za5291,ZA5291,,ZA529,DC29,iLembe,,,,18,,-29.12,31.474,
+ZA5292,3,Municipality,Municipality,KZN292,KwaDukuza,kwadukuza-za5292,ZA5292,,ZA529,DC29,iLembe,,,,29,,-29.354,31.28,
+ZA5293,3,Municipality,Municipality,KZN293,Ndwedwe,ndwedwe-za5293,ZA5293,,ZA529,DC29,iLembe,,,,19,,-29.402,31.027,
+ZA5294,3,Municipality,Municipality,KZN294,Maphumulo,maphumulo-za5294,ZA5294,,ZA529,DC29,iLembe,,,,11,,-29.104,31.06,
+ZA543,2,District,District,DC43,Sisonke,sisonke-za543,ZA543,,ZA5,KZN,KwaZulu-Natal,,,4,61,,-30.084,29.746,
+ZA5433,3,Municipality,Municipality,KZN433,Greater Kokstad,greater-kokstad-za5433,ZA5433,,ZA543,DC43,Sisonke,,,,10,,-30.288,29.386,
+ZA5434,3,Municipality,Municipality,KZN434,Ubuhlebezwe,ubuhlebezwe-za5434,ZA5434,,ZA543,DC43,Sisonke,,,,14,,-30.225,30.167,
+ZA5435,3,Municipality,Municipality,KZN435,Umzimkhulu,umzimkhulu-za5435,ZA5435,,ZA543,DC43,Sisonke,,,,22,,-30.275,29.723,
+ZA5436,3,Municipality,Municipality,KZN436,Dr Nkosazana Dlamini Zuma,dr-nkosazana-dlamini-zuma-za5436,ZA5436,,ZA543,DC43,Sisonke,,,,15,,-29.807,29.542,
+ZA595,2,District,District,ETH,eThekwini,ethekwini-za595,ZA595,,ZA5,KZN,KwaZulu-Natal,,,1,110,,-29.885,30.838,
+ZA5950,3,Municipality,Municipality,ETH,eThekwini,ethekwini-za5950,ZA5950,,ZA595,ETH,eThekwini,,,,110,,-29.885,30.838,
+ZA6,1,Province,Province,NW,North West,north-west-za6,ZA6,,,,,,4,18,407,,-26.371,25.237,https://openadmindata.org/za/provinces/north-west-za6/
+ZA637,2,District,District,DC37,Bojanala,bojanala-za637,ZA637,,ZA6,NW,North West,,,5,154,,-25.43,27.195,
+ZA6371,3,Municipality,Municipality,NW371,Moretele,moretele-za6371,ZA6371,,ZA637,DC37,Bojanala,,,,26,,-25.181,27.992,
+ZA6372,3,Municipality,Municipality,NW372,Local Municipality of Madibeng,local-municipality-of-madibeng-za6372,ZA6372,,ZA637,DC37,Bojanala,,,,41,,-25.431,27.774,
+ZA6373,3,Municipality,Municipality,NW373,Rustenburg,rustenburg-za6373,ZA6373,,ZA637,DC37,Bojanala,,,,45,,-25.702,27.333,
+ZA6374,3,Municipality,Municipality,NW374,Kgetlengrivier,kgetlengrivier-za6374,ZA6374,,ZA637,DC37,Bojanala,,,,8,,-25.751,26.805,
+ZA6375,3,Municipality,Municipality,NW375,Moses Kotane,moses-kotane-za6375,ZA6375,,ZA637,DC37,Bojanala,,,,34,,-25.121,26.952,
+ZA638,2,District,District,DC38,Ngaka Modiri Molema,ngaka-modiri-molema-za638,ZA638,,ZA6,NW,North West,,,5,103,,-25.802,25.754,
+ZA6381,3,Municipality,Municipality,NW381,Ratlou,ratlou-za6381,ZA6381,,ZA638,DC38,Ngaka Modiri Molema,,,,14,,-26.137,25.116,
+ZA6382,3,Municipality,Municipality,NW382,Tswaing,tswaing-za6382,ZA6382,,ZA638,DC38,Ngaka Modiri Molema,,,,15,,-26.585,25.675,
+ZA6383,3,Municipality,Municipality,NW383,Mafikeng,mafikeng-za6383,ZA6383,,ZA638,DC38,Ngaka Modiri Molema,,,,35,,-25.947,25.6,
+ZA6384,3,Municipality,Municipality,NW384,Ditsobotla,ditsobotla-za6384,ZA6384,,ZA638,DC38,Ngaka Modiri Molema,,,,20,,-26.129,26.191,
+ZA6385,3,Municipality,Municipality,NW385,Ramotshere Moiloa,ramotshere-moiloa-za6385,ZA6385,,ZA638,DC38,Ngaka Modiri Molema,,,,19,,-25.206,26.082,
+ZA639,2,District,District,DC39,Dr Ruth Segomotsi Mompati,dr-ruth-segomotsi-mompati-za639,ZA639,,ZA6,NW,North West,,,5,66,,-26.694,24.34,
+ZA6392,3,Municipality,Municipality,NW392,Naledi,naledi-za6392,ZA6392,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,10,,-26.814,24.788,
+ZA6393,3,Municipality,Municipality,NW393,Mamusa,mamusa-za6393,ZA6393,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,9,,-27.2,25.36,
+ZA6394,3,Municipality,Municipality,NW394,Greater Taung,greater-taung-za6394,ZA6394,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,24,,-27.55,24.532,
+ZA6396,3,Municipality,Municipality,NW396,Lekwa-Teemane,lekwa-teemane-za6396,ZA6396,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,8,,-27.661,25.334,
+ZA6397,3,Municipality,Municipality,NW397,Kagisano/Molopo,kagisanomolopo-za6397,ZA6397,,ZA639,DC39,Dr Ruth Segomotsi Mompati,,,,15,,-26.199,24.04,
+ZA640,2,District,District,DC40,Dr Kenneth Kaunda,dr-kenneth-kaunda-za640,ZA640,,ZA6,NW,North West,,,3,84,,-26.884,26.448,
+ZA6403,3,Municipality,Municipality,NW403,City of Matlosana,city-of-matlosana-za6403,ZA6403,,ZA640,DC40,Dr Kenneth Kaunda,,,,39,,-26.832,26.496,
+ZA6404,3,Municipality,Municipality,NW404,Maquassi Hills,maquassi-hills-za6404,ZA6404,,ZA640,DC40,Dr Kenneth Kaunda,,,,11,,-27.286,26.145,
+ZA6405,3,Municipality,Municipality,NW405,Ventersdorp/Tlokwe,ventersdorptlokwe-za6405,ZA6405,,ZA640,DC40,Dr Kenneth Kaunda,,,,34,,-26.506,26.908,
+ZA7,1,Province,Province,GT,Gauteng,gauteng-za7,ZA7,,,,,,5,9,529,,-26.018,28.012,https://openadmindata.org/za/provinces/gauteng-za7/
+ZA742,2,District,District,DC42,Sedibeng,sedibeng-za742,ZA742,,ZA7,GT,Gauteng,,,3,73,,-26.548,28.102,
+ZA7421,3,Municipality,Municipality,GT421,Emfuleni,emfuleni-za7421,ZA7421,,ZA742,DC42,Sedibeng,,,,45,,-26.609,27.825,
+ZA7422,3,Municipality,Municipality,GT422,Midvaal,midvaal-za7422,ZA7422,,ZA742,DC42,Sedibeng,,,,15,,-26.629,28.089,
+ZA7423,3,Municipality,Municipality,GT423,Lesedi,lesedi-za7423,ZA7423,,ZA742,DC42,Sedibeng,,,,13,,-26.424,28.656,
+ZA748,2,District,District,DC48,West Rand,west-rand-za748,ZA748,,ZA7,GT,Gauteng,,,3,102,,-26.223,27.513,
+ZA7481,3,Municipality,Municipality,GT481,Mogale City,mogale-city-za7481,ZA7481,,ZA748,DC48,West Rand,,,,39,,-26.004,27.687,
+ZA7484,3,Municipality,Municipality,GT484,Merafong City,merafong-city-za7484,ZA7484,,ZA748,DC48,West Rand,,,,28,,-26.369,27.374,
+ZA7485,3,Municipality,Municipality,GT485,Rand West City,rand-west-city-za7485,ZA7485,,ZA748,DC48,West Rand,,,,35,,-26.334,27.668,
+ZA797,2,District,District,EKU,Ekurhuleni,ekurhuleni-za797,ZA797,,ZA7,GT,Gauteng,,,1,112,,-26.185,28.321,
+ZA7970,3,Municipality,Municipality,EKU,Ekurhuleni,ekurhuleni-za7970,ZA7970,,ZA797,EKU,Ekurhuleni,,,,112,,-26.185,28.321,
+ZA798,2,District,District,JHB,City of Johannesburg,city-of-johannesburg-za798,ZA798,,ZA7,GT,Gauteng,,,1,135,,-26.215,27.919,
+ZA7980,3,Municipality,Municipality,JHB,City of Johannesburg,city-of-johannesburg-za7980,ZA7980,,ZA798,JHB,City of Johannesburg,,,,135,,-26.215,27.919,
+ZA799,2,District,District,TSH,City of Tshwane,city-of-tshwane-za799,ZA799,,ZA7,GT,Gauteng,,,1,107,,-25.594,28.303,
+ZA7990,3,Municipality,Municipality,TSH,City of Tshwane,city-of-tshwane-za7990,ZA7990,,ZA799,TSH,City of Tshwane,,,,107,,-25.594,28.303,
+ZA8,1,Province,Province,MP,Mpumalanga,mpumalanga-za8,ZA8,,,,,,3,17,400,,-25.745,30.147,https://openadmindata.org/za/provinces/mpumalanga-za8/
+ZA830,2,District,District,DC30,Gert Sibande,gert-sibande-za830,ZA830,,ZA8,MP,Mpumalanga,,,7,127,,-26.609,29.642,
+ZA8301,3,Municipality,Municipality,MP301,Chief Albert Luthuli,chief-albert-luthuli-za8301,ZA8301,,ZA830,DC30,Gert Sibande,,,,25,,-26.112,30.428,
+ZA8302,3,Municipality,Municipality,MP302,Msukaligwa,msukaligwa-za8302,ZA8302,,ZA830,DC30,Gert Sibande,,,,19,,-26.515,30.083,
+ZA8303,3,Municipality,Municipality,MP303,Mkhondo,mkhondo-za8303,ZA8303,,ZA830,DC30,Gert Sibande,,,,19,,-26.927,30.621,
+ZA8304,3,Municipality,Municipality,MP304,Dr Pixley Ka Isaka Seme,dr-pixley-ka-isaka-seme-za8304,ZA8304,,ZA830,DC30,Gert Sibande,,,,11,,-27.102,29.994,
+ZA8305,3,Municipality,Municipality,MP305,Lekwa,lekwa-za8305,ZA8305,,ZA830,DC30,Gert Sibande,,,,15,,-26.896,29.27,
+ZA8306,3,Municipality,Municipality,MP306,Dipaleseng,dipaleseng-za8306,ZA8306,,ZA830,DC30,Gert Sibande,,,,6,,-26.784,28.626,
+ZA8307,3,Municipality,Municipality,MP307,Govan Mbeki,govan-mbeki-za8307,ZA8307,,ZA830,DC30,Gert Sibande,,,,32,,-26.452,29.196,
+ZA831,2,District,District,DC31,Nkangala,nkangala-za831,ZA831,,ZA8,MP,Mpumalanga,,,6,143,,-25.643,29.839,
+ZA8311,3,Municipality,Municipality,MP311,Victor Khanye,victor-khanye-za8311,ZA8311,,ZA831,DC31,Nkangala,,,,9,,-26.106,28.72,
+ZA8312,3,Municipality,Municipality,MP312,Emalahleni,emalahleni-za8312,ZA8312,,ZA831,DC31,Nkangala,,,,34,,-26.018,29.161,
+ZA8313,3,Municipality,Municipality,MP313,Steve Tshwete,steve-tshwete-za8313,ZA8313,,ZA831,DC31,Nkangala,,,,29,,-25.831,29.558,
+ZA8314,3,Municipality,Municipality,MP314,Emakhazeni,emakhazeni-za8314,ZA8314,,ZA831,DC31,Nkangala,,,,8,,-25.569,30.131,
+ZA8315,3,Municipality,Municipality,MP315,Thembisile,thembisile-za8315,ZA8315,,ZA831,DC31,Nkangala,,,,32,,-25.49,28.937,
+ZA8316,3,Municipality,Municipality,MP316,Dr JS Moroka,dr-js-moroka-za8316,ZA8316,,ZA831,DC31,Nkangala,,,,31,,-25.115,28.936,
+ZA832,2,District,District,DC32,Ehlanzeni,ehlanzeni-za832,ZA832,,ZA8,MP,Mpumalanga,,,4,130,,-24.993,31.101,
+ZA8321,3,Municipality,Municipality,MP321,Thaba Chweu,thaba-chweu-za8321,ZA8321,,ZA832,DC32,Ehlanzeni,,,,14,,-24.975,30.601,
+ZA8324,3,Municipality,Municipality,MP324,Nkomazi,nkomazi-za8324,ZA8324,,ZA832,DC32,Ehlanzeni,,,,33,,-25.476,31.747,
+ZA8325,3,Municipality,Municipality,MP325,Bushbuckridge,bushbuckridge-za8325,ZA8325,,ZA832,DC32,Ehlanzeni,,,,38,,-24.585,31.408,
+ZA8326,3,Municipality,Municipality,MP326,Mbombela,mbombela-za8326,ZA8326,,ZA832,DC32,Ehlanzeni,,,,45,,-25.447,30.999,
+ZA9,1,Province,Province,LIM,Limpopo,limpopo-za9,ZA9,,,,,,5,22,566,,-23.774,29.342,https://openadmindata.org/za/provinces/limpopo-za9/
+ZA933,2,District,District,DC33,Mopani,mopani-za933,ZA933,,ZA9,LIM,Limpopo,,,5,129,,-23.825,30.815,
+ZA9331,3,Municipality,Municipality,LIM331,Greater Giyani,greater-giyani-za9331,ZA9331,,ZA933,DC33,Mopani,,,,31,,-23.386,30.839,
+ZA9332,3,Municipality,Municipality,LIM332,Greater Letaba,greater-letaba-za9332,ZA9332,,ZA933,DC33,Mopani,,,,30,,-23.534,30.228,
+ZA9333,3,Municipality,Municipality,LIM333,Greater Tzaneen,greater-tzaneen-za9333,ZA9333,,ZA933,DC33,Mopani,,,,35,,-23.833,30.231,
+ZA9334,3,Municipality,Municipality,LIM334,Ba-Phalaborwa,ba-phalaborwa-za9334,ZA9334,,ZA933,DC33,Mopani,,,,19,,-23.681,31.331,
+ZA9335,3,Municipality,Municipality,LIM335,Maruleng,maruleng-za9335,ZA9335,,ZA933,DC33,Mopani,,,,14,,-24.27,30.711,
+ZA934,2,District,District,DC34,Vhembe,vhembe-za934,ZA934,,ZA9,LIM,Limpopo,,,4,127,,-22.79,30.329,
+ZA9341,3,Municipality,Municipality,LIM341,Musina,musina-za9341,ZA9341,,ZA934,DC34,Vhembe,,,,12,,-22.472,30.122,
+ZA9343,3,Municipality,Municipality,LIM343,Thulamela,thulamela-za9343,ZA9343,,ZA934,DC34,Vhembe,,,,41,,-22.785,30.512,
+ZA9344,3,Municipality,Municipality,LIM344,Makhado,makhado-za9344,ZA9344,,ZA934,DC34,Vhembe,,,,38,,-23.02,29.804,
+ZA9345,3,Municipality,Municipality,LIM345,Collins Chabane,collins-chabane-za9345,ZA9345,,ZA934,DC34,Vhembe,,,,36,,-22.96,31.06,
+ZA935,2,District,District,DC35,Capricorn,capricorn-za935,ZA935,,ZA9,LIM,Limpopo,,,4,113,,-23.543,29.476,
+ZA9351,3,Municipality,Municipality,LIM351,Blouberg,blouberg-za9351,ZA9351,,ZA935,DC35,Capricorn,,,,22,,-23.018,28.757,
+ZA9353,3,Municipality,Municipality,LIM353,Molemole,molemole-za9353,ZA9353,,ZA935,DC35,Capricorn,,,,16,,-23.525,29.55,
+ZA9354,3,Municipality,Municipality,LIM354,Polokwane,polokwane-za9354,ZA9354,,ZA935,DC35,Capricorn,,,,45,,-23.912,29.468,
+ZA9355,3,Municipality,Municipality,LIM355,Lepele-Nkumpi,lepele-nkumpi-za9355,ZA9355,,ZA935,DC35,Capricorn,,,,30,,-24.292,29.55,
+ZA936,2,District,District,DC36,Waterberg,waterberg-za936,ZA936,,ZA9,LIM,Limpopo,,,5,80,,-24.067,28.021,
+ZA9361,3,Municipality,Municipality,LIM361,Thabazimbi,thabazimbi-za9361,ZA9361,,ZA936,DC36,Waterberg,,,,12,,-24.393,27.069,
+ZA9362,3,Municipality,Municipality,LIM362,Lephalale,lephalale-za9362,ZA9362,,ZA936,DC36,Waterberg,,,,13,,-23.634,27.619,
+ZA9366,3,Municipality,Municipality,LIM366,Bela-Bela,bela-bela-za9366,ZA9366,,ZA936,DC36,Waterberg,,,,9,,-24.95,28.349,
+ZA9367,3,Municipality,Municipality,LIM367,Mogalakwena,mogalakwena-za9367,ZA9367,,ZA936,DC36,Waterberg,,,,32,,-23.873,28.653,
+ZA9368,3,Municipality,Municipality,LIM368,Modimolle/Mookgophong,modimollemookgophong-za9368,ZA9368,,ZA936,DC36,Waterberg,,,,14,,-24.484,28.526,
+ZA947,2,District,District,DC47,Sekhukhune,sekhukhune-za947,ZA947,,ZA9,LIM,Limpopo,,,4,117,,-24.828,29.936,
+ZA9471,3,Municipality,Municipality,LIM471,Ephraim Mogale,ephraim-mogale-za9471,ZA9471,,ZA947,DC47,Sekhukhune,,,,16,,-24.858,29.458,
+ZA9472,3,Municipality,Municipality,LIM472,Elias Motsoaledi,elias-motsoaledi-za9472,ZA9472,,ZA947,DC47,Sekhukhune,,,,31,,-25.17,29.525,
+ZA9473,3,Municipality,Municipality,LIM473,Makhuduthamaga,makhuduthamaga-za9473,ZA9473,,ZA947,DC47,Sekhukhune,,,,31,,-24.737,29.799,
+ZA9476,3,Municipality,Municipality,LIM476,Greater Tubatse/Fetakgomo,greater-tubatsefetakgomo-za9476,ZA9476,,ZA947,DC47,Sekhukhune,,,,39,,-24.664,30.406,

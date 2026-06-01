@@ -27,5 +27,9 @@
     "lon": "30.461"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/za/provinces/kwazulu-natal-za5/",
+    "api": "https://openadmindata.org/api/za/"
+  }
 }

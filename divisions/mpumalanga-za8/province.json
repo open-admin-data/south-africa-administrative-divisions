@@ -27,5 +27,9 @@
     "lon": "30.147"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/za/provinces/mpumalanga-za8/",
+    "api": "https://openadmindata.org/api/za/"
+  }
 }
