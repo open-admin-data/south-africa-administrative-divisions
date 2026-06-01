@@ -1,0 +1,56 @@
+{
+  "id": "ZA2442",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC442",
+    "en": "Umzimvubu",
+    "slug": "umzimvubu-za2442"
+  },
+  "code": {
+    "id": "ZA2442",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA244",
+    "level": 2,
+    "name": {
+      "local": "DC44",
+      "en": "Alfred Nzo",
+      "slug": "alfred-nzo-za244"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA244",
+      "level": 2,
+      "name": {
+        "local": "DC44",
+        "en": "Alfred Nzo",
+        "slug": "alfred-nzo-za244"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.825",
+    "lon": "28.922"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA1034001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1034001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1034",
+      "level": 3,
+      "name": {
+        "local": "WC034",
+        "en": "Swellendam",
+        "slug": "swellendam-za1034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1034",
+        "level": 3,
+        "name": {
+          "local": "WC034",
+          "en": "Swellendam",
+          "slug": "swellendam-za1034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.096",
+      "lon": "20.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1034002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1034002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1034",
+      "level": 3,
+      "name": {
+        "local": "WC034",
+        "en": "Swellendam",
+        "slug": "swellendam-za1034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1034",
+        "level": 3,
+        "name": {
+          "local": "WC034",
+          "en": "Swellendam",
+          "slug": "swellendam-za1034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.799",
+      "lon": "20.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1034003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1034003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1034",
+      "level": 3,
+      "name": {
+        "local": "WC034",
+        "en": "Swellendam",
+        "slug": "swellendam-za1034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1034",
+        "level": 3,
+        "name": {
+          "local": "WC034",
+          "en": "Swellendam",
+          "slug": "swellendam-za1034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.204",
+      "lon": "20.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1034004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1034004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1034",
+      "level": 3,
+      "name": {
+        "local": "WC034",
+        "en": "Swellendam",
+        "slug": "swellendam-za1034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1034",
+        "level": 3,
+        "name": {
+          "local": "WC034",
+          "en": "Swellendam",
+          "slug": "swellendam-za1034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.025",
+      "lon": "20.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1034005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1034005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1034",
+      "level": 3,
+      "name": {
+        "local": "WC034",
+        "en": "Swellendam",
+        "slug": "swellendam-za1034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1034",
+        "level": 3,
+        "name": {
+          "local": "WC034",
+          "en": "Swellendam",
+          "slug": "swellendam-za1034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.059",
+      "lon": "20.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1034006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1034006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1034",
+      "level": 3,
+      "name": {
+        "local": "WC034",
+        "en": "Swellendam",
+        "slug": "swellendam-za1034"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1034",
+        "level": 3,
+        "name": {
+          "local": "WC034",
+          "en": "Swellendam",
+          "slug": "swellendam-za1034"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.039",
+      "lon": "20.438"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

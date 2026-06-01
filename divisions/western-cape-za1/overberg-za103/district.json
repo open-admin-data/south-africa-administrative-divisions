@@ -1,0 +1,48 @@
+{
+  "id": "ZA103",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC3",
+    "en": "Overberg",
+    "slug": "overberg-za103"
+  },
+  "code": {
+    "id": "ZA103",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA1",
+    "level": 1,
+    "name": {
+      "local": "WC",
+      "en": "Western Cape",
+      "slug": "western-cape-za1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 39
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.228",
+    "lon": "19.773"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "ZA1024001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1024001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.942",
+      "lon": "19.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA1024010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.925",
+      "lon": "18.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA1024011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.935",
+      "lon": "18.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA1024012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.922",
+      "lon": "18.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA1024013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.915",
+      "lon": "18.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA1024014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.916",
+      "lon": "18.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA1024015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.92",
+      "lon": "18.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA1024016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.913",
+      "lon": "18.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA1024017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.908",
+      "lon": "18.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA1024018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.817",
+      "lon": "18.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA1024019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.865",
+      "lon": "18.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1024002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.892",
+      "lon": "19.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA1024020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.992",
+      "lon": "18.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA1024021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.993",
+      "lon": "18.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA1024022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.952",
+      "lon": "18.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1024003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.884",
+      "lon": "18.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1024004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.921",
+      "lon": "18.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1024005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.951",
+      "lon": "18.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1024006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.877",
+      "lon": "18.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1024007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.933",
+      "lon": "18.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1024008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.936",
+      "lon": "18.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1024009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1024009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1024",
+      "level": 3,
+      "name": {
+        "local": "WC024",
+        "en": "Stellenbosch",
+        "slug": "stellenbosch-za1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1024",
+        "level": 3,
+        "name": {
+          "local": "WC024",
+          "en": "Stellenbosch",
+          "slug": "stellenbosch-za1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.937",
+      "lon": "18.861"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

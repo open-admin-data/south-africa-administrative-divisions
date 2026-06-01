@@ -1,0 +1,7058 @@
+[
+  {
+    "id": "ZA7970001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA7970001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.943",
+      "lon": "28.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA7970010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.021",
+      "lon": "28.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970100",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "100",
+      "en": "100",
+      "slug": "100"
+    },
+    "code": {
+      "id": "ZA7970100",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.998",
+      "lon": "28.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970101",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "101",
+      "en": "101",
+      "slug": "101"
+    },
+    "code": {
+      "id": "ZA7970101",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.394",
+      "lon": "28.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970102",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "102",
+      "en": "102",
+      "slug": "102"
+    },
+    "code": {
+      "id": "ZA7970102",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.974",
+      "lon": "28.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970103",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "103",
+      "en": "103",
+      "slug": "103"
+    },
+    "code": {
+      "id": "ZA7970103",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.386",
+      "lon": "28.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970104",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "104",
+      "en": "104",
+      "slug": "104"
+    },
+    "code": {
+      "id": "ZA7970104",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.086",
+      "lon": "28.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970105",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "105",
+      "en": "105",
+      "slug": "105"
+    },
+    "code": {
+      "id": "ZA7970105",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.266",
+      "lon": "28.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970106",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "106",
+      "en": "106",
+      "slug": "106"
+    },
+    "code": {
+      "id": "ZA7970106",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.275",
+      "lon": "28.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970107",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "107",
+      "en": "107",
+      "slug": "107"
+    },
+    "code": {
+      "id": "ZA7970107",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.332",
+      "lon": "28.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970108",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "108",
+      "en": "108",
+      "slug": "108"
+    },
+    "code": {
+      "id": "ZA7970108",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.382",
+      "lon": "28.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970109",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "109",
+      "en": "109",
+      "slug": "109"
+    },
+    "code": {
+      "id": "ZA7970109",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.119",
+      "lon": "28.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA7970011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.022",
+      "lon": "28.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970110",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "110",
+      "en": "110",
+      "slug": "110"
+    },
+    "code": {
+      "id": "ZA7970110",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.153",
+      "lon": "28.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970111",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "111",
+      "en": "111",
+      "slug": "111"
+    },
+    "code": {
+      "id": "ZA7970111",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.344",
+      "lon": "28.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970112",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "112",
+      "en": "112",
+      "slug": "112"
+    },
+    "code": {
+      "id": "ZA7970112",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.366",
+      "lon": "28.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA7970012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.047",
+      "lon": "28.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA7970013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.058",
+      "lon": "28.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA7970014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.025",
+      "lon": "28.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA7970015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.068",
+      "lon": "28.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA7970016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.087",
+      "lon": "28.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA7970017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.139",
+      "lon": "28.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA7970018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.134",
+      "lon": "28.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA7970019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.141",
+      "lon": "28.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA7970002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.991",
+      "lon": "28.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA7970020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.173",
+      "lon": "28.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA7970021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.196",
+      "lon": "28.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA7970022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.194",
+      "lon": "28.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA7970023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.129",
+      "lon": "28.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA7970024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.127",
+      "lon": "28.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA7970025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.033",
+      "lon": "28.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA7970026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.095",
+      "lon": "28.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA7970027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.159",
+      "lon": "28.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA7970028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.178",
+      "lon": "28.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA7970029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.213",
+      "lon": "28.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA7970003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.978",
+      "lon": "28.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA7970030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.22",
+      "lon": "28.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA7970031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.245",
+      "lon": "28.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA7970032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.229",
+      "lon": "28.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA7970033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.194",
+      "lon": "28.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA7970034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.228",
+      "lon": "28.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA7970035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.22",
+      "lon": "28.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA7970036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.207",
+      "lon": "28.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA7970037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.268",
+      "lon": "28.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA7970038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.332",
+      "lon": "28.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA7970039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.257",
+      "lon": "28.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA7970004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.011",
+      "lon": "28.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970040",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "40",
+      "en": "40",
+      "slug": "40"
+    },
+    "code": {
+      "id": "ZA7970040",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.294",
+      "lon": "28.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970041",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "41",
+      "en": "41",
+      "slug": "41"
+    },
+    "code": {
+      "id": "ZA7970041",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.307",
+      "lon": "28.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970042",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "42",
+      "en": "42",
+      "slug": "42"
+    },
+    "code": {
+      "id": "ZA7970042",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.261",
+      "lon": "28.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970043",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "43",
+      "en": "43",
+      "slug": "43"
+    },
+    "code": {
+      "id": "ZA7970043",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.282",
+      "lon": "28.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970044",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "44",
+      "en": "44",
+      "slug": "44"
+    },
+    "code": {
+      "id": "ZA7970044",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.357",
+      "lon": "28.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970045",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "45",
+      "en": "45",
+      "slug": "45"
+    },
+    "code": {
+      "id": "ZA7970045",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.338",
+      "lon": "28.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970046",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "46",
+      "en": "46",
+      "slug": "46"
+    },
+    "code": {
+      "id": "ZA7970046",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.359",
+      "lon": "28.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970047",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "47",
+      "en": "47",
+      "slug": "47"
+    },
+    "code": {
+      "id": "ZA7970047",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.369",
+      "lon": "28.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970048",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "48",
+      "en": "48",
+      "slug": "48"
+    },
+    "code": {
+      "id": "ZA7970048",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.351",
+      "lon": "28.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970049",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "49",
+      "en": "49",
+      "slug": "49"
+    },
+    "code": {
+      "id": "ZA7970049",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.333",
+      "lon": "28.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA7970005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.007",
+      "lon": "28.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970050",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "50",
+      "en": "50",
+      "slug": "50"
+    },
+    "code": {
+      "id": "ZA7970050",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.32",
+      "lon": "28.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970051",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "51",
+      "en": "51",
+      "slug": "51"
+    },
+    "code": {
+      "id": "ZA7970051",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.307",
+      "lon": "28.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970052",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "52",
+      "en": "52",
+      "slug": "52"
+    },
+    "code": {
+      "id": "ZA7970052",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.325",
+      "lon": "28.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970053",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "53",
+      "en": "53",
+      "slug": "53"
+    },
+    "code": {
+      "id": "ZA7970053",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.386",
+      "lon": "28.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970054",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "54",
+      "en": "54",
+      "slug": "54"
+    },
+    "code": {
+      "id": "ZA7970054",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.342",
+      "lon": "28.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970055",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "55",
+      "en": "55",
+      "slug": "55"
+    },
+    "code": {
+      "id": "ZA7970055",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.345",
+      "lon": "28.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970056",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "56",
+      "en": "56",
+      "slug": "56"
+    },
+    "code": {
+      "id": "ZA7970056",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.353",
+      "lon": "28.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970057",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "57",
+      "en": "57",
+      "slug": "57"
+    },
+    "code": {
+      "id": "ZA7970057",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.372",
+      "lon": "28.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970058",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "58",
+      "en": "58",
+      "slug": "58"
+    },
+    "code": {
+      "id": "ZA7970058",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.398",
+      "lon": "28.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970059",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "59",
+      "en": "59",
+      "slug": "59"
+    },
+    "code": {
+      "id": "ZA7970059",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.363",
+      "lon": "28.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA7970006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.01",
+      "lon": "28.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970060",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "60",
+      "en": "60",
+      "slug": "60"
+    },
+    "code": {
+      "id": "ZA7970060",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.371",
+      "lon": "28.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970061",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "61",
+      "en": "61",
+      "slug": "61"
+    },
+    "code": {
+      "id": "ZA7970061",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.417",
+      "lon": "28.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970062",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "62",
+      "en": "62",
+      "slug": "62"
+    },
+    "code": {
+      "id": "ZA7970062",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.415",
+      "lon": "28.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970063",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "63",
+      "en": "63",
+      "slug": "63"
+    },
+    "code": {
+      "id": "ZA7970063",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.377",
+      "lon": "28.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970064",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "64",
+      "en": "64",
+      "slug": "64"
+    },
+    "code": {
+      "id": "ZA7970064",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.376",
+      "lon": "28.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970065",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "65",
+      "en": "65",
+      "slug": "65"
+    },
+    "code": {
+      "id": "ZA7970065",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.093",
+      "lon": "28.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970066",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "66",
+      "en": "66",
+      "slug": "66"
+    },
+    "code": {
+      "id": "ZA7970066",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.115",
+      "lon": "28.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970067",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "67",
+      "en": "67",
+      "slug": "67"
+    },
+    "code": {
+      "id": "ZA7970067",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.127",
+      "lon": "28.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970068",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "68",
+      "en": "68",
+      "slug": "68"
+    },
+    "code": {
+      "id": "ZA7970068",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.141",
+      "lon": "28.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970069",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "69",
+      "en": "69",
+      "slug": "69"
+    },
+    "code": {
+      "id": "ZA7970069",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.139",
+      "lon": "28.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA7970007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26",
+      "lon": "28.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970070",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "70",
+      "en": "70",
+      "slug": "70"
+    },
+    "code": {
+      "id": "ZA7970070",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.147",
+      "lon": "28.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970071",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "71",
+      "en": "71",
+      "slug": "71"
+    },
+    "code": {
+      "id": "ZA7970071",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.172",
+      "lon": "28.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970072",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "72",
+      "en": "72",
+      "slug": "72"
+    },
+    "code": {
+      "id": "ZA7970072",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.196",
+      "lon": "28.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970073",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "73",
+      "en": "73",
+      "slug": "73"
+    },
+    "code": {
+      "id": "ZA7970073",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.191",
+      "lon": "28.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970074",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "74",
+      "en": "74",
+      "slug": "74"
+    },
+    "code": {
+      "id": "ZA7970074",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.263",
+      "lon": "28.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970075",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "75",
+      "en": "75",
+      "slug": "75"
+    },
+    "code": {
+      "id": "ZA7970075",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.202",
+      "lon": "28.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970076",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "76",
+      "en": "76",
+      "slug": "76"
+    },
+    "code": {
+      "id": "ZA7970076",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.301",
+      "lon": "28.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970077",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "77",
+      "en": "77",
+      "slug": "77"
+    },
+    "code": {
+      "id": "ZA7970077",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.3",
+      "lon": "28.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970078",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "78",
+      "en": "78",
+      "slug": "78"
+    },
+    "code": {
+      "id": "ZA7970078",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.296",
+      "lon": "28.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970079",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "79",
+      "en": "79",
+      "slug": "79"
+    },
+    "code": {
+      "id": "ZA7970079",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.307",
+      "lon": "28.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA7970008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.026",
+      "lon": "28.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970080",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "80",
+      "en": "80",
+      "slug": "80"
+    },
+    "code": {
+      "id": "ZA7970080",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.313",
+      "lon": "28.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970081",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "81",
+      "en": "81",
+      "slug": "81"
+    },
+    "code": {
+      "id": "ZA7970081",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.337",
+      "lon": "28.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970082",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "82",
+      "en": "82",
+      "slug": "82"
+    },
+    "code": {
+      "id": "ZA7970082",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.322",
+      "lon": "28.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970083",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "83",
+      "en": "83",
+      "slug": "83"
+    },
+    "code": {
+      "id": "ZA7970083",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.357",
+      "lon": "28.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970084",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "84",
+      "en": "84",
+      "slug": "84"
+    },
+    "code": {
+      "id": "ZA7970084",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.375",
+      "lon": "28.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970085",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "85",
+      "en": "85",
+      "slug": "85"
+    },
+    "code": {
+      "id": "ZA7970085",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.363",
+      "lon": "28.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970086",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "86",
+      "en": "86",
+      "slug": "86"
+    },
+    "code": {
+      "id": "ZA7970086",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.373",
+      "lon": "28.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970087",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "87",
+      "en": "87",
+      "slug": "87"
+    },
+    "code": {
+      "id": "ZA7970087",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.391",
+      "lon": "28.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970088",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "88",
+      "en": "88",
+      "slug": "88"
+    },
+    "code": {
+      "id": "ZA7970088",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.389",
+      "lon": "28.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970089",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "89",
+      "en": "89",
+      "slug": "89"
+    },
+    "code": {
+      "id": "ZA7970089",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.974",
+      "lon": "28.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA7970009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.01",
+      "lon": "28.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970090",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "90",
+      "en": "90",
+      "slug": "90"
+    },
+    "code": {
+      "id": "ZA7970090",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.03",
+      "lon": "28.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970091",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "91",
+      "en": "91",
+      "slug": "91"
+    },
+    "code": {
+      "id": "ZA7970091",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.055",
+      "lon": "28.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970092",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "92",
+      "en": "92",
+      "slug": "92"
+    },
+    "code": {
+      "id": "ZA7970092",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.163",
+      "lon": "28.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970093",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "93",
+      "en": "93",
+      "slug": "93"
+    },
+    "code": {
+      "id": "ZA7970093",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.212",
+      "lon": "28.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970094",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "94",
+      "en": "94",
+      "slug": "94"
+    },
+    "code": {
+      "id": "ZA7970094",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.32",
+      "lon": "28.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970095",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "95",
+      "en": "95",
+      "slug": "95"
+    },
+    "code": {
+      "id": "ZA7970095",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.327",
+      "lon": "28.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970096",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "96",
+      "en": "96",
+      "slug": "96"
+    },
+    "code": {
+      "id": "ZA7970096",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.124",
+      "lon": "28.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970097",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "97",
+      "en": "97",
+      "slug": "97"
+    },
+    "code": {
+      "id": "ZA7970097",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.229",
+      "lon": "28.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970098",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "98",
+      "en": "98",
+      "slug": "98"
+    },
+    "code": {
+      "id": "ZA7970098",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.387",
+      "lon": "28.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7970099",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "99",
+      "en": "99",
+      "slug": "99"
+    },
+    "code": {
+      "id": "ZA7970099",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7970",
+      "level": 3,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za7970"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA797",
+        "level": 2,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za797"
+        }
+      },
+      {
+        "id": "ZA7970",
+        "level": 3,
+        "name": {
+          "local": "EKU",
+          "en": "Ekurhuleni",
+          "slug": "ekurhuleni-za7970"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.339",
+      "lon": "28.301"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

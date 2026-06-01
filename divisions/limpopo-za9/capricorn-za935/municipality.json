@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA9351",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM351",
+      "en": "Blouberg",
+      "slug": "blouberg-za9351"
+    },
+    "code": {
+      "id": "ZA9351",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA935",
+      "level": 2,
+      "name": {
+        "local": "DC35",
+        "en": "Capricorn",
+        "slug": "capricorn-za935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.018",
+      "lon": "28.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM355",
+      "en": "Lepele-Nkumpi",
+      "slug": "lepele-nkumpi-za9355"
+    },
+    "code": {
+      "id": "ZA9355",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA935",
+      "level": 2,
+      "name": {
+        "local": "DC35",
+        "en": "Capricorn",
+        "slug": "capricorn-za935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.292",
+      "lon": "29.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM353",
+      "en": "Molemole",
+      "slug": "molemole-za9353"
+    },
+    "code": {
+      "id": "ZA9353",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA935",
+      "level": 2,
+      "name": {
+        "local": "DC35",
+        "en": "Capricorn",
+        "slug": "capricorn-za935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.525",
+      "lon": "29.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM354",
+      "en": "Polokwane",
+      "slug": "polokwane-za9354"
+    },
+    "code": {
+      "id": "ZA9354",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA935",
+      "level": 2,
+      "name": {
+        "local": "DC35",
+        "en": "Capricorn",
+        "slug": "capricorn-za935"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.912",
+      "lon": "29.468"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA2109",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC109",
+    "en": "Kou-Kamma",
+    "slug": "kou-kamma-za2109"
+  },
+  "code": {
+    "id": "ZA2109",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA210",
+    "level": 2,
+    "name": {
+      "local": "DC10",
+      "en": "Cacadu",
+      "slug": "cacadu-za210"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.851",
+    "lon": "24.148"
+  },
+  "metadata": {},
+  "source": {}
+}

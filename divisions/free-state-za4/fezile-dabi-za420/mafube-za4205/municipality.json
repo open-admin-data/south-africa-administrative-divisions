@@ -1,0 +1,56 @@
+{
+  "id": "ZA4205",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "FS205",
+    "en": "Mafube",
+    "slug": "mafube-za4205"
+  },
+  "code": {
+    "id": "ZA4205",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA420",
+    "level": 2,
+    "name": {
+      "local": "DC20",
+      "en": "Fezile Dabi",
+      "slug": "fezile-dabi-za420"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    {
+      "id": "ZA420",
+      "level": 2,
+      "name": {
+        "local": "DC20",
+        "en": "Fezile Dabi",
+        "slug": "fezile-dabi-za420"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.281",
+    "lon": "28.6"
+  },
+  "metadata": {},
+  "source": {}
+}

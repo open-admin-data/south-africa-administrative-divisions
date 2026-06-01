@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZA8304001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8304001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.347",
+      "lon": "29.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8304010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.107",
+      "lon": "30.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8304011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.101",
+      "lon": "29.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8304002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.365",
+      "lon": "29.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8304003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.376",
+      "lon": "29.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8304004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.248",
+      "lon": "29.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8304005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.359",
+      "lon": "30.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8304006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.255",
+      "lon": "29.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8304007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.908",
+      "lon": "30.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8304008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.94",
+      "lon": "29.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8304009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8304009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8304",
+      "level": 3,
+      "name": {
+        "local": "MP304",
+        "en": "Dr Pixley Ka Isaka Seme",
+        "slug": "dr-pixley-ka-isaka-seme-za8304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8304",
+        "level": 3,
+        "name": {
+          "local": "MP304",
+          "en": "Dr Pixley Ka Isaka Seme",
+          "slug": "dr-pixley-ka-isaka-seme-za8304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.125",
+      "lon": "29.974"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZA5214001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5214001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.533",
+      "lon": "30.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5214010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.708",
+      "lon": "29.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5214002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.602",
+      "lon": "30.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5214003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.582",
+      "lon": "29.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5214004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.644",
+      "lon": "29.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5214005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.773",
+      "lon": "29.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5214006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.68",
+      "lon": "29.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5214007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.6",
+      "lon": "29.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5214008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.642",
+      "lon": "29.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5214009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5214",
+      "level": 3,
+      "name": {
+        "local": "KZN214",
+        "en": "uMuziwabantu",
+        "slug": "umuziwabantu-za5214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5214",
+        "level": 3,
+        "name": {
+          "local": "KZN214",
+          "en": "uMuziwabantu",
+          "slug": "umuziwabantu-za5214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.686",
+      "lon": "29.757"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

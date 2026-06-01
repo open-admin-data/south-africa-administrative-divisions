@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZA4195001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4195001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4195",
+      "level": 3,
+      "name": {
+        "local": "FS195",
+        "en": "Phumelela",
+        "slug": "phumelela-za4195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4195",
+        "level": 3,
+        "name": {
+          "local": "FS195",
+          "en": "Phumelela",
+          "slug": "phumelela-za4195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.673",
+      "lon": "29.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4195002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4195002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4195",
+      "level": 3,
+      "name": {
+        "local": "FS195",
+        "en": "Phumelela",
+        "slug": "phumelela-za4195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4195",
+        "level": 3,
+        "name": {
+          "local": "FS195",
+          "en": "Phumelela",
+          "slug": "phumelela-za4195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.47",
+      "lon": "29.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4195003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4195003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4195",
+      "level": 3,
+      "name": {
+        "local": "FS195",
+        "en": "Phumelela",
+        "slug": "phumelela-za4195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4195",
+        "level": 3,
+        "name": {
+          "local": "FS195",
+          "en": "Phumelela",
+          "slug": "phumelela-za4195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.445",
+      "lon": "29.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4195004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4195004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4195",
+      "level": 3,
+      "name": {
+        "local": "FS195",
+        "en": "Phumelela",
+        "slug": "phumelela-za4195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4195",
+        "level": 3,
+        "name": {
+          "local": "FS195",
+          "en": "Phumelela",
+          "slug": "phumelela-za4195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.415",
+      "lon": "29.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4195005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4195005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4195",
+      "level": 3,
+      "name": {
+        "local": "FS195",
+        "en": "Phumelela",
+        "slug": "phumelela-za4195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4195",
+        "level": 3,
+        "name": {
+          "local": "FS195",
+          "en": "Phumelela",
+          "slug": "phumelela-za4195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.877",
+      "lon": "29.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4195006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4195006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4195",
+      "level": 3,
+      "name": {
+        "local": "FS195",
+        "en": "Phumelela",
+        "slug": "phumelela-za4195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4195",
+        "level": 3,
+        "name": {
+          "local": "FS195",
+          "en": "Phumelela",
+          "slug": "phumelela-za4195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.842",
+      "lon": "28.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4195007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4195007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4195",
+      "level": 3,
+      "name": {
+        "local": "FS195",
+        "en": "Phumelela",
+        "slug": "phumelela-za4195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4195",
+        "level": 3,
+        "name": {
+          "local": "FS195",
+          "en": "Phumelela",
+          "slug": "phumelela-za4195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.662",
+      "lon": "28.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4195008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4195008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4195",
+      "level": 3,
+      "name": {
+        "local": "FS195",
+        "en": "Phumelela",
+        "slug": "phumelela-za4195"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4195",
+        "level": 3,
+        "name": {
+          "local": "FS195",
+          "en": "Phumelela",
+          "slug": "phumelela-za4195"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.413",
+      "lon": "29.45"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

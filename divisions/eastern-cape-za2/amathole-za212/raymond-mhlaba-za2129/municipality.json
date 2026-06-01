@@ -1,0 +1,56 @@
+{
+  "id": "ZA2129",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC129",
+    "en": "Raymond Mhlaba",
+    "slug": "raymond-mhlaba-za2129"
+  },
+  "code": {
+    "id": "ZA2129",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA212",
+    "level": 2,
+    "name": {
+      "local": "DC12",
+      "en": "Amathole",
+      "slug": "amathole-za212"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA212",
+      "level": 2,
+      "name": {
+        "local": "DC12",
+        "en": "Amathole",
+        "slug": "amathole-za212"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 23
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.698",
+    "lon": "26.553"
+  },
+  "metadata": {},
+  "source": {}
+}

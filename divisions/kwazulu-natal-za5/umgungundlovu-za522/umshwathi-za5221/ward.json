@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZA5221001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5221001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.339",
+      "lon": "30.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5221010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.511",
+      "lon": "30.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5221011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.482",
+      "lon": "30.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5221012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.479",
+      "lon": "30.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5221013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.53",
+      "lon": "30.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5221014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.359",
+      "lon": "30.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5221002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.326",
+      "lon": "30.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5221003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.246",
+      "lon": "30.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5221004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.311",
+      "lon": "30.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5221005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.392",
+      "lon": "30.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5221006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.568",
+      "lon": "30.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5221007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.419",
+      "lon": "30.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5221008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.552",
+      "lon": "30.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5221009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5221009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5221",
+      "level": 3,
+      "name": {
+        "local": "KZN221",
+        "en": "uMshwathi",
+        "slug": "umshwathi-za5221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5221",
+        "level": 3,
+        "name": {
+          "local": "KZN221",
+          "en": "uMshwathi",
+          "slug": "umshwathi-za5221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.395",
+      "lon": "30.52"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

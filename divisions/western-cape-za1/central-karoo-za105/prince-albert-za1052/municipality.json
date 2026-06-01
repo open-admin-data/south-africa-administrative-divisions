@@ -1,0 +1,56 @@
+{
+  "id": "ZA1052",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC052",
+    "en": "Prince Albert",
+    "slug": "prince-albert-za1052"
+  },
+  "code": {
+    "id": "ZA1052",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA105",
+    "level": 2,
+    "name": {
+      "local": "DC5",
+      "en": "Central Karoo",
+      "slug": "central-karoo-za105"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA105",
+      "level": 2,
+      "name": {
+        "local": "DC5",
+        "en": "Central Karoo",
+        "slug": "central-karoo-za105"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.993",
+    "lon": "22.122"
+  },
+  "metadata": {},
+  "source": {}
+}

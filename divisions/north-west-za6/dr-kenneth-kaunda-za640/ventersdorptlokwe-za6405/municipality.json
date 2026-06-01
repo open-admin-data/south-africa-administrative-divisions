@@ -1,0 +1,56 @@
+{
+  "id": "ZA6405",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "NW405",
+    "en": "Ventersdorp/Tlokwe",
+    "slug": "ventersdorptlokwe-za6405"
+  },
+  "code": {
+    "id": "ZA6405",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA640",
+    "level": 2,
+    "name": {
+      "local": "DC40",
+      "en": "Dr Kenneth Kaunda",
+      "slug": "dr-kenneth-kaunda-za640"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    },
+    {
+      "id": "ZA640",
+      "level": 2,
+      "name": {
+        "local": "DC40",
+        "en": "Dr Kenneth Kaunda",
+        "slug": "dr-kenneth-kaunda-za640"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 34
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.506",
+    "lon": "26.908"
+  },
+  "metadata": {},
+  "source": {}
+}

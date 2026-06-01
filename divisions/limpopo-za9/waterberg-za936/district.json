@@ -1,0 +1,48 @@
+{
+  "id": "ZA936",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC36",
+    "en": "Waterberg",
+    "slug": "waterberg-za936"
+  },
+  "code": {
+    "id": "ZA936",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA9",
+    "level": 1,
+    "name": {
+      "local": "LIM",
+      "en": "Limpopo",
+      "slug": "limpopo-za9"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 5,
+    "ward": 80
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.067",
+    "lon": "28.021"
+  },
+  "metadata": {},
+  "source": {}
+}

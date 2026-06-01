@@ -1,0 +1,338 @@
+[
+  {
+    "id": "ZA3065",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC065",
+      "en": "Hantam",
+      "slug": "hantam-za3065"
+    },
+    "code": {
+      "id": "ZA3065",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA306",
+      "level": 2,
+      "name": {
+        "local": "DC6",
+        "en": "Namakwa",
+        "slug": "namakwa-za306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.136",
+      "lon": "19.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3064",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC064",
+      "en": "Kamiesberg",
+      "slug": "kamiesberg-za3064"
+    },
+    "code": {
+      "id": "ZA3064",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA306",
+      "level": 2,
+      "name": {
+        "local": "DC6",
+        "en": "Namakwa",
+        "slug": "namakwa-za306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.504",
+      "lon": "17.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3066",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC066",
+      "en": "Karoo Hoogland",
+      "slug": "karoo-hoogland-za3066"
+    },
+    "code": {
+      "id": "ZA3066",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA306",
+      "level": 2,
+      "name": {
+        "local": "DC6",
+        "en": "Namakwa",
+        "slug": "namakwa-za306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.671",
+      "lon": "21.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3067",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC067",
+      "en": "Khâi-Ma",
+      "slug": "khi-ma-za3067"
+    },
+    "code": {
+      "id": "ZA3067",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA306",
+      "level": 2,
+      "name": {
+        "local": "DC6",
+        "en": "Namakwa",
+        "slug": "namakwa-za306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.495",
+      "lon": "19.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC062",
+      "en": "Nama Khoi",
+      "slug": "nama-khoi-za3062"
+    },
+    "code": {
+      "id": "ZA3062",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA306",
+      "level": 2,
+      "name": {
+        "local": "DC6",
+        "en": "Namakwa",
+        "slug": "namakwa-za306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.391",
+      "lon": "18.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3061",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC061",
+      "en": "Richtersveld",
+      "slug": "richtersveld-za3061"
+    },
+    "code": {
+      "id": "ZA3061",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA306",
+      "level": 2,
+      "name": {
+        "local": "DC6",
+        "en": "Namakwa",
+        "slug": "namakwa-za306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.774",
+      "lon": "16.971"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

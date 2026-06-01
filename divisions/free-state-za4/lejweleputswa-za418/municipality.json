@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ZA4181",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS181",
+      "en": "Masilonyana",
+      "slug": "masilonyana-za4181"
+    },
+    "code": {
+      "id": "ZA4181",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA418",
+      "level": 2,
+      "name": {
+        "local": "DC18",
+        "en": "Lejweleputswa",
+        "slug": "lejweleputswa-za418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.627",
+      "lon": "26.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS184",
+      "en": "Matjhabeng",
+      "slug": "matjhabeng-za4184"
+    },
+    "code": {
+      "id": "ZA4184",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA418",
+      "level": 2,
+      "name": {
+        "local": "DC18",
+        "en": "Lejweleputswa",
+        "slug": "lejweleputswa-za418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.048",
+      "lon": "26.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4185",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS185",
+      "en": "Nala",
+      "slug": "nala-za4185"
+    },
+    "code": {
+      "id": "ZA4185",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA418",
+      "level": 2,
+      "name": {
+        "local": "DC18",
+        "en": "Lejweleputswa",
+        "slug": "lejweleputswa-za418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.601",
+      "lon": "26.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4182",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS182",
+      "en": "Tokologo",
+      "slug": "tokologo-za4182"
+    },
+    "code": {
+      "id": "ZA4182",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA418",
+      "level": 2,
+      "name": {
+        "local": "DC18",
+        "en": "Lejweleputswa",
+        "slug": "lejweleputswa-za418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.375",
+      "lon": "25.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4183",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS183",
+      "en": "Tswelopele",
+      "slug": "tswelopele-za4183"
+    },
+    "code": {
+      "id": "ZA4183",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA418",
+      "level": 2,
+      "name": {
+        "local": "DC18",
+        "en": "Lejweleputswa",
+        "slug": "lejweleputswa-za418"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.077",
+      "lon": "25.974"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

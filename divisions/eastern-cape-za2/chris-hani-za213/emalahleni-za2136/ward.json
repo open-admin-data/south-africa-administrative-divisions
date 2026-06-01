@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZA2136001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2136001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.873",
+      "lon": "27.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2136010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.542",
+      "lon": "26.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2136011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.422",
+      "lon": "26.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2136012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.622",
+      "lon": "27.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2136013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.548",
+      "lon": "27.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2136014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.432",
+      "lon": "27.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2136015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.413",
+      "lon": "27.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2136016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.542",
+      "lon": "27.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2136017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.744",
+      "lon": "27.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2136002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.804",
+      "lon": "27.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2136003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.659",
+      "lon": "27.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2136004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.735",
+      "lon": "27.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2136005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.72",
+      "lon": "27.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2136006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.823",
+      "lon": "27.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2136007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.748",
+      "lon": "26.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2136008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.67",
+      "lon": "27.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2136009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2136009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2136",
+      "level": 3,
+      "name": {
+        "local": "EC136",
+        "en": "Emalahleni",
+        "slug": "emalahleni-za2136"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2136",
+        "level": 3,
+        "name": {
+          "local": "EC136",
+          "en": "Emalahleni",
+          "slug": "emalahleni-za2136"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.629",
+      "lon": "26.871"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

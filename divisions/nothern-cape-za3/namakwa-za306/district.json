@@ -1,0 +1,48 @@
+{
+  "id": "ZA306",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC6",
+    "en": "Namakwa",
+    "slug": "namakwa-za306"
+  },
+  "code": {
+    "id": "ZA306",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA3",
+    "level": 1,
+    "name": {
+      "local": "NC",
+      "en": "Nothern Cape",
+      "slug": "nothern-cape-za3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 6,
+    "ward": 30
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.489",
+    "lon": "19.942"
+  },
+  "metadata": {},
+  "source": {}
+}

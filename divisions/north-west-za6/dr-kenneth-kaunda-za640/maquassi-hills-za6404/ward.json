@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZA6404001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6404001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.223",
+      "lon": "25.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6404010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.447",
+      "lon": "26.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6404011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.329",
+      "lon": "25.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6404002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.23",
+      "lon": "25.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6404003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.223",
+      "lon": "25.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6404004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.234",
+      "lon": "25.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6404005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.082",
+      "lon": "25.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6404006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.28",
+      "lon": "26.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6404007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.219",
+      "lon": "26.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6404008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.14",
+      "lon": "26.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6404009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6404009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6404",
+      "level": 3,
+      "name": {
+        "local": "NW404",
+        "en": "Maquassi Hills",
+        "slug": "maquassi-hills-za6404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6404",
+        "level": 3,
+        "name": {
+          "local": "NW404",
+          "en": "Maquassi Hills",
+          "slug": "maquassi-hills-za6404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.331",
+      "lon": "26.066"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ZA6374",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NW374",
+      "en": "Kgetlengrivier",
+      "slug": "kgetlengrivier-za6374"
+    },
+    "code": {
+      "id": "ZA6374",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA637",
+      "level": 2,
+      "name": {
+        "local": "DC37",
+        "en": "Bojanala",
+        "slug": "bojanala-za637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.751",
+      "lon": "26.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NW372",
+      "en": "Local Municipality of Madibeng",
+      "slug": "local-municipality-of-madibeng-za6372"
+    },
+    "code": {
+      "id": "ZA6372",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA637",
+      "level": 2,
+      "name": {
+        "local": "DC37",
+        "en": "Bojanala",
+        "slug": "bojanala-za637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 41
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.431",
+      "lon": "27.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NW371",
+      "en": "Moretele",
+      "slug": "moretele-za6371"
+    },
+    "code": {
+      "id": "ZA6371",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA637",
+      "level": 2,
+      "name": {
+        "local": "DC37",
+        "en": "Bojanala",
+        "slug": "bojanala-za637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.181",
+      "lon": "27.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NW375",
+      "en": "Moses Kotane",
+      "slug": "moses-kotane-za6375"
+    },
+    "code": {
+      "id": "ZA6375",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA637",
+      "level": 2,
+      "name": {
+        "local": "DC37",
+        "en": "Bojanala",
+        "slug": "bojanala-za637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.121",
+      "lon": "26.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NW373",
+      "en": "Rustenburg",
+      "slug": "rustenburg-za6373"
+    },
+    "code": {
+      "id": "ZA6373",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA637",
+      "level": 2,
+      "name": {
+        "local": "DC37",
+        "en": "Bojanala",
+        "slug": "bojanala-za637"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.702",
+      "lon": "27.333"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

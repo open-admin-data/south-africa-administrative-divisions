@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ZA935",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC35",
+      "en": "Capricorn",
+      "slug": "capricorn-za935"
+    },
+    "code": {
+      "id": "ZA935",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 113
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.543",
+      "lon": "29.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA933",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC33",
+      "en": "Mopani",
+      "slug": "mopani-za933"
+    },
+    "code": {
+      "id": "ZA933",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 129
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.825",
+      "lon": "30.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA947",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC47",
+      "en": "Sekhukhune",
+      "slug": "sekhukhune-za947"
+    },
+    "code": {
+      "id": "ZA947",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 117
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.828",
+      "lon": "29.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA934",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC34",
+      "en": "Vhembe",
+      "slug": "vhembe-za934"
+    },
+    "code": {
+      "id": "ZA934",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 127
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.79",
+      "lon": "30.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA936",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC36",
+      "en": "Waterberg",
+      "slug": "waterberg-za936"
+    },
+    "code": {
+      "id": "ZA936",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 80
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.067",
+      "lon": "28.021"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA4161",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "FS161",
+    "en": "Letsemeng",
+    "slug": "letsemeng-za4161"
+  },
+  "code": {
+    "id": "ZA4161",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA416",
+    "level": 2,
+    "name": {
+      "local": "DC16",
+      "en": "Xhariep",
+      "slug": "xhariep-za416"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    {
+      "id": "ZA416",
+      "level": 2,
+      "name": {
+        "local": "DC16",
+        "en": "Xhariep",
+        "slug": "xhariep-za416"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.431",
+    "lon": "25.001"
+  },
+  "metadata": {},
+  "source": {}
+}

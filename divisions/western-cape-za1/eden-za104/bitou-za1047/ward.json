@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZA1047001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1047001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1047",
+      "level": 3,
+      "name": {
+        "local": "WC047",
+        "en": "Bitou",
+        "slug": "bitou-za1047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1047",
+        "level": 3,
+        "name": {
+          "local": "WC047",
+          "en": "Bitou",
+          "slug": "bitou-za1047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.906",
+      "lon": "23.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1047002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1047002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1047",
+      "level": 3,
+      "name": {
+        "local": "WC047",
+        "en": "Bitou",
+        "slug": "bitou-za1047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1047",
+        "level": 3,
+        "name": {
+          "local": "WC047",
+          "en": "Bitou",
+          "slug": "bitou-za1047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.057",
+      "lon": "23.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1047003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1047003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1047",
+      "level": 3,
+      "name": {
+        "local": "WC047",
+        "en": "Bitou",
+        "slug": "bitou-za1047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1047",
+        "level": 3,
+        "name": {
+          "local": "WC047",
+          "en": "Bitou",
+          "slug": "bitou-za1047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.047",
+      "lon": "23.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1047004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1047004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1047",
+      "level": 3,
+      "name": {
+        "local": "WC047",
+        "en": "Bitou",
+        "slug": "bitou-za1047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1047",
+        "level": 3,
+        "name": {
+          "local": "WC047",
+          "en": "Bitou",
+          "slug": "bitou-za1047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.048",
+      "lon": "23.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1047005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1047005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1047",
+      "level": 3,
+      "name": {
+        "local": "WC047",
+        "en": "Bitou",
+        "slug": "bitou-za1047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1047",
+        "level": 3,
+        "name": {
+          "local": "WC047",
+          "en": "Bitou",
+          "slug": "bitou-za1047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.049",
+      "lon": "23.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1047006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1047006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1047",
+      "level": 3,
+      "name": {
+        "local": "WC047",
+        "en": "Bitou",
+        "slug": "bitou-za1047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1047",
+        "level": 3,
+        "name": {
+          "local": "WC047",
+          "en": "Bitou",
+          "slug": "bitou-za1047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.053",
+      "lon": "23.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1047007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1047007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1047",
+      "level": 3,
+      "name": {
+        "local": "WC047",
+        "en": "Bitou",
+        "slug": "bitou-za1047"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1047",
+        "level": 3,
+        "name": {
+          "local": "WC047",
+          "en": "Bitou",
+          "slug": "bitou-za1047"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.974",
+      "lon": "23.297"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

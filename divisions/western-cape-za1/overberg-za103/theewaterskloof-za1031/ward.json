@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZA1031001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1031001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.181",
+      "lon": "19.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA1031010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.22",
+      "lon": "19.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA1031011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.157",
+      "lon": "19.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA1031012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.202",
+      "lon": "18.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA1031013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.162",
+      "lon": "19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA1031014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.155",
+      "lon": "19.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1031002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.098",
+      "lon": "19.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1031003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.323",
+      "lon": "19.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1031004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.297",
+      "lon": "19.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1031005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.009",
+      "lon": "19.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1031006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.989",
+      "lon": "19.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1031007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.221",
+      "lon": "19.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1031008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.126",
+      "lon": "18.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1031009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1031",
+      "level": 3,
+      "name": {
+        "local": "WC031",
+        "en": "Theewaterskloof",
+        "slug": "theewaterskloof-za1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1031",
+        "level": 3,
+        "name": {
+          "local": "WC031",
+          "en": "Theewaterskloof",
+          "slug": "theewaterskloof-za1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.057",
+      "lon": "19.127"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

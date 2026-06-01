@@ -1,0 +1,2270 @@
+[
+  {
+    "id": "ZA5238001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5238001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.617",
+      "lon": "29.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5238010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.573",
+      "lon": "29.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5238011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.652",
+      "lon": "29.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5238012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.55",
+      "lon": "29.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5238013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.613",
+      "lon": "29.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5238014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.435",
+      "lon": "29.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5238015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.447",
+      "lon": "29.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5238016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.419",
+      "lon": "29.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5238017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.347",
+      "lon": "29.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5238018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.394",
+      "lon": "29.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5238019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.332",
+      "lon": "29.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5238002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.601",
+      "lon": "29.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5238020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.609",
+      "lon": "29.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5238021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.549",
+      "lon": "29.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5238022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.53",
+      "lon": "29.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA5238023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.362",
+      "lon": "29.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA5238024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.291",
+      "lon": "29.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA5238025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.679",
+      "lon": "29.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA5238026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.395",
+      "lon": "29.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA5238027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.587",
+      "lon": "29.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA5238028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.636",
+      "lon": "30.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA5238029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.689",
+      "lon": "30.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5238003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.61",
+      "lon": "29.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA5238030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.64",
+      "lon": "30.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA5238031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.493",
+      "lon": "30.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA5238032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.478",
+      "lon": "30.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA5238033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.47",
+      "lon": "30.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA5238034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.426",
+      "lon": "30.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA5238035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.456",
+      "lon": "30.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA5238036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.499",
+      "lon": "30.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5238004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.651",
+      "lon": "29.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5238005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.628",
+      "lon": "29.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5238006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.626",
+      "lon": "29.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5238007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.588",
+      "lon": "29.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5238008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.665",
+      "lon": "29.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5238009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5238009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5238",
+      "level": 3,
+      "name": {
+        "local": "KZN238",
+        "en": "Alfred Duma",
+        "slug": "alfred-duma-za5238"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5238",
+        "level": 3,
+        "name": {
+          "local": "KZN238",
+          "en": "Alfred Duma",
+          "slug": "alfred-duma-za5238"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.581",
+      "lon": "29.832"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

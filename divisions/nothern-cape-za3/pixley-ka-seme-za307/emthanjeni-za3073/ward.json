@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZA3073001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3073001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3073",
+      "level": 3,
+      "name": {
+        "local": "NC073",
+        "en": "Emthanjeni",
+        "slug": "emthanjeni-za3073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3073",
+        "level": 3,
+        "name": {
+          "local": "NC073",
+          "en": "Emthanjeni",
+          "slug": "emthanjeni-za3073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.645",
+      "lon": "24.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3073002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3073002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3073",
+      "level": 3,
+      "name": {
+        "local": "NC073",
+        "en": "Emthanjeni",
+        "slug": "emthanjeni-za3073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3073",
+        "level": 3,
+        "name": {
+          "local": "NC073",
+          "en": "Emthanjeni",
+          "slug": "emthanjeni-za3073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.656",
+      "lon": "24.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3073003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3073003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3073",
+      "level": 3,
+      "name": {
+        "local": "NC073",
+        "en": "Emthanjeni",
+        "slug": "emthanjeni-za3073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3073",
+        "level": 3,
+        "name": {
+          "local": "NC073",
+          "en": "Emthanjeni",
+          "slug": "emthanjeni-za3073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.672",
+      "lon": "24.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3073004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3073004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3073",
+      "level": 3,
+      "name": {
+        "local": "NC073",
+        "en": "Emthanjeni",
+        "slug": "emthanjeni-za3073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3073",
+        "level": 3,
+        "name": {
+          "local": "NC073",
+          "en": "Emthanjeni",
+          "slug": "emthanjeni-za3073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.659",
+      "lon": "24.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3073005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3073005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3073",
+      "level": 3,
+      "name": {
+        "local": "NC073",
+        "en": "Emthanjeni",
+        "slug": "emthanjeni-za3073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3073",
+        "level": 3,
+        "name": {
+          "local": "NC073",
+          "en": "Emthanjeni",
+          "slug": "emthanjeni-za3073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.632",
+      "lon": "24.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3073006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3073006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3073",
+      "level": 3,
+      "name": {
+        "local": "NC073",
+        "en": "Emthanjeni",
+        "slug": "emthanjeni-za3073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3073",
+        "level": 3,
+        "name": {
+          "local": "NC073",
+          "en": "Emthanjeni",
+          "slug": "emthanjeni-za3073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.973",
+      "lon": "24.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3073007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3073007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3073",
+      "level": 3,
+      "name": {
+        "local": "NC073",
+        "en": "Emthanjeni",
+        "slug": "emthanjeni-za3073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3073",
+        "level": 3,
+        "name": {
+          "local": "NC073",
+          "en": "Emthanjeni",
+          "slug": "emthanjeni-za3073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.28",
+      "lon": "23.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3073008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA3073008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3073",
+      "level": 3,
+      "name": {
+        "local": "NC073",
+        "en": "Emthanjeni",
+        "slug": "emthanjeni-za3073"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3073",
+        "level": 3,
+        "name": {
+          "local": "NC073",
+          "en": "Emthanjeni",
+          "slug": "emthanjeni-za3073"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.655",
+      "lon": "23.745"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

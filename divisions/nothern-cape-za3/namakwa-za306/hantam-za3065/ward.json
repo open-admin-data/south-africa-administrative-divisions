@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ZA3065001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3065001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3065",
+      "level": 3,
+      "name": {
+        "local": "NC065",
+        "en": "Hantam",
+        "slug": "hantam-za3065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3065",
+        "level": 3,
+        "name": {
+          "local": "NC065",
+          "en": "Hantam",
+          "slug": "hantam-za3065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.436",
+      "lon": "19.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3065002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3065002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3065",
+      "level": 3,
+      "name": {
+        "local": "NC065",
+        "en": "Hantam",
+        "slug": "hantam-za3065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3065",
+        "level": 3,
+        "name": {
+          "local": "NC065",
+          "en": "Hantam",
+          "slug": "hantam-za3065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.469",
+      "lon": "19.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3065003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3065003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3065",
+      "level": 3,
+      "name": {
+        "local": "NC065",
+        "en": "Hantam",
+        "slug": "hantam-za3065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3065",
+        "level": 3,
+        "name": {
+          "local": "NC065",
+          "en": "Hantam",
+          "slug": "hantam-za3065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.534",
+      "lon": "20.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3065004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3065004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3065",
+      "level": 3,
+      "name": {
+        "local": "NC065",
+        "en": "Hantam",
+        "slug": "hantam-za3065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3065",
+        "level": 3,
+        "name": {
+          "local": "NC065",
+          "en": "Hantam",
+          "slug": "hantam-za3065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.952",
+      "lon": "19.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3065005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3065005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3065",
+      "level": 3,
+      "name": {
+        "local": "NC065",
+        "en": "Hantam",
+        "slug": "hantam-za3065"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3065",
+        "level": 3,
+        "name": {
+          "local": "NC065",
+          "en": "Hantam",
+          "slug": "hantam-za3065"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.958",
+      "lon": "19.376"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

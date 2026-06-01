@@ -1,0 +1,48 @@
+{
+  "id": "ZA309",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC9",
+    "en": "Frances Baard",
+    "slug": "frances-baard-za309"
+  },
+  "code": {
+    "id": "ZA309",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA3",
+    "level": 1,
+    "name": {
+      "local": "NC",
+      "en": "Nothern Cape",
+      "slug": "nothern-cape-za3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 55
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.33",
+    "lon": "24.376"
+  },
+  "metadata": {},
+  "source": {}
+}

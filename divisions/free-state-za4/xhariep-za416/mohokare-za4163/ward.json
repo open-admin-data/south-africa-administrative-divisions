@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA4163001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4163001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4163",
+      "level": 3,
+      "name": {
+        "local": "FS163",
+        "en": "Mohokare",
+        "slug": "mohokare-za4163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4163",
+        "level": 3,
+        "name": {
+          "local": "FS163",
+          "en": "Mohokare",
+          "slug": "mohokare-za4163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.286",
+      "lon": "27.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4163002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4163002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4163",
+      "level": 3,
+      "name": {
+        "local": "FS163",
+        "en": "Mohokare",
+        "slug": "mohokare-za4163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4163",
+        "level": 3,
+        "name": {
+          "local": "FS163",
+          "en": "Mohokare",
+          "slug": "mohokare-za4163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.43",
+      "lon": "26.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4163003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4163003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4163",
+      "level": 3,
+      "name": {
+        "local": "FS163",
+        "en": "Mohokare",
+        "slug": "mohokare-za4163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4163",
+        "level": 3,
+        "name": {
+          "local": "FS163",
+          "en": "Mohokare",
+          "slug": "mohokare-za4163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.334",
+      "lon": "27.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4163004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4163004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4163",
+      "level": 3,
+      "name": {
+        "local": "FS163",
+        "en": "Mohokare",
+        "slug": "mohokare-za4163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4163",
+        "level": 3,
+        "name": {
+          "local": "FS163",
+          "en": "Mohokare",
+          "slug": "mohokare-za4163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.116",
+      "lon": "26.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4163005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4163005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4163",
+      "level": 3,
+      "name": {
+        "local": "FS163",
+        "en": "Mohokare",
+        "slug": "mohokare-za4163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4163",
+        "level": 3,
+        "name": {
+          "local": "FS163",
+          "en": "Mohokare",
+          "slug": "mohokare-za4163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.348",
+      "lon": "27.119"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4163006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4163006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4163",
+      "level": 3,
+      "name": {
+        "local": "FS163",
+        "en": "Mohokare",
+        "slug": "mohokare-za4163"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4163",
+        "level": 3,
+        "name": {
+          "local": "FS163",
+          "en": "Mohokare",
+          "slug": "mohokare-za4163"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.977",
+      "lon": "26.397"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

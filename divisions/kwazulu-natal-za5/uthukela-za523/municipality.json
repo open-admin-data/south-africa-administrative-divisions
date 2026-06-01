@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ZA5238",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN238",
+      "en": "Alfred Duma",
+      "slug": "alfred-duma-za5238"
+    },
+    "code": {
+      "id": "ZA5238",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA523",
+      "level": 2,
+      "name": {
+        "local": "DC23",
+        "en": "Uthukela",
+        "slug": "uthukela-za523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.446",
+      "lon": "29.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN237",
+      "en": "Inkosi Langalibalele",
+      "slug": "inkosi-langalibalele-za5237"
+    },
+    "code": {
+      "id": "ZA5237",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA523",
+      "level": 2,
+      "name": {
+        "local": "DC23",
+        "en": "Uthukela",
+        "slug": "uthukela-za523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 23
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.996",
+      "lon": "29.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5235",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN235",
+      "en": "Okhahlamba",
+      "slug": "okhahlamba-za5235"
+    },
+    "code": {
+      "id": "ZA5235",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA523",
+      "level": 2,
+      "name": {
+        "local": "DC23",
+        "en": "Uthukela",
+        "slug": "uthukela-za523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.761",
+      "lon": "29.337"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

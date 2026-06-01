@@ -1,0 +1,56 @@
+{
+  "id": "ZA2135",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC135",
+    "en": "Intsika Yethu",
+    "slug": "intsika-yethu-za2135"
+  },
+  "code": {
+    "id": "ZA2135",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA213",
+    "level": 2,
+    "name": {
+      "local": "DC13",
+      "en": "Chris Hani",
+      "slug": "chris-hani-za213"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA213",
+      "level": 2,
+      "name": {
+        "local": "DC13",
+        "en": "Chris Hani",
+        "slug": "chris-hani-za213"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.992",
+    "lon": "27.67"
+  },
+  "metadata": {},
+  "source": {}
+}

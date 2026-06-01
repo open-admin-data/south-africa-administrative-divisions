@@ -1,0 +1,56 @@
+{
+  "id": "ZA8321",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "MP321",
+    "en": "Thaba Chweu",
+    "slug": "thaba-chweu-za8321"
+  },
+  "code": {
+    "id": "ZA8321",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA832",
+    "level": 2,
+    "name": {
+      "local": "DC32",
+      "en": "Ehlanzeni",
+      "slug": "ehlanzeni-za832"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA8",
+      "level": 1,
+      "name": {
+        "local": "MP",
+        "en": "Mpumalanga",
+        "slug": "mpumalanga-za8"
+      }
+    },
+    {
+      "id": "ZA832",
+      "level": 2,
+      "name": {
+        "local": "DC32",
+        "en": "Ehlanzeni",
+        "slug": "ehlanzeni-za832"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.975",
+    "lon": "30.601"
+  },
+  "metadata": {},
+  "source": {}
+}

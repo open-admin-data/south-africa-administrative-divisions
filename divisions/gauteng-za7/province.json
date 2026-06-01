@@ -1,0 +1,31 @@
+{
+  "id": "ZA7",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "GT",
+    "en": "Gauteng",
+    "slug": "gauteng-za7"
+  },
+  "code": {
+    "id": "ZA7",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 529,
+    "municipality": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.018",
+    "lon": "28.012"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "ZA2155001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2155001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.356",
+      "lon": "28.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2155010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.496",
+      "lon": "28.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2155011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.549",
+      "lon": "28.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2155012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.602",
+      "lon": "28.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2155013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.648",
+      "lon": "28.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2155014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.706",
+      "lon": "28.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2155015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.591",
+      "lon": "29.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2155016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.521",
+      "lon": "29.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2155017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.671",
+      "lon": "29.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2155018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.584",
+      "lon": "29.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2155019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.697",
+      "lon": "29.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2155002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.465",
+      "lon": "29.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2155020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.788",
+      "lon": "29.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2155021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.664",
+      "lon": "29.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2155022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.796",
+      "lon": "29.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2155023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.828",
+      "lon": "29.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2155024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.713",
+      "lon": "29.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2155025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.864",
+      "lon": "29.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2155026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.881",
+      "lon": "29.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA2155027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.431",
+      "lon": "29.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA2155028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.771",
+      "lon": "29.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA2155029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.625",
+      "lon": "28.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2155003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.373",
+      "lon": "28.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA2155030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.587",
+      "lon": "28.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA2155031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.466",
+      "lon": "28.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA2155032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.763",
+      "lon": "28.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2155004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.429",
+      "lon": "29.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2155005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.356",
+      "lon": "29.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2155006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.567",
+      "lon": "29.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2155007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.537",
+      "lon": "29.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2155008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.502",
+      "lon": "28.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2155009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2155",
+      "level": 3,
+      "name": {
+        "local": "EC155",
+        "en": "Nyandeni",
+        "slug": "nyandeni-za2155"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2155",
+        "level": 3,
+        "name": {
+          "local": "EC155",
+          "en": "Nyandeni",
+          "slug": "nyandeni-za2155"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.532",
+      "lon": "28.908"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "ZA214",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC14",
+    "en": "Joe Gqabi",
+    "slug": "joe-gqabi-za214"
+  },
+  "code": {
+    "id": "ZA214",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA2",
+    "level": 1,
+    "name": {
+      "local": "EC",
+      "en": "Eastern Cape",
+      "slug": "eastern-cape-za2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 3,
+    "ward": 45
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.899",
+    "lon": "27.08"
+  },
+  "metadata": {},
+  "source": {}
+}

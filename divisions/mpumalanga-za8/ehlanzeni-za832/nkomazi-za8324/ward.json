@@ -1,0 +1,2081 @@
+[
+  {
+    "id": "ZA8324001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8324001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.652",
+      "lon": "31.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8324010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.673",
+      "lon": "31.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8324011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.809",
+      "lon": "31.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8324012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.904",
+      "lon": "31.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8324013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.913",
+      "lon": "31.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8324014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.891",
+      "lon": "31.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA8324015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.84",
+      "lon": "31.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA8324016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.861",
+      "lon": "31.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA8324017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.749",
+      "lon": "31.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA8324018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.792",
+      "lon": "31.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA8324019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.743",
+      "lon": "31.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8324002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.698",
+      "lon": "31.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA8324020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.667",
+      "lon": "31.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA8324021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.647",
+      "lon": "31.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA8324022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.681",
+      "lon": "31.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA8324023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.743",
+      "lon": "31.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA8324024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.686",
+      "lon": "31.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA8324025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.684",
+      "lon": "31.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA8324026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.687",
+      "lon": "31.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA8324027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.68",
+      "lon": "31.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA8324028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.716",
+      "lon": "31.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA8324029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.523",
+      "lon": "31.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8324003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.689",
+      "lon": "31.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA8324030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.601",
+      "lon": "31.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA8324031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.753",
+      "lon": "31.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA8324032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.726",
+      "lon": "31.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA8324033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.684",
+      "lon": "31.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8324004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.681",
+      "lon": "31.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8324005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.658",
+      "lon": "31.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8324006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.557",
+      "lon": "31.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8324007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.315",
+      "lon": "31.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8324008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.74",
+      "lon": "31.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8324009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8324",
+      "level": 3,
+      "name": {
+        "local": "MP324",
+        "en": "Nkomazi",
+        "slug": "nkomazi-za8324"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8324",
+        "level": 3,
+        "name": {
+          "local": "MP324",
+          "en": "Nkomazi",
+          "slug": "nkomazi-za8324"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.72",
+      "lon": "31.785"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZA4181001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4181001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.696",
+      "lon": "26.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA4181010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.686",
+      "lon": "26.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4181002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.627",
+      "lon": "26.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4181003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.726",
+      "lon": "26.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4181004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.627",
+      "lon": "27.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4181005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.533",
+      "lon": "27.001"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4181006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.398",
+      "lon": "26.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4181007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.406",
+      "lon": "26.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4181008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.427",
+      "lon": "26.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4181009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4181009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4181",
+      "level": 3,
+      "name": {
+        "local": "FS181",
+        "en": "Masilonyana",
+        "slug": "masilonyana-za4181"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4181",
+        "level": 3,
+        "name": {
+          "local": "FS181",
+          "en": "Masilonyana",
+          "slug": "masilonyana-za4181"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.415",
+      "lon": "26.707"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

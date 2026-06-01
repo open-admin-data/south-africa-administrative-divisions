@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "ZA5265001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5265001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.717",
+      "lon": "31.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5265010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.052",
+      "lon": "31.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5265011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.141",
+      "lon": "31.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5265012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.117",
+      "lon": "31.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5265013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.028",
+      "lon": "31.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5265014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.046",
+      "lon": "31.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5265015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.964",
+      "lon": "31.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5265016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.865",
+      "lon": "31.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5265017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.817",
+      "lon": "31.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5265018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.797",
+      "lon": "31.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5265019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.906",
+      "lon": "31.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5265002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.879",
+      "lon": "31.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5265020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.881",
+      "lon": "31.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5265021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.902",
+      "lon": "31.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5265003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.685",
+      "lon": "31.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5265004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.969",
+      "lon": "31.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5265005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.803",
+      "lon": "31.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5265006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.954",
+      "lon": "31.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5265007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.97",
+      "lon": "31.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5265008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.973",
+      "lon": "31.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5265009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5265009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5265",
+      "level": 3,
+      "name": {
+        "local": "KZN265",
+        "en": "Nongoma",
+        "slug": "nongoma-za5265"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5265",
+        "level": 3,
+        "name": {
+          "local": "KZN265",
+          "en": "Nongoma",
+          "slug": "nongoma-za5265"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.953",
+      "lon": "31.651"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA8325",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP325",
+      "en": "Bushbuckridge",
+      "slug": "bushbuckridge-za8325"
+    },
+    "code": {
+      "id": "ZA8325",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA832",
+      "level": 2,
+      "name": {
+        "local": "DC32",
+        "en": "Ehlanzeni",
+        "slug": "ehlanzeni-za832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.585",
+      "lon": "31.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8326",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP326",
+      "en": "Mbombela",
+      "slug": "mbombela-za8326"
+    },
+    "code": {
+      "id": "ZA8326",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA832",
+      "level": 2,
+      "name": {
+        "local": "DC32",
+        "en": "Ehlanzeni",
+        "slug": "ehlanzeni-za832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.447",
+      "lon": "30.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8324",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP324",
+      "en": "Nkomazi",
+      "slug": "nkomazi-za8324"
+    },
+    "code": {
+      "id": "ZA8324",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA832",
+      "level": 2,
+      "name": {
+        "local": "DC32",
+        "en": "Ehlanzeni",
+        "slug": "ehlanzeni-za832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 33
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.476",
+      "lon": "31.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP321",
+      "en": "Thaba Chweu",
+      "slug": "thaba-chweu-za8321"
+    },
+    "code": {
+      "id": "ZA8321",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA832",
+      "level": 2,
+      "name": {
+        "local": "DC32",
+        "en": "Ehlanzeni",
+        "slug": "ehlanzeni-za832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.975",
+      "lon": "30.601"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

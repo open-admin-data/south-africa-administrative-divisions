@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZA6381001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6381001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.83",
+      "lon": "24.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6381010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.187",
+      "lon": "25.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6381011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.11",
+      "lon": "25.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6381012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.403",
+      "lon": "25.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6381013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.289",
+      "lon": "24.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6381014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.305",
+      "lon": "25.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6381002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.828",
+      "lon": "25.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6381003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.82",
+      "lon": "25.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6381004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.007",
+      "lon": "24.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6381005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.266",
+      "lon": "25.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6381006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.446",
+      "lon": "25.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6381007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.496",
+      "lon": "25.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6381008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.266",
+      "lon": "25.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6381009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6381009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6381",
+      "level": 3,
+      "name": {
+        "local": "NW381",
+        "en": "Ratlou",
+        "slug": "ratlou-za6381"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6381",
+        "level": 3,
+        "name": {
+          "local": "NW381",
+          "en": "Ratlou",
+          "slug": "ratlou-za6381"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.44",
+      "lon": "25.135"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZA2106001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2106001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2106",
+      "level": 3,
+      "name": {
+        "local": "EC106",
+        "en": "Sundays River Valley",
+        "slug": "sundays-river-valley-za2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2106",
+        "level": 3,
+        "name": {
+          "local": "EC106",
+          "en": "Sundays River Valley",
+          "slug": "sundays-river-valley-za2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.4",
+      "lon": "25.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2106002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2106002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2106",
+      "level": 3,
+      "name": {
+        "local": "EC106",
+        "en": "Sundays River Valley",
+        "slug": "sundays-river-valley-za2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2106",
+        "level": 3,
+        "name": {
+          "local": "EC106",
+          "en": "Sundays River Valley",
+          "slug": "sundays-river-valley-za2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.376",
+      "lon": "25.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2106003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2106003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2106",
+      "level": 3,
+      "name": {
+        "local": "EC106",
+        "en": "Sundays River Valley",
+        "slug": "sundays-river-valley-za2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2106",
+        "level": 3,
+        "name": {
+          "local": "EC106",
+          "en": "Sundays River Valley",
+          "slug": "sundays-river-valley-za2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.649",
+      "lon": "26.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2106004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2106004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2106",
+      "level": 3,
+      "name": {
+        "local": "EC106",
+        "en": "Sundays River Valley",
+        "slug": "sundays-river-valley-za2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2106",
+        "level": 3,
+        "name": {
+          "local": "EC106",
+          "en": "Sundays River Valley",
+          "slug": "sundays-river-valley-za2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.526",
+      "lon": "25.969"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2106005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2106005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2106",
+      "level": 3,
+      "name": {
+        "local": "EC106",
+        "en": "Sundays River Valley",
+        "slug": "sundays-river-valley-za2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2106",
+        "level": 3,
+        "name": {
+          "local": "EC106",
+          "en": "Sundays River Valley",
+          "slug": "sundays-river-valley-za2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.519",
+      "lon": "25.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2106006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2106006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2106",
+      "level": 3,
+      "name": {
+        "local": "EC106",
+        "en": "Sundays River Valley",
+        "slug": "sundays-river-valley-za2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2106",
+        "level": 3,
+        "name": {
+          "local": "EC106",
+          "en": "Sundays River Valley",
+          "slug": "sundays-river-valley-za2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.529",
+      "lon": "25.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2106007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2106007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2106",
+      "level": 3,
+      "name": {
+        "local": "EC106",
+        "en": "Sundays River Valley",
+        "slug": "sundays-river-valley-za2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2106",
+        "level": 3,
+        "name": {
+          "local": "EC106",
+          "en": "Sundays River Valley",
+          "slug": "sundays-river-valley-za2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.542",
+      "lon": "25.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2106008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2106008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2106",
+      "level": 3,
+      "name": {
+        "local": "EC106",
+        "en": "Sundays River Valley",
+        "slug": "sundays-river-valley-za2106"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2106",
+        "level": 3,
+        "name": {
+          "local": "EC106",
+          "en": "Sundays River Valley",
+          "slug": "sundays-river-valley-za2106"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.45",
+      "lon": "25.604"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ZA2154001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2154001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.749",
+      "lon": "29.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2154010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.568",
+      "lon": "29.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2154011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.511",
+      "lon": "29.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2154012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.515",
+      "lon": "29.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2154013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.461",
+      "lon": "29.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2154014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.438",
+      "lon": "29.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2154015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.446",
+      "lon": "29.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2154016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.549",
+      "lon": "29.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2154017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.378",
+      "lon": "29.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2154018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.374",
+      "lon": "29.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2154019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.4",
+      "lon": "29.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2154002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.703",
+      "lon": "29.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2154020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.337",
+      "lon": "29.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2154003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.662",
+      "lon": "29.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2154004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.639",
+      "lon": "29.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2154005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.649",
+      "lon": "29.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2154006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.601",
+      "lon": "29.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2154007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.591",
+      "lon": "29.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2154008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.493",
+      "lon": "29.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2154009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2154",
+      "level": 3,
+      "name": {
+        "local": "EC154",
+        "en": "Port St Johns",
+        "slug": "port-st-johns-za2154"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2154",
+        "level": 3,
+        "name": {
+          "local": "EC154",
+          "en": "Port St Johns",
+          "slug": "port-st-johns-za2154"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.595",
+      "lon": "29.407"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

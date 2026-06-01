@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA8306001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8306001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8306",
+      "level": 3,
+      "name": {
+        "local": "MP306",
+        "en": "Dipaleseng",
+        "slug": "dipaleseng-za8306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8306",
+        "level": 3,
+        "name": {
+          "local": "MP306",
+          "en": "Dipaleseng",
+          "slug": "dipaleseng-za8306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.642",
+      "lon": "28.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8306002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8306002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8306",
+      "level": 3,
+      "name": {
+        "local": "MP306",
+        "en": "Dipaleseng",
+        "slug": "dipaleseng-za8306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8306",
+        "level": 3,
+        "name": {
+          "local": "MP306",
+          "en": "Dipaleseng",
+          "slug": "dipaleseng-za8306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.591",
+      "lon": "28.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8306003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8306003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8306",
+      "level": 3,
+      "name": {
+        "local": "MP306",
+        "en": "Dipaleseng",
+        "slug": "dipaleseng-za8306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8306",
+        "level": 3,
+        "name": {
+          "local": "MP306",
+          "en": "Dipaleseng",
+          "slug": "dipaleseng-za8306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.78",
+      "lon": "28.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8306004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8306004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8306",
+      "level": 3,
+      "name": {
+        "local": "MP306",
+        "en": "Dipaleseng",
+        "slug": "dipaleseng-za8306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8306",
+        "level": 3,
+        "name": {
+          "local": "MP306",
+          "en": "Dipaleseng",
+          "slug": "dipaleseng-za8306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.659",
+      "lon": "28.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8306005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8306005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8306",
+      "level": 3,
+      "name": {
+        "local": "MP306",
+        "en": "Dipaleseng",
+        "slug": "dipaleseng-za8306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8306",
+        "level": 3,
+        "name": {
+          "local": "MP306",
+          "en": "Dipaleseng",
+          "slug": "dipaleseng-za8306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.851",
+      "lon": "28.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8306006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8306006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8306",
+      "level": 3,
+      "name": {
+        "local": "MP306",
+        "en": "Dipaleseng",
+        "slug": "dipaleseng-za8306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8306",
+        "level": 3,
+        "name": {
+          "local": "MP306",
+          "en": "Dipaleseng",
+          "slug": "dipaleseng-za8306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.715",
+      "lon": "28.849"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

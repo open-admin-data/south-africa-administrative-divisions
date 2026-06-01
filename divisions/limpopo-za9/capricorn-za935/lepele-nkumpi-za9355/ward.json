@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "ZA9355001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9355001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.566",
+      "lon": "29.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9355010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.327",
+      "lon": "29.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9355011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.378",
+      "lon": "29.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9355012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.377",
+      "lon": "29.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9355013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.32",
+      "lon": "29.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9355014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.314",
+      "lon": "29.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9355015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.313",
+      "lon": "29.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9355016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.318",
+      "lon": "29.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9355017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.304",
+      "lon": "29.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9355018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.296",
+      "lon": "29.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9355019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.36",
+      "lon": "29.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9355002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.569",
+      "lon": "29.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9355020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.468",
+      "lon": "29.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9355021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.355",
+      "lon": "29.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9355022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.318",
+      "lon": "29.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9355023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.286",
+      "lon": "29.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9355024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.329",
+      "lon": "29.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9355025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.369",
+      "lon": "29.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9355026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.209",
+      "lon": "29.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9355027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.194",
+      "lon": "29.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9355028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.091",
+      "lon": "29.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9355029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.231",
+      "lon": "30.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9355003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.515",
+      "lon": "29.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9355030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.425",
+      "lon": "29.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9355004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.453",
+      "lon": "29.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9355005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.42",
+      "lon": "29.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9355006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.437",
+      "lon": "29.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9355007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.362",
+      "lon": "29.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9355008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.324",
+      "lon": "29.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9355009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9355009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9355",
+      "level": 3,
+      "name": {
+        "local": "LIM355",
+        "en": "Lepele-Nkumpi",
+        "slug": "lepele-nkumpi-za9355"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9355",
+        "level": 3,
+        "name": {
+          "local": "LIM355",
+          "en": "Lepele-Nkumpi",
+          "slug": "lepele-nkumpi-za9355"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.291",
+      "lon": "29.161"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

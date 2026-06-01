@@ -1,0 +1,56 @@
+{
+  "id": "ZA1026",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC026",
+    "en": "Langeberg",
+    "slug": "langeberg-za1026"
+  },
+  "code": {
+    "id": "ZA1026",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA102",
+    "level": 2,
+    "name": {
+      "local": "DC2",
+      "en": "Cape Winelands",
+      "slug": "cape-winelands-za102"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA102",
+      "level": 2,
+      "name": {
+        "local": "DC2",
+        "en": "Cape Winelands",
+        "slug": "cape-winelands-za102"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.791",
+    "lon": "20.082"
+  },
+  "metadata": {},
+  "source": {}
+}

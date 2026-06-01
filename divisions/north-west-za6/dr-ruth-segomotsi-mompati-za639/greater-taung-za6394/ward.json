@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "ZA6394001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6394001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.423",
+      "lon": "24.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6394010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.458",
+      "lon": "24.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6394011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.524",
+      "lon": "24.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6394012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.566",
+      "lon": "24.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6394013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.535",
+      "lon": "24.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6394014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.535",
+      "lon": "24.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6394015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.657",
+      "lon": "25.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA6394016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.635",
+      "lon": "24.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA6394017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.619",
+      "lon": "24.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA6394018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.679",
+      "lon": "24.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA6394019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.779",
+      "lon": "24.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6394002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.309",
+      "lon": "24.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA6394020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.984",
+      "lon": "24.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA6394021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.852",
+      "lon": "24.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA6394022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.962",
+      "lon": "24.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA6394023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.559",
+      "lon": "24.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA6394024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.611",
+      "lon": "24.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6394003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.449",
+      "lon": "24.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6394004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.341",
+      "lon": "24.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6394005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.393",
+      "lon": "24.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6394006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.465",
+      "lon": "24.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6394007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.507",
+      "lon": "24.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6394008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.552",
+      "lon": "24.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6394009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6394009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6394",
+      "level": 3,
+      "name": {
+        "local": "NW394",
+        "en": "Greater Taung",
+        "slug": "greater-taung-za6394"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6394",
+        "level": 3,
+        "name": {
+          "local": "NW394",
+          "en": "Greater Taung",
+          "slug": "greater-taung-za6394"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.67",
+      "lon": "24.619"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

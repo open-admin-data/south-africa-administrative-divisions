@@ -1,0 +1,56 @@
+{
+  "id": "ZA2124",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC124",
+    "en": "Amahlathi",
+    "slug": "amahlathi-za2124"
+  },
+  "code": {
+    "id": "ZA2124",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA212",
+    "level": 2,
+    "name": {
+      "local": "DC12",
+      "en": "Amathole",
+      "slug": "amathole-za212"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA212",
+      "level": 2,
+      "name": {
+        "local": "DC12",
+        "en": "Amathole",
+        "slug": "amathole-za212"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.516",
+    "lon": "27.389"
+  },
+  "metadata": {},
+  "source": {}
+}

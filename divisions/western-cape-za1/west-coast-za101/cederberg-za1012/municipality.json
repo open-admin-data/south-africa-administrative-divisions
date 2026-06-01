@@ -1,0 +1,56 @@
+{
+  "id": "ZA1012",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC012",
+    "en": "Cederberg",
+    "slug": "cederberg-za1012"
+  },
+  "code": {
+    "id": "ZA1012",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA101",
+    "level": 2,
+    "name": {
+      "local": "DC1",
+      "en": "West Coast",
+      "slug": "west-coast-za101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA101",
+      "level": 2,
+      "name": {
+        "local": "DC1",
+        "en": "West Coast",
+        "slug": "west-coast-za101"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.361",
+    "lon": "18.876"
+  },
+  "metadata": {},
+  "source": {}
+}

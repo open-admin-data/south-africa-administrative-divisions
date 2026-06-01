@@ -1,0 +1,56 @@
+{
+  "id": "ZA5434",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN434",
+    "en": "Ubuhlebezwe",
+    "slug": "ubuhlebezwe-za5434"
+  },
+  "code": {
+    "id": "ZA5434",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA543",
+    "level": 2,
+    "name": {
+      "local": "DC43",
+      "en": "Sisonke",
+      "slug": "sisonke-za543"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA543",
+      "level": 2,
+      "name": {
+        "local": "DC43",
+        "en": "Sisonke",
+        "slug": "sisonke-za543"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.225",
+    "lon": "30.167"
+  },
+  "metadata": {},
+  "source": {}
+}

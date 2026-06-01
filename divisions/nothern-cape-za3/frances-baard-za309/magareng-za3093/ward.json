@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ZA3093001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3093001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3093",
+      "level": 3,
+      "name": {
+        "local": "NC093",
+        "en": "Magareng",
+        "slug": "magareng-za3093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3093",
+        "level": 3,
+        "name": {
+          "local": "NC093",
+          "en": "Magareng",
+          "slug": "magareng-za3093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.141",
+      "lon": "24.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3093002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3093002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3093",
+      "level": 3,
+      "name": {
+        "local": "NC093",
+        "en": "Magareng",
+        "slug": "magareng-za3093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3093",
+        "level": 3,
+        "name": {
+          "local": "NC093",
+          "en": "Magareng",
+          "slug": "magareng-za3093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.14",
+      "lon": "24.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3093003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3093003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3093",
+      "level": 3,
+      "name": {
+        "local": "NC093",
+        "en": "Magareng",
+        "slug": "magareng-za3093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3093",
+        "level": 3,
+        "name": {
+          "local": "NC093",
+          "en": "Magareng",
+          "slug": "magareng-za3093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.129",
+      "lon": "24.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3093004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3093004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3093",
+      "level": 3,
+      "name": {
+        "local": "NC093",
+        "en": "Magareng",
+        "slug": "magareng-za3093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3093",
+        "level": 3,
+        "name": {
+          "local": "NC093",
+          "en": "Magareng",
+          "slug": "magareng-za3093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.113",
+      "lon": "24.86"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3093005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3093005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3093",
+      "level": 3,
+      "name": {
+        "local": "NC093",
+        "en": "Magareng",
+        "slug": "magareng-za3093"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3093",
+        "level": 3,
+        "name": {
+          "local": "NC093",
+          "en": "Magareng",
+          "slug": "magareng-za3093"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.175",
+      "lon": "24.749"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

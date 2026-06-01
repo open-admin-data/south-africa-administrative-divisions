@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.municipality,children_count.ward,geo.lat,geo.lon
+ZA102,DC2,Cape Winelands,cape-winelands-za102,ZA102,5,100,-33.151,19.616
+ZA105,DC5,Central Karoo,central-karoo-za105,ZA105,3,15,-32.556,22.224
+ZA191,CPT,City of Cape Town,city-of-cape-town-za191,ZA191,1,116,-33.915,18.583
+ZA104,DC4,Eden,eden-za104,ZA104,7,85,-33.877,22.313
+ZA103,DC3,Overberg,overberg-za103,ZA103,4,39,-34.228,19.773
+ZA101,DC1,West Coast,west-coast-za101,ZA101,5,47,-32.059,18.882

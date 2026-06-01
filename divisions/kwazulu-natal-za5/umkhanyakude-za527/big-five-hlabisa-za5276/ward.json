@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZA5276001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5276001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.708",
+      "lon": "32.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5276010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.079",
+      "lon": "31.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5276011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.12",
+      "lon": "31.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5276012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.159",
+      "lon": "31.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5276013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.115",
+      "lon": "31.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5276002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.795",
+      "lon": "32.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5276003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.806",
+      "lon": "32.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5276004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.955",
+      "lon": "32.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5276005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.964",
+      "lon": "32.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5276006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.97",
+      "lon": "32.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5276007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.995",
+      "lon": "32.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5276008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.206",
+      "lon": "31.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5276009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5276009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5276",
+      "level": 3,
+      "name": {
+        "local": "KZN276",
+        "en": "Big Five Hlabisa",
+        "slug": "big-five-hlabisa-za5276"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5276",
+        "level": 3,
+        "name": {
+          "local": "KZN276",
+          "en": "Big Five Hlabisa",
+          "slug": "big-five-hlabisa-za5276"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.021",
+      "lon": "32.044"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

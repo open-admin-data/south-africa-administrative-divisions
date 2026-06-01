@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZA9368001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9368001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.306",
+      "lon": "28.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9368010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.523",
+      "lon": "28.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9368011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.71",
+      "lon": "28.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9368012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.699",
+      "lon": "28.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9368013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.688",
+      "lon": "28.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9368014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.659",
+      "lon": "29.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9368002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.395",
+      "lon": "28.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9368003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.254",
+      "lon": "28.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9368004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.501",
+      "lon": "28.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9368005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.279",
+      "lon": "28.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9368006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.715",
+      "lon": "28.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9368007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.714",
+      "lon": "28.431"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9368008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.692",
+      "lon": "28.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9368009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9368009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9368",
+      "level": 3,
+      "name": {
+        "local": "LIM368",
+        "en": "Modimolle/Mookgophong",
+        "slug": "modimollemookgophong-za9368"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9368",
+        "level": 3,
+        "name": {
+          "local": "LIM368",
+          "en": "Modimolle/Mookgophong",
+          "slug": "modimollemookgophong-za9368"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.57",
+      "lon": "28.643"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

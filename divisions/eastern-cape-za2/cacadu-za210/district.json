@@ -1,0 +1,48 @@
+{
+  "id": "ZA210",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC10",
+    "en": "Cacadu",
+    "slug": "cacadu-za210"
+  },
+  "code": {
+    "id": "ZA210",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA2",
+    "level": 1,
+    "name": {
+      "local": "EC",
+      "en": "Eastern Cape",
+      "slug": "eastern-cape-za2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 7,
+    "ward": 73
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.951",
+    "lon": "24.655"
+  },
+  "metadata": {},
+  "source": {}
+}

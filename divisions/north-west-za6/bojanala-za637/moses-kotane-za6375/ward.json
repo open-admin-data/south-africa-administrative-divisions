@@ -1,0 +1,2144 @@
+[
+  {
+    "id": "ZA6375001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6375001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.942",
+      "lon": "26.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6375010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.225",
+      "lon": "27.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6375011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.156",
+      "lon": "27.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6375012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.172",
+      "lon": "27.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6375013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.252",
+      "lon": "27.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6375014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.348",
+      "lon": "27.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6375015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.234",
+      "lon": "27.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA6375016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.191",
+      "lon": "27.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA6375017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.193",
+      "lon": "27.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA6375018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.483",
+      "lon": "26.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA6375019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.418",
+      "lon": "26.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6375002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.081",
+      "lon": "26.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA6375020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.503",
+      "lon": "26.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA6375021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.397",
+      "lon": "26.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA6375022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.09",
+      "lon": "27.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA6375023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.159",
+      "lon": "26.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA6375024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.226",
+      "lon": "26.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA6375025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.271",
+      "lon": "26.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA6375026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.273",
+      "lon": "26.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA6375027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.201",
+      "lon": "26.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA6375028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.377",
+      "lon": "27.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA6375029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.785",
+      "lon": "26.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6375003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.232",
+      "lon": "26.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA6375030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.343",
+      "lon": "26.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA6375031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.127",
+      "lon": "27.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA6375032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.175",
+      "lon": "27.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA6375033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.277",
+      "lon": "27.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA6375034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.951",
+      "lon": "27.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6375004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.266",
+      "lon": "26.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6375005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.864",
+      "lon": "26.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6375006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.97",
+      "lon": "26.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6375007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.99",
+      "lon": "27.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6375008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.061",
+      "lon": "27.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6375009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6375009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6375",
+      "level": 3,
+      "name": {
+        "local": "NW375",
+        "en": "Moses Kotane",
+        "slug": "moses-kotane-za6375"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6375",
+        "level": 3,
+        "name": {
+          "local": "NW375",
+          "en": "Moses Kotane",
+          "slug": "moses-kotane-za6375"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.146",
+      "lon": "27.152"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

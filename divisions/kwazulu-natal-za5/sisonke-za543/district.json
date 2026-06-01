@@ -1,0 +1,48 @@
+{
+  "id": "ZA543",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC43",
+    "en": "Sisonke",
+    "slug": "sisonke-za543"
+  },
+  "code": {
+    "id": "ZA543",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 61
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.084",
+    "lon": "29.746"
+  },
+  "metadata": {},
+  "source": {}
+}

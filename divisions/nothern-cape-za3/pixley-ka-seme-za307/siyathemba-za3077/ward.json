@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ZA3077001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3077001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3077",
+      "level": 3,
+      "name": {
+        "local": "NC077",
+        "en": "Siyathemba",
+        "slug": "siyathemba-za3077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3077",
+        "level": 3,
+        "name": {
+          "local": "NC077",
+          "en": "Siyathemba",
+          "slug": "siyathemba-za3077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.659",
+      "lon": "22.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3077002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3077002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3077",
+      "level": 3,
+      "name": {
+        "local": "NC077",
+        "en": "Siyathemba",
+        "slug": "siyathemba-za3077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3077",
+        "level": 3,
+        "name": {
+          "local": "NC077",
+          "en": "Siyathemba",
+          "slug": "siyathemba-za3077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.665",
+      "lon": "22.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3077003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3077003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3077",
+      "level": 3,
+      "name": {
+        "local": "NC077",
+        "en": "Siyathemba",
+        "slug": "siyathemba-za3077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3077",
+        "level": 3,
+        "name": {
+          "local": "NC077",
+          "en": "Siyathemba",
+          "slug": "siyathemba-za3077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.414",
+      "lon": "22.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3077004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3077004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3077",
+      "level": 3,
+      "name": {
+        "local": "NC077",
+        "en": "Siyathemba",
+        "slug": "siyathemba-za3077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3077",
+        "level": 3,
+        "name": {
+          "local": "NC077",
+          "en": "Siyathemba",
+          "slug": "siyathemba-za3077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.592",
+      "lon": "22.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3077005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3077005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3077",
+      "level": 3,
+      "name": {
+        "local": "NC077",
+        "en": "Siyathemba",
+        "slug": "siyathemba-za3077"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3077",
+        "level": 3,
+        "name": {
+          "local": "NC077",
+          "en": "Siyathemba",
+          "slug": "siyathemba-za3077"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.573",
+      "lon": "22.463"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

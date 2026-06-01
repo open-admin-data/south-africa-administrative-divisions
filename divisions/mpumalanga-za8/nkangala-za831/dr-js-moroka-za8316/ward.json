@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "ZA8316001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8316001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.133",
+      "lon": "29.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8316010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.152",
+      "lon": "29.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8316011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.17",
+      "lon": "29.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8316012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.209",
+      "lon": "29.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8316013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.191",
+      "lon": "28.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8316014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.161",
+      "lon": "28.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA8316015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.238",
+      "lon": "28.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA8316016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.147",
+      "lon": "28.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA8316017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.135",
+      "lon": "28.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA8316018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.111",
+      "lon": "28.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA8316019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.129",
+      "lon": "28.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8316002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.12",
+      "lon": "29.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA8316020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.058",
+      "lon": "28.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA8316021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.052",
+      "lon": "28.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA8316022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.963",
+      "lon": "28.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA8316023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.015",
+      "lon": "28.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA8316024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.992",
+      "lon": "28.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA8316025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.03",
+      "lon": "28.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA8316026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.106",
+      "lon": "28.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA8316027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.015",
+      "lon": "28.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA8316028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.086",
+      "lon": "28.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA8316029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.114",
+      "lon": "28.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8316003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.117",
+      "lon": "29.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA8316030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.15",
+      "lon": "28.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA8316031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.175",
+      "lon": "28.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8316004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.102",
+      "lon": "29.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8316005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.11",
+      "lon": "29.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8316006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.123",
+      "lon": "29.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8316007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.078",
+      "lon": "29.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8316008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.095",
+      "lon": "29.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8316009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8316009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8316",
+      "level": 3,
+      "name": {
+        "local": "MP316",
+        "en": "Dr JS Moroka",
+        "slug": "dr-js-moroka-za8316"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8316",
+        "level": 3,
+        "name": {
+          "local": "MP316",
+          "en": "Dr JS Moroka",
+          "slug": "dr-js-moroka-za8316"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.122",
+      "lon": "28.997"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

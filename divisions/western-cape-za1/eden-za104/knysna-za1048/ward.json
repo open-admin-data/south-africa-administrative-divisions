@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZA1048001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1048001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.04",
+      "lon": "22.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA1048010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.024",
+      "lon": "23.023"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA1048011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.055",
+      "lon": "23.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1048002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.927",
+      "lon": "22.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1048003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.038",
+      "lon": "23.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1048004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.918",
+      "lon": "23.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1048005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.954",
+      "lon": "22.971"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1048006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.049",
+      "lon": "23.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1048007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.033",
+      "lon": "23.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1048008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.03",
+      "lon": "23.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1048009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1048009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1048",
+      "level": 3,
+      "name": {
+        "local": "WC048",
+        "en": "Knysna",
+        "slug": "knysna-za1048"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1048",
+        "level": 3,
+        "name": {
+          "local": "WC048",
+          "en": "Knysna",
+          "slug": "knysna-za1048"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.056",
+      "lon": "23.14"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

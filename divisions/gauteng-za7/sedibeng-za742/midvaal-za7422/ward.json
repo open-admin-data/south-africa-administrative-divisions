@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZA7422001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA7422001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.773",
+      "lon": "28.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA7422010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.558",
+      "lon": "27.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA7422011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.48",
+      "lon": "27.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA7422012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.413",
+      "lon": "28.033"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA7422013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.594",
+      "lon": "28.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA7422014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.562",
+      "lon": "28.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA7422015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.565",
+      "lon": "28.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA7422002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.626",
+      "lon": "27.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA7422003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.585",
+      "lon": "27.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA7422004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.546",
+      "lon": "28.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA7422005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.478",
+      "lon": "27.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA7422006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.52",
+      "lon": "27.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA7422007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.382",
+      "lon": "27.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA7422008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.545",
+      "lon": "28.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7422009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA7422009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7422",
+      "level": 3,
+      "name": {
+        "local": "GT422",
+        "en": "Midvaal",
+        "slug": "midvaal-za7422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7422",
+        "level": 3,
+        "name": {
+          "local": "GT422",
+          "en": "Midvaal",
+          "slug": "midvaal-za7422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.556",
+      "lon": "28.012"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

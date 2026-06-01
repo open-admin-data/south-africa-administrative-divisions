@@ -1,0 +1,56 @@
+{
+  "id": "ZA1014",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC014",
+    "en": "Saldanha Bay",
+    "slug": "saldanha-bay-za1014"
+  },
+  "code": {
+    "id": "ZA1014",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA101",
+    "level": 2,
+    "name": {
+      "local": "DC1",
+      "en": "West Coast",
+      "slug": "west-coast-za101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA101",
+      "level": 2,
+      "name": {
+        "local": "DC1",
+        "en": "West Coast",
+        "slug": "west-coast-za101"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.011",
+    "lon": "18.273"
+  },
+  "metadata": {},
+  "source": {}
+}

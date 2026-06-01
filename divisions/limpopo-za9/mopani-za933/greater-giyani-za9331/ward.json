@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "ZA9331001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9331001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.365",
+      "lon": "30.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9331010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.396",
+      "lon": "30.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9331011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.311",
+      "lon": "30.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9331012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.312",
+      "lon": "30.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9331013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.274",
+      "lon": "30.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9331014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.239",
+      "lon": "30.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9331015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.133",
+      "lon": "30.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9331016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.173",
+      "lon": "30.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9331017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.236",
+      "lon": "30.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9331018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.245",
+      "lon": "30.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9331019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.33",
+      "lon": "31.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9331002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.329",
+      "lon": "30.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9331020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.187",
+      "lon": "30.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9331021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.369",
+      "lon": "30.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9331022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.464",
+      "lon": "30.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9331023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.572",
+      "lon": "30.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9331024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.538",
+      "lon": "30.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9331025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.568",
+      "lon": "30.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9331026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.445",
+      "lon": "30.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9331027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.628",
+      "lon": "30.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9331028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.634",
+      "lon": "30.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9331029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.581",
+      "lon": "31.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9331003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.283",
+      "lon": "30.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9331030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.243",
+      "lon": "30.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9331031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.373",
+      "lon": "30.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9331004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.347",
+      "lon": "30.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9331005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.226",
+      "lon": "30.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9331006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.303",
+      "lon": "30.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9331007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.324",
+      "lon": "30.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9331008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.407",
+      "lon": "30.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9331009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9331009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9331",
+      "level": 3,
+      "name": {
+        "local": "LIM331",
+        "en": "Greater Giyani",
+        "slug": "greater-giyani-za9331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9331",
+        "level": 3,
+        "name": {
+          "local": "LIM331",
+          "en": "Greater Giyani",
+          "slug": "greater-giyani-za9331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.337",
+      "lon": "30.788"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

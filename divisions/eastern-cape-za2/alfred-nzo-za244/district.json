@@ -1,0 +1,48 @@
+{
+  "id": "ZA244",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC44",
+    "en": "Alfred Nzo",
+    "slug": "alfred-nzo-za244"
+  },
+  "code": {
+    "id": "ZA244",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA2",
+    "level": 1,
+    "name": {
+      "local": "EC",
+      "en": "Eastern Cape",
+      "slug": "eastern-cape-za2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 101
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.65",
+    "lon": "28.942"
+  },
+  "metadata": {},
+  "source": {}
+}

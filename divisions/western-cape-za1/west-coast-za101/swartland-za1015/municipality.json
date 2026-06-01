@@ -1,0 +1,56 @@
+{
+  "id": "ZA1015",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC015",
+    "en": "Swartland",
+    "slug": "swartland-za1015"
+  },
+  "code": {
+    "id": "ZA1015",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA101",
+    "level": 2,
+    "name": {
+      "local": "DC1",
+      "en": "West Coast",
+      "slug": "west-coast-za101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA101",
+      "level": 2,
+      "name": {
+        "local": "DC1",
+        "en": "West Coast",
+        "slug": "west-coast-za101"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.294",
+    "lon": "18.599"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA5436",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN436",
+      "en": "Dr Nkosazana Dlamini Zuma",
+      "slug": "dr-nkosazana-dlamini-zuma-za5436"
+    },
+    "code": {
+      "id": "ZA5436",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA543",
+      "level": 2,
+      "name": {
+        "local": "DC43",
+        "en": "Sisonke",
+        "slug": "sisonke-za543"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.807",
+      "lon": "29.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN433",
+      "en": "Greater Kokstad",
+      "slug": "greater-kokstad-za5433"
+    },
+    "code": {
+      "id": "ZA5433",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA543",
+      "level": 2,
+      "name": {
+        "local": "DC43",
+        "en": "Sisonke",
+        "slug": "sisonke-za543"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.288",
+      "lon": "29.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5434",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN434",
+      "en": "Ubuhlebezwe",
+      "slug": "ubuhlebezwe-za5434"
+    },
+    "code": {
+      "id": "ZA5434",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA543",
+      "level": 2,
+      "name": {
+        "local": "DC43",
+        "en": "Sisonke",
+        "slug": "sisonke-za543"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.225",
+      "lon": "30.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN435",
+      "en": "Umzimkhulu",
+      "slug": "umzimkhulu-za5435"
+    },
+    "code": {
+      "id": "ZA5435",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA543",
+      "level": 2,
+      "name": {
+        "local": "DC43",
+        "en": "Sisonke",
+        "slug": "sisonke-za543"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.275",
+      "lon": "29.723"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

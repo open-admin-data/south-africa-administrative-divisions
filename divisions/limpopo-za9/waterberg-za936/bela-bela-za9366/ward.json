@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZA9366001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9366001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.896",
+      "lon": "28.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9366002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9366002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.907",
+      "lon": "28.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9366003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9366003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.884",
+      "lon": "28.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9366004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9366004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.998",
+      "lon": "28.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9366005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9366005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.889",
+      "lon": "28.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9366006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9366006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.88",
+      "lon": "28.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9366007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9366007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.833",
+      "lon": "28.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9366008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9366008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.204",
+      "lon": "28.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9366009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9366009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9366",
+      "level": 3,
+      "name": {
+        "local": "LIM366",
+        "en": "Bela-Bela",
+        "slug": "bela-bela-za9366"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9366",
+        "level": 3,
+        "name": {
+          "local": "LIM366",
+          "en": "Bela-Bela",
+          "slug": "bela-bela-za9366"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.855",
+      "lon": "28.063"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

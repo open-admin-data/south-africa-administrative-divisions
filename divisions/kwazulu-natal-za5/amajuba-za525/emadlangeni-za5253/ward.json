@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA5253001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5253001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5253",
+      "level": 3,
+      "name": {
+        "local": "KZN253",
+        "en": "Emadlangeni",
+        "slug": "emadlangeni-za5253"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5253",
+        "level": 3,
+        "name": {
+          "local": "KZN253",
+          "en": "Emadlangeni",
+          "slug": "emadlangeni-za5253"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.53",
+      "lon": "30.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5253002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5253002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5253",
+      "level": 3,
+      "name": {
+        "local": "KZN253",
+        "en": "Emadlangeni",
+        "slug": "emadlangeni-za5253"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5253",
+        "level": 3,
+        "name": {
+          "local": "KZN253",
+          "en": "Emadlangeni",
+          "slug": "emadlangeni-za5253"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.687",
+      "lon": "30.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5253003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5253003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5253",
+      "level": 3,
+      "name": {
+        "local": "KZN253",
+        "en": "Emadlangeni",
+        "slug": "emadlangeni-za5253"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5253",
+        "level": 3,
+        "name": {
+          "local": "KZN253",
+          "en": "Emadlangeni",
+          "slug": "emadlangeni-za5253"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.804",
+      "lon": "30.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5253004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5253004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5253",
+      "level": 3,
+      "name": {
+        "local": "KZN253",
+        "en": "Emadlangeni",
+        "slug": "emadlangeni-za5253"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5253",
+        "level": 3,
+        "name": {
+          "local": "KZN253",
+          "en": "Emadlangeni",
+          "slug": "emadlangeni-za5253"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.54",
+      "lon": "30.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5253005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5253005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5253",
+      "level": 3,
+      "name": {
+        "local": "KZN253",
+        "en": "Emadlangeni",
+        "slug": "emadlangeni-za5253"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5253",
+        "level": 3,
+        "name": {
+          "local": "KZN253",
+          "en": "Emadlangeni",
+          "slug": "emadlangeni-za5253"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.635",
+      "lon": "30.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5253006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5253006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5253",
+      "level": 3,
+      "name": {
+        "local": "KZN253",
+        "en": "Emadlangeni",
+        "slug": "emadlangeni-za5253"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5253",
+        "level": 3,
+        "name": {
+          "local": "KZN253",
+          "en": "Emadlangeni",
+          "slug": "emadlangeni-za5253"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.769",
+      "lon": "30.543"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZA4162001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4162001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4162",
+      "level": 3,
+      "name": {
+        "local": "FS162",
+        "en": "Kopanong",
+        "slug": "kopanong-za4162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4162",
+        "level": 3,
+        "name": {
+          "local": "FS162",
+          "en": "Kopanong",
+          "slug": "kopanong-za4162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.653",
+      "lon": "26.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4162002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4162002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4162",
+      "level": 3,
+      "name": {
+        "local": "FS162",
+        "en": "Kopanong",
+        "slug": "kopanong-za4162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4162",
+        "level": 3,
+        "name": {
+          "local": "FS162",
+          "en": "Kopanong",
+          "slug": "kopanong-za4162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.017",
+      "lon": "26.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4162003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4162003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4162",
+      "level": 3,
+      "name": {
+        "local": "FS162",
+        "en": "Kopanong",
+        "slug": "kopanong-za4162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4162",
+        "level": 3,
+        "name": {
+          "local": "FS162",
+          "en": "Kopanong",
+          "slug": "kopanong-za4162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.462",
+      "lon": "26.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4162004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4162004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4162",
+      "level": 3,
+      "name": {
+        "local": "FS162",
+        "en": "Kopanong",
+        "slug": "kopanong-za4162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4162",
+        "level": 3,
+        "name": {
+          "local": "FS162",
+          "en": "Kopanong",
+          "slug": "kopanong-za4162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.4",
+      "lon": "25.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4162005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4162005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4162",
+      "level": 3,
+      "name": {
+        "local": "FS162",
+        "en": "Kopanong",
+        "slug": "kopanong-za4162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4162",
+        "level": 3,
+        "name": {
+          "local": "FS162",
+          "en": "Kopanong",
+          "slug": "kopanong-za4162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.192",
+      "lon": "25.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4162006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4162006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4162",
+      "level": 3,
+      "name": {
+        "local": "FS162",
+        "en": "Kopanong",
+        "slug": "kopanong-za4162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4162",
+        "level": 3,
+        "name": {
+          "local": "FS162",
+          "en": "Kopanong",
+          "slug": "kopanong-za4162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.772",
+      "lon": "25.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4162007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4162007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4162",
+      "level": 3,
+      "name": {
+        "local": "FS162",
+        "en": "Kopanong",
+        "slug": "kopanong-za4162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4162",
+        "level": 3,
+        "name": {
+          "local": "FS162",
+          "en": "Kopanong",
+          "slug": "kopanong-za4162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.503",
+      "lon": "25.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4162008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4162008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4162",
+      "level": 3,
+      "name": {
+        "local": "FS162",
+        "en": "Kopanong",
+        "slug": "kopanong-za4162"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4162",
+        "level": 3,
+        "name": {
+          "local": "FS162",
+          "en": "Kopanong",
+          "slug": "kopanong-za4162"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.754",
+      "lon": "25.891"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZA9335001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9335001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.377",
+      "lon": "31.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9335010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.278",
+      "lon": "30.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9335011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.212",
+      "lon": "30.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9335012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.196",
+      "lon": "30.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9335013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.152",
+      "lon": "30.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9335014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.217",
+      "lon": "30.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9335002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.418",
+      "lon": "30.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9335003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.326",
+      "lon": "30.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9335004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.399",
+      "lon": "30.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9335005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.331",
+      "lon": "30.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9335006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.136",
+      "lon": "30.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9335007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.333",
+      "lon": "30.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9335008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.312",
+      "lon": "30.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9335009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9335009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9335",
+      "level": 3,
+      "name": {
+        "local": "LIM335",
+        "en": "Maruleng",
+        "slug": "maruleng-za9335"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9335",
+        "level": 3,
+        "name": {
+          "local": "LIM335",
+          "en": "Maruleng",
+          "slug": "maruleng-za9335"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.246",
+      "lon": "30.478"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

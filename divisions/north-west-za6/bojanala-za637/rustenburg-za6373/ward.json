@@ -1,0 +1,2837 @@
+[
+  {
+    "id": "ZA6373001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6373001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.502",
+      "lon": "27.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6373010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.644",
+      "lon": "27.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6373011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.629",
+      "lon": "27.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6373012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.601",
+      "lon": "27.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6373013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.655",
+      "lon": "27.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6373014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.678",
+      "lon": "27.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6373015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.691",
+      "lon": "27.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA6373016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.684",
+      "lon": "27.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA6373017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.701",
+      "lon": "27.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA6373018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.659",
+      "lon": "27.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA6373019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.628",
+      "lon": "27.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6373002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.411",
+      "lon": "27.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA6373020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.611",
+      "lon": "27.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA6373021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.627",
+      "lon": "27.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA6373022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.637",
+      "lon": "27.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA6373023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.572",
+      "lon": "27.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA6373024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.579",
+      "lon": "27.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA6373025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.405",
+      "lon": "27.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA6373026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.451",
+      "lon": "27.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA6373027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.433",
+      "lon": "27.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA6373028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.397",
+      "lon": "27.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA6373029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.582",
+      "lon": "27.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6373003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.503",
+      "lon": "27.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA6373030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.497",
+      "lon": "27.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA6373031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.658",
+      "lon": "27.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA6373032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.778",
+      "lon": "27.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA6373033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.707",
+      "lon": "27.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA6373034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.672",
+      "lon": "27.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA6373035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.728",
+      "lon": "27.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA6373036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.914",
+      "lon": "27.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA6373037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.612",
+      "lon": "27.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA6373038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.579",
+      "lon": "27.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA6373039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.645",
+      "lon": "27.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6373004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.533",
+      "lon": "27.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373040",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "40",
+      "en": "40",
+      "slug": "40"
+    },
+    "code": {
+      "id": "ZA6373040",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.606",
+      "lon": "27.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373041",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "41",
+      "en": "41",
+      "slug": "41"
+    },
+    "code": {
+      "id": "ZA6373041",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.6",
+      "lon": "27.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373042",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "42",
+      "en": "42",
+      "slug": "42"
+    },
+    "code": {
+      "id": "ZA6373042",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.683",
+      "lon": "27.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373043",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "43",
+      "en": "43",
+      "slug": "43"
+    },
+    "code": {
+      "id": "ZA6373043",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.629",
+      "lon": "27.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373044",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "44",
+      "en": "44",
+      "slug": "44"
+    },
+    "code": {
+      "id": "ZA6373044",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.525",
+      "lon": "27.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373045",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "45",
+      "en": "45",
+      "slug": "45"
+    },
+    "code": {
+      "id": "ZA6373045",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.674",
+      "lon": "27.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6373005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.587",
+      "lon": "27.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6373006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.586",
+      "lon": "27.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6373007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.607",
+      "lon": "27.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6373008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.649",
+      "lon": "27.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6373009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6373009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6373",
+      "level": 3,
+      "name": {
+        "local": "NW373",
+        "en": "Rustenburg",
+        "slug": "rustenburg-za6373"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6373",
+        "level": 3,
+        "name": {
+          "local": "NW373",
+          "en": "Rustenburg",
+          "slug": "rustenburg-za6373"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.638",
+      "lon": "27.207"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

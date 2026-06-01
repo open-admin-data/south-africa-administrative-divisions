@@ -1,0 +1,56 @@
+{
+  "id": "ZA9366",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "LIM366",
+    "en": "Bela-Bela",
+    "slug": "bela-bela-za9366"
+  },
+  "code": {
+    "id": "ZA9366",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA936",
+    "level": 2,
+    "name": {
+      "local": "DC36",
+      "en": "Waterberg",
+      "slug": "waterberg-za936"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    {
+      "id": "ZA936",
+      "level": 2,
+      "name": {
+        "local": "DC36",
+        "en": "Waterberg",
+        "slug": "waterberg-za936"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.95",
+    "lon": "28.349"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,2081 @@
+[
+  {
+    "id": "ZA3091001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3091001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.609",
+      "lon": "24.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA3091010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.712",
+      "lon": "24.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA3091011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.717",
+      "lon": "24.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA3091012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.715",
+      "lon": "24.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA3091013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.717",
+      "lon": "24.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA3091014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.714",
+      "lon": "24.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA3091015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.722",
+      "lon": "24.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA3091016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.709",
+      "lon": "24.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA3091017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.727",
+      "lon": "24.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA3091018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.729",
+      "lon": "24.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA3091019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.721",
+      "lon": "24.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3091002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.667",
+      "lon": "24.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA3091020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.739",
+      "lon": "24.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA3091021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.734",
+      "lon": "24.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA3091022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.772",
+      "lon": "24.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA3091023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.756",
+      "lon": "24.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA3091024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.752",
+      "lon": "24.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA3091025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.8",
+      "lon": "24.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA3091026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.885",
+      "lon": "24.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA3091027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.783",
+      "lon": "24.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA3091028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.611",
+      "lon": "24.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA3091029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.586",
+      "lon": "24.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3091003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.697",
+      "lon": "24.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA3091030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.689",
+      "lon": "24.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA3091031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.733",
+      "lon": "24.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA3091032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.71",
+      "lon": "24.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA3091033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.727",
+      "lon": "24.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3091004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.708",
+      "lon": "24.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3091005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.7",
+      "lon": "24.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3091006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.701",
+      "lon": "24.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3091007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.704",
+      "lon": "24.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA3091008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.732",
+      "lon": "24.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA3091009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3091",
+      "level": 3,
+      "name": {
+        "local": "NC091",
+        "en": "Sol Plaatjie",
+        "slug": "sol-plaatjie-za3091"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3091",
+        "level": 3,
+        "name": {
+          "local": "NC091",
+          "en": "Sol Plaatjie",
+          "slug": "sol-plaatjie-za3091"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.712",
+      "lon": "24.711"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

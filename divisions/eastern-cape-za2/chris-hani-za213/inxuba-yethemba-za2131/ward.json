@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZA2131001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2131001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.191",
+      "lon": "25.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2131002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.184",
+      "lon": "25.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2131003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.179",
+      "lon": "25.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2131004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.177",
+      "lon": "25.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2131005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.181",
+      "lon": "25.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2131006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.139",
+      "lon": "25.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2131007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.596",
+      "lon": "25.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2131008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.51",
+      "lon": "25.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2131009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2131",
+      "level": 3,
+      "name": {
+        "local": "EC131",
+        "en": "Inxuba Yethemba",
+        "slug": "inxuba-yethemba-za2131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2131",
+        "level": 3,
+        "name": {
+          "local": "EC131",
+          "en": "Inxuba Yethemba",
+          "slug": "inxuba-yethemba-za2131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.497",
+      "lon": "24.989"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

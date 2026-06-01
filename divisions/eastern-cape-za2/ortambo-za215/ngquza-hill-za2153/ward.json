@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "ZA2153001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2153001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.323",
+      "lon": "29.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2153010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.085",
+      "lon": "29.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2153011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.159",
+      "lon": "29.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2153012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.217",
+      "lon": "29.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2153013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.265",
+      "lon": "29.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2153014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.366",
+      "lon": "29.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2153015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.35",
+      "lon": "29.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2153016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.316",
+      "lon": "29.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2153017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.319",
+      "lon": "29.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2153018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.279",
+      "lon": "29.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2153019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.378",
+      "lon": "29.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2153002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.287",
+      "lon": "29.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2153020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.37",
+      "lon": "29.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2153021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.409",
+      "lon": "29.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2153022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.407",
+      "lon": "29.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2153023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.409",
+      "lon": "29.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2153024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.306",
+      "lon": "29.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2153025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.242",
+      "lon": "29.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2153026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.229",
+      "lon": "29.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA2153027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.188",
+      "lon": "29.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA2153028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.132",
+      "lon": "29.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA2153029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.109",
+      "lon": "29.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2153003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.244",
+      "lon": "29.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA2153030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.015",
+      "lon": "29.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA2153031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.965",
+      "lon": "29.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA2153032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.181",
+      "lon": "29.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2153004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.252",
+      "lon": "29.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2153005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.161",
+      "lon": "29.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2153006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.081",
+      "lon": "29.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2153007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.138",
+      "lon": "29.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2153008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.034",
+      "lon": "29.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2153009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2153",
+      "level": 3,
+      "name": {
+        "local": "EC153",
+        "en": "Ngquza Hill",
+        "slug": "ngquza-hill-za2153"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2153",
+        "level": 3,
+        "name": {
+          "local": "EC153",
+          "en": "Ngquza Hill",
+          "slug": "ngquza-hill-za2153"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.086",
+      "lon": "29.533"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA5241",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN241",
+    "en": "Endumeni",
+    "slug": "endumeni-za5241"
+  },
+  "code": {
+    "id": "ZA5241",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA524",
+    "level": 2,
+    "name": {
+      "local": "DC24",
+      "en": "Umzinyathi",
+      "slug": "umzinyathi-za524"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA524",
+      "level": 2,
+      "name": {
+        "local": "DC24",
+        "en": "Umzinyathi",
+        "slug": "umzinyathi-za524"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.185",
+    "lon": "30.26"
+  },
+  "metadata": {},
+  "source": {}
+}

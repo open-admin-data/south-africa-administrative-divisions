@@ -1,0 +1,2207 @@
+[
+  {
+    "id": "ZA9333001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9333001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.573",
+      "lon": "30.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9333010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.692",
+      "lon": "30.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9333011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.7",
+      "lon": "30.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9333012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.74",
+      "lon": "30.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9333013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.763",
+      "lon": "30.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9333014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.788",
+      "lon": "30.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9333015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.835",
+      "lon": "30.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9333016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.911",
+      "lon": "30.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9333017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.863",
+      "lon": "30.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9333018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.927",
+      "lon": "30.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9333019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.884",
+      "lon": "30.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9333002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.589",
+      "lon": "30.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9333020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.901",
+      "lon": "30.278"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9333021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.889",
+      "lon": "30.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9333022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.958",
+      "lon": "30.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9333023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.871",
+      "lon": "30.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9333024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.925",
+      "lon": "30.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9333025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.961",
+      "lon": "30.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9333026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.076",
+      "lon": "30.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9333027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.069",
+      "lon": "30.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9333028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.018",
+      "lon": "30.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9333029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.998",
+      "lon": "30.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9333003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.641",
+      "lon": "30.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9333030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.99",
+      "lon": "30.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9333031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.973",
+      "lon": "30.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA9333032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.963",
+      "lon": "30.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA9333033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.027",
+      "lon": "30.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA9333034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.007",
+      "lon": "30.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA9333035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.01",
+      "lon": "30.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9333004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.634",
+      "lon": "30.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9333005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.741",
+      "lon": "30.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9333006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.658",
+      "lon": "30.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9333007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.641",
+      "lon": "30.375"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9333008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.666",
+      "lon": "30.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9333009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9333009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9333",
+      "level": 3,
+      "name": {
+        "local": "LIM333",
+        "en": "Greater Tzaneen",
+        "slug": "greater-tzaneen-za9333"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9333",
+        "level": 3,
+        "name": {
+          "local": "LIM333",
+          "en": "Greater Tzaneen",
+          "slug": "greater-tzaneen-za9333"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.664",
+      "lon": "30.298"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA2121",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC121",
+    "en": "Mbhashe",
+    "slug": "mbhashe-za2121"
+  },
+  "code": {
+    "id": "ZA2121",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA212",
+    "level": 2,
+    "name": {
+      "local": "DC12",
+      "en": "Amathole",
+      "slug": "amathole-za212"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA212",
+      "level": 2,
+      "name": {
+        "local": "DC12",
+        "en": "Amathole",
+        "slug": "amathole-za212"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 32
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.118",
+    "lon": "28.642"
+  },
+  "metadata": {},
+  "source": {}
+}

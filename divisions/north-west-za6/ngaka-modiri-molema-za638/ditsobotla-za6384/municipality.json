@@ -1,0 +1,56 @@
+{
+  "id": "ZA6384",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "NW384",
+    "en": "Ditsobotla",
+    "slug": "ditsobotla-za6384"
+  },
+  "code": {
+    "id": "ZA6384",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA638",
+    "level": 2,
+    "name": {
+      "local": "DC38",
+      "en": "Ngaka Modiri Molema",
+      "slug": "ngaka-modiri-molema-za638"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    },
+    {
+      "id": "ZA638",
+      "level": 2,
+      "name": {
+        "local": "DC38",
+        "en": "Ngaka Modiri Molema",
+        "slug": "ngaka-modiri-molema-za638"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.129",
+    "lon": "26.191"
+  },
+  "metadata": {},
+  "source": {}
+}

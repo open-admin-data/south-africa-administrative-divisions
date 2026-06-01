@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "ZA9332001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9332001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.602",
+      "lon": "30.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9332010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.605",
+      "lon": "29.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9332011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.591",
+      "lon": "30.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9332012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.458",
+      "lon": "30.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9332013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.394",
+      "lon": "30.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9332014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.525",
+      "lon": "30.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9332015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.347",
+      "lon": "30.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9332016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.402",
+      "lon": "30.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9332017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.34",
+      "lon": "30.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9332018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.412",
+      "lon": "30.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9332019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.442",
+      "lon": "30.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9332002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.66",
+      "lon": "30.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9332020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.467",
+      "lon": "30.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9332021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.498",
+      "lon": "30.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9332022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.385",
+      "lon": "30.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9332023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.423",
+      "lon": "30.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9332024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.458",
+      "lon": "30.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9332025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.535",
+      "lon": "30.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9332026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.453",
+      "lon": "30.595"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9332027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.525",
+      "lon": "30.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9332028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.42",
+      "lon": "30.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9332029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.681",
+      "lon": "30.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9332003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.644",
+      "lon": "30.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9332030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.55",
+      "lon": "30.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9332004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.638",
+      "lon": "30.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9332005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.632",
+      "lon": "30.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9332006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.642",
+      "lon": "30.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9332007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.62",
+      "lon": "30.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9332008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.675",
+      "lon": "30.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9332009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9332009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9332",
+      "level": 3,
+      "name": {
+        "local": "LIM332",
+        "en": "Greater Letaba",
+        "slug": "greater-letaba-za9332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9332",
+        "level": 3,
+        "name": {
+          "local": "LIM332",
+          "en": "Greater Letaba",
+          "slug": "greater-letaba-za9332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.636",
+      "lon": "29.978"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

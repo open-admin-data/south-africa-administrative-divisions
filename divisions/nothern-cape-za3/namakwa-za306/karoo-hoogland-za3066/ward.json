@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ZA3066001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3066001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3066",
+      "level": 3,
+      "name": {
+        "local": "NC066",
+        "en": "Karoo Hoogland",
+        "slug": "karoo-hoogland-za3066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3066",
+        "level": 3,
+        "name": {
+          "local": "NC066",
+          "en": "Karoo Hoogland",
+          "slug": "karoo-hoogland-za3066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.364",
+      "lon": "20.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3066002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3066002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3066",
+      "level": 3,
+      "name": {
+        "local": "NC066",
+        "en": "Karoo Hoogland",
+        "slug": "karoo-hoogland-za3066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3066",
+        "level": 3,
+        "name": {
+          "local": "NC066",
+          "en": "Karoo Hoogland",
+          "slug": "karoo-hoogland-za3066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.892",
+      "lon": "21.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3066003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3066003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3066",
+      "level": 3,
+      "name": {
+        "local": "NC066",
+        "en": "Karoo Hoogland",
+        "slug": "karoo-hoogland-za3066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3066",
+        "level": 3,
+        "name": {
+          "local": "NC066",
+          "en": "Karoo Hoogland",
+          "slug": "karoo-hoogland-za3066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.671",
+      "lon": "21.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3066004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3066004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3066",
+      "level": 3,
+      "name": {
+        "local": "NC066",
+        "en": "Karoo Hoogland",
+        "slug": "karoo-hoogland-za3066"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3066",
+        "level": 3,
+        "name": {
+          "local": "NC066",
+          "en": "Karoo Hoogland",
+          "slug": "karoo-hoogland-za3066"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.508",
+      "lon": "20.414"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZA8305001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8305001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.972",
+      "lon": "29.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8305010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.945",
+      "lon": "29.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8305011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.983",
+      "lon": "29.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8305012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.705",
+      "lon": "29.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8305013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.056",
+      "lon": "29.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8305014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.744",
+      "lon": "29.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA8305015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.943",
+      "lon": "29.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8305002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.97",
+      "lon": "29.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8305003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.958",
+      "lon": "29.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8305004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.971",
+      "lon": "29.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8305005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.964",
+      "lon": "29.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8305006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.971",
+      "lon": "29.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8305007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.951",
+      "lon": "29.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8305008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.875",
+      "lon": "29.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8305009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8305009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8305",
+      "level": 3,
+      "name": {
+        "local": "MP305",
+        "en": "Lekwa",
+        "slug": "lekwa-za8305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8305",
+        "level": 3,
+        "name": {
+          "local": "MP305",
+          "en": "Lekwa",
+          "slug": "lekwa-za8305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.833",
+      "lon": "29.078"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

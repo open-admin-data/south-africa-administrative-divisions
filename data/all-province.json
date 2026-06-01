@@ -1,0 +1,281 @@
+[
+  {
+    "id": "ZA2",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "EC",
+      "en": "Eastern Cape",
+      "slug": "eastern-cape-za2"
+    },
+    "code": {
+      "id": "ZA2",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 8,
+      "ward": 705,
+      "municipality": 33
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.108",
+      "lon": "26.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "FS",
+      "en": "Free State",
+      "slug": "free-state-za4"
+    },
+    "code": {
+      "id": "ZA4",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 309,
+      "municipality": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.681",
+      "lon": "26.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "GT",
+      "en": "Gauteng",
+      "slug": "gauteng-za7"
+    },
+    "code": {
+      "id": "ZA7",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 529,
+      "municipality": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.018",
+      "lon": "28.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    },
+    "code": {
+      "id": "ZA5",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 11,
+      "ward": 870,
+      "municipality": 44
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.943",
+      "lon": "30.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "LIM",
+      "en": "Limpopo",
+      "slug": "limpopo-za9"
+    },
+    "code": {
+      "id": "ZA9",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 566,
+      "municipality": 22
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.774",
+      "lon": "29.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "MP",
+      "en": "Mpumalanga",
+      "slug": "mpumalanga-za8"
+    },
+    "code": {
+      "id": "ZA8",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "ward": 400,
+      "municipality": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.745",
+      "lon": "30.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "NW",
+      "en": "North West",
+      "slug": "north-west-za6"
+    },
+    "code": {
+      "id": "ZA6",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 4,
+      "ward": 407,
+      "municipality": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.371",
+      "lon": "25.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "NC",
+      "en": "Nothern Cape",
+      "slug": "nothern-cape-za3"
+    },
+    "code": {
+      "id": "ZA3",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "ward": 204,
+      "municipality": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.855",
+      "lon": "22.021"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1",
+    "level": 1,
+    "level_name": {
+      "local": "Province",
+      "en": "Province"
+    },
+    "name": {
+      "local": "WC",
+      "en": "Western Cape",
+      "slug": "western-cape-za1"
+    },
+    "code": {
+      "id": "ZA1",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "ward": 402,
+      "municipality": 25
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.632",
+      "lon": "22.226"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

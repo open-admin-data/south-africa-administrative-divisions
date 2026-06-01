@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+ZA5241,KZN241,Endumeni,endumeni-za5241,ZA5241,7,-28.185,30.26
+ZA5244,KZN244,Msinga,msinga-za5244,ZA5244,18,-28.604,30.424
+ZA5242,KZN242,Nqutu,nqutu-za5242,ZA5242,17,-28.298,30.742
+ZA5245,KZN245,Umvoti,umvoti-za5245,ZA5245,14,-29.006,30.653

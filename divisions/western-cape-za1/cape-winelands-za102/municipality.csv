@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+ZA1025,WC025,Breede Valley,breede-valley-za1025,ZA1025,21,-33.584,19.511
+ZA1023,WC023,Drakenstein,drakenstein-za1023,ZA1023,33,-33.504,19.023
+ZA1026,WC026,Langeberg,langeberg-za1026,ZA1026,12,-33.791,20.082
+ZA1024,WC024,Stellenbosch,stellenbosch-za1024,ZA1024,22,-33.928,18.977
+ZA1022,WC022,Witzenberg,witzenberg-za1022,ZA1022,12,-32.904,19.77

@@ -1,0 +1,2144 @@
+[
+  {
+    "id": "ZA5252001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5252001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.589",
+      "lon": "29.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5252010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.786",
+      "lon": "30.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5252011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.789",
+      "lon": "30.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5252012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.773",
+      "lon": "30.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5252013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.781",
+      "lon": "30.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5252014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.766",
+      "lon": "30.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5252015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.806",
+      "lon": "30.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5252016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.793",
+      "lon": "30.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5252017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.79",
+      "lon": "30.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5252018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.781",
+      "lon": "30.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5252019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.781",
+      "lon": "30.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5252002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.718",
+      "lon": "29.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5252020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.738",
+      "lon": "30.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5252021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.882",
+      "lon": "29.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5252022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.759",
+      "lon": "30.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA5252023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.742",
+      "lon": "30.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA5252024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.752",
+      "lon": "30.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA5252025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.766",
+      "lon": "29.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA5252026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.741",
+      "lon": "30.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA5252027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.759",
+      "lon": "30.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA5252028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.759",
+      "lon": "30.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA5252029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.769",
+      "lon": "30.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5252003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.777",
+      "lon": "29.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA5252030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.776",
+      "lon": "30.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA5252031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.721",
+      "lon": "30.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA5252032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.797",
+      "lon": "30.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA5252033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.743",
+      "lon": "30.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA5252034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.763",
+      "lon": "29.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5252004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.736",
+      "lon": "29.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5252005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.73",
+      "lon": "29.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5252006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.74",
+      "lon": "30.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5252007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.751",
+      "lon": "30.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5252008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.777",
+      "lon": "30.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5252009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5252009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5252",
+      "level": 3,
+      "name": {
+        "local": "KZN252",
+        "en": "Newcastle",
+        "slug": "newcastle-za5252"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5252",
+        "level": 3,
+        "name": {
+          "local": "KZN252",
+          "en": "Newcastle",
+          "slug": "newcastle-za5252"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.783",
+      "lon": "30.189"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

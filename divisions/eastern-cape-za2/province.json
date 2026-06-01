@@ -1,0 +1,31 @@
+{
+  "id": "ZA2",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "EC",
+    "en": "Eastern Cape",
+    "slug": "eastern-cape-za2"
+  },
+  "code": {
+    "id": "ZA2",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 8,
+    "ward": 705,
+    "municipality": 33
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.108",
+    "lon": "26.591"
+  },
+  "metadata": {},
+  "source": {}
+}

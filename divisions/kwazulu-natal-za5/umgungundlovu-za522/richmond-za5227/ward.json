@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZA5227001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5227001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5227",
+      "level": 3,
+      "name": {
+        "local": "KZN227",
+        "en": "Richmond",
+        "slug": "richmond-za5227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5227",
+        "level": 3,
+        "name": {
+          "local": "KZN227",
+          "en": "Richmond",
+          "slug": "richmond-za5227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.861",
+      "lon": "30.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5227002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5227002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5227",
+      "level": 3,
+      "name": {
+        "local": "KZN227",
+        "en": "Richmond",
+        "slug": "richmond-za5227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5227",
+        "level": 3,
+        "name": {
+          "local": "KZN227",
+          "en": "Richmond",
+          "slug": "richmond-za5227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.879",
+      "lon": "30.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5227003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5227003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5227",
+      "level": 3,
+      "name": {
+        "local": "KZN227",
+        "en": "Richmond",
+        "slug": "richmond-za5227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5227",
+        "level": 3,
+        "name": {
+          "local": "KZN227",
+          "en": "Richmond",
+          "slug": "richmond-za5227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.766",
+      "lon": "30.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5227004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5227004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5227",
+      "level": 3,
+      "name": {
+        "local": "KZN227",
+        "en": "Richmond",
+        "slug": "richmond-za5227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5227",
+        "level": 3,
+        "name": {
+          "local": "KZN227",
+          "en": "Richmond",
+          "slug": "richmond-za5227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.916",
+      "lon": "30.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5227005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5227005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5227",
+      "level": 3,
+      "name": {
+        "local": "KZN227",
+        "en": "Richmond",
+        "slug": "richmond-za5227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5227",
+        "level": 3,
+        "name": {
+          "local": "KZN227",
+          "en": "Richmond",
+          "slug": "richmond-za5227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.069",
+      "lon": "30.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5227006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5227006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5227",
+      "level": 3,
+      "name": {
+        "local": "KZN227",
+        "en": "Richmond",
+        "slug": "richmond-za5227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5227",
+        "level": 3,
+        "name": {
+          "local": "KZN227",
+          "en": "Richmond",
+          "slug": "richmond-za5227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.898",
+      "lon": "30.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5227007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5227007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5227",
+      "level": 3,
+      "name": {
+        "local": "KZN227",
+        "en": "Richmond",
+        "slug": "richmond-za5227"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5227",
+        "level": 3,
+        "name": {
+          "local": "KZN227",
+          "en": "Richmond",
+          "slug": "richmond-za5227"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.905",
+      "lon": "30.252"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

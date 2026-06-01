@@ -1,0 +1,56 @@
+{
+  "id": "ZA9354",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "LIM354",
+    "en": "Polokwane",
+    "slug": "polokwane-za9354"
+  },
+  "code": {
+    "id": "ZA9354",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA935",
+    "level": 2,
+    "name": {
+      "local": "DC35",
+      "en": "Capricorn",
+      "slug": "capricorn-za935"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    {
+      "id": "ZA935",
+      "level": 2,
+      "name": {
+        "local": "DC35",
+        "en": "Capricorn",
+        "slug": "capricorn-za935"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 45
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.912",
+    "lon": "29.468"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ZA1",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "WC",
+    "en": "Western Cape",
+    "slug": "western-cape-za1"
+  },
+  "code": {
+    "id": "ZA1",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "ward": 402,
+    "municipality": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.632",
+    "lon": "22.226"
+  },
+  "metadata": {},
+  "source": {}
+}

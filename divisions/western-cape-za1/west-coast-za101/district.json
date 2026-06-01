@@ -1,0 +1,48 @@
+{
+  "id": "ZA101",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC1",
+    "en": "West Coast",
+    "slug": "west-coast-za101"
+  },
+  "code": {
+    "id": "ZA101",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA1",
+    "level": 1,
+    "name": {
+      "local": "WC",
+      "en": "Western Cape",
+      "slug": "western-cape-za1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 5,
+    "ward": 47
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.059",
+    "lon": "18.882"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZA2126001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2126001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.961",
+      "lon": "27.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2126010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.349",
+      "lon": "27.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2126011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.428",
+      "lon": "27.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2126012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.36",
+      "lon": "27.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2126002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.038",
+      "lon": "27.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2126003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.086",
+      "lon": "27.123"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2126004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.053",
+      "lon": "27.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2126005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.196",
+      "lon": "27.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2126006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.225",
+      "lon": "27.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2126007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.141",
+      "lon": "26.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2126008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.201",
+      "lon": "27.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2126009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2126009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2126",
+      "level": 3,
+      "name": {
+        "local": "EC126",
+        "en": "Ngqushwa",
+        "slug": "ngqushwa-za2126"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2126",
+        "level": 3,
+        "name": {
+          "local": "EC126",
+          "en": "Ngqushwa",
+          "slug": "ngqushwa-za2126"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.239",
+      "lon": "27.052"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZA1042001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1042001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.278",
+      "lon": "21.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1042002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1042002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.076",
+      "lon": "21.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1042003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1042003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.276",
+      "lon": "21.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1042004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1042004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.247",
+      "lon": "20.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1042005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1042005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.104",
+      "lon": "20.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1042006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1042006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.087",
+      "lon": "21.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1042007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1042007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.984",
+      "lon": "21.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1042008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1042008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.11",
+      "lon": "21.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1042009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1042009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1042",
+      "level": 3,
+      "name": {
+        "local": "WC042",
+        "en": "Hessequa",
+        "slug": "hessequa-za1042"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1042",
+        "level": 3,
+        "name": {
+          "local": "WC042",
+          "en": "Hessequa",
+          "slug": "hessequa-za1042"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.034",
+      "lon": "20.914"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

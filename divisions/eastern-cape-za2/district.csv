@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.municipality,children_count.ward,geo.lat,geo.lon
+ZA244,DC44,Alfred Nzo,alfred-nzo-za244,ZA244,4,101,-30.65,28.942
+ZA212,DC12,Amathole,amathole-za212,ZA212,6,120,-32.641,27.237
+ZA292,BUF,Buffalo City,buffalo-city-za292,ZA292,1,50,-32.98,27.681
+ZA210,DC10,Cacadu,cacadu-za210,ZA210,7,73,-32.951,24.655
+ZA213,DC13,Chris Hani,chris-hani-za213,ZA213,6,110,-31.861,26.563
+ZA214,DC14,Joe Gqabi,joe-gqabi-za214,ZA214,3,45,-30.899,27.08
+ZA293,NMA,Nelson Mandela Bay,nelson-mandela-bay-za293,ZA293,1,60,-33.802,25.475
+ZA215,DC15,O.R.Tambo,ortambo-za215,ZA215,5,146,-31.416,29.15

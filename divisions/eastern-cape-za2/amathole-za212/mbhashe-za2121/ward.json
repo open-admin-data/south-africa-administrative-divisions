@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "ZA2121001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2121001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.092",
+      "lon": "28.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2121010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.136",
+      "lon": "28.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2121011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.31",
+      "lon": "28.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2121012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.068",
+      "lon": "28.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2121013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.024",
+      "lon": "28.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2121014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.131",
+      "lon": "28.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2121015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.084",
+      "lon": "28.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2121016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.118",
+      "lon": "28.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2121017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.003",
+      "lon": "28.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2121018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.034",
+      "lon": "29.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2121019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.097",
+      "lon": "29.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2121002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.157",
+      "lon": "28.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2121020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.186",
+      "lon": "28.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2121021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.223",
+      "lon": "28.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2121022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.369",
+      "lon": "28.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2121023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.364",
+      "lon": "28.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2121024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.266",
+      "lon": "28.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2121025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.276",
+      "lon": "28.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2121026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.047",
+      "lon": "28.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA2121027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.183",
+      "lon": "28.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA2121028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.066",
+      "lon": "28.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA2121029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.274",
+      "lon": "28.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2121003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.183",
+      "lon": "28.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA2121030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.224",
+      "lon": "28.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA2121031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.008",
+      "lon": "28.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA2121032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.128",
+      "lon": "28.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2121004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.027",
+      "lon": "28.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2121005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.891",
+      "lon": "28.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2121006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.893",
+      "lon": "28.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2121007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.983",
+      "lon": "28.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2121008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.017",
+      "lon": "28.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2121009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2121009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2121",
+      "level": 3,
+      "name": {
+        "local": "EC121",
+        "en": "Mbhashe",
+        "slug": "mbhashe-za2121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2121",
+        "level": 3,
+        "name": {
+          "local": "EC121",
+          "en": "Mbhashe",
+          "slug": "mbhashe-za2121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.083",
+      "lon": "28.343"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

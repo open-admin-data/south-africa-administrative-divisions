@@ -1,0 +1,48 @@
+{
+  "id": "ZA521",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC21",
+    "en": "Ugu",
+    "slug": "ugu-za521"
+  },
+  "code": {
+    "id": "ZA521",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 85
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.583",
+    "lon": "30.264"
+  },
+  "metadata": {},
+  "source": {}
+}

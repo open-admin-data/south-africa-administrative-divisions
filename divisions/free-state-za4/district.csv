@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.municipality,children_count.ward,geo.lat,geo.lon
+ZA420,DC20,Fezile Dabi,fezile-dabi-za420,ZA420,4,71,-27.475,27.778
+ZA418,DC18,Lejweleputswa,lejweleputswa-za418,ZA418,5,70,-28.099,26.243
+ZA494,MAN,Mangaung,mangaung-za494,ZA494,1,50,-29.382,26.464
+ZA419,DC19,Thabo Mofutsanyane,thabo-mofutsanyane-za419,ZA419,6,98,-28.289,28.378
+ZA416,DC16,Xhariep,xhariep-za416,ZA416,3,20,-29.761,25.581

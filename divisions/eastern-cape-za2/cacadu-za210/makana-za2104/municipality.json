@@ -1,0 +1,56 @@
+{
+  "id": "ZA2104",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC104",
+    "en": "Makana",
+    "slug": "makana-za2104"
+  },
+  "code": {
+    "id": "ZA2104",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA210",
+    "level": 2,
+    "name": {
+      "local": "DC10",
+      "en": "Cacadu",
+      "slug": "cacadu-za210"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.252",
+    "lon": "26.512"
+  },
+  "metadata": {},
+  "source": {}
+}

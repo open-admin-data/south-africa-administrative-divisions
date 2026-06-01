@@ -1,0 +1,2585 @@
+[
+  {
+    "id": "ZA9343001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9343001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.817",
+      "lon": "30.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9343010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.786",
+      "lon": "30.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9343011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.841",
+      "lon": "30.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9343012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.828",
+      "lon": "30.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9343013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.868",
+      "lon": "30.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9343014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.893",
+      "lon": "30.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9343015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.779",
+      "lon": "30.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9343016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.919",
+      "lon": "30.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9343017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.956",
+      "lon": "30.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9343018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.986",
+      "lon": "30.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9343019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.952",
+      "lon": "30.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9343002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.721",
+      "lon": "30.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9343020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.97",
+      "lon": "30.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9343021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.967",
+      "lon": "30.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9343022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.971",
+      "lon": "30.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9343023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.932",
+      "lon": "30.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9343024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.958",
+      "lon": "30.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9343025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.9",
+      "lon": "30.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9343026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.056",
+      "lon": "30.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9343027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.919",
+      "lon": "30.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9343028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.844",
+      "lon": "30.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9343029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.863",
+      "lon": "30.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9343003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.732",
+      "lon": "30.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9343030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.84",
+      "lon": "30.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9343031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.924",
+      "lon": "30.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA9343032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.954",
+      "lon": "30.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA9343033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.041",
+      "lon": "30.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA9343034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.01",
+      "lon": "30.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA9343035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.982",
+      "lon": "30.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA9343036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.027",
+      "lon": "30.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA9343037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.014",
+      "lon": "30.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA9343038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.003",
+      "lon": "30.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA9343039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.899",
+      "lon": "30.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9343004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.688",
+      "lon": "30.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343040",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "40",
+      "en": "40",
+      "slug": "40"
+    },
+    "code": {
+      "id": "ZA9343040",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.943",
+      "lon": "30.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343041",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "41",
+      "en": "41",
+      "slug": "41"
+    },
+    "code": {
+      "id": "ZA9343041",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.988",
+      "lon": "30.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9343005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.697",
+      "lon": "30.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9343006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.627",
+      "lon": "30.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9343007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.766",
+      "lon": "30.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9343008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.808",
+      "lon": "30.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9343009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9343",
+      "level": 3,
+      "name": {
+        "local": "LIM343",
+        "en": "Thulamela",
+        "slug": "thulamela-za9343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9343",
+        "level": 3,
+        "name": {
+          "local": "LIM343",
+          "en": "Thulamela",
+          "slug": "thulamela-za9343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.802",
+      "lon": "30.662"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZA1032001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1032001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.599",
+      "lon": "19.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA1032010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.297",
+      "lon": "18.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA1032011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.58",
+      "lon": "19.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA1032012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.423",
+      "lon": "19.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA1032013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.41",
+      "lon": "19.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1032002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.59",
+      "lon": "19.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1032003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.396",
+      "lon": "19.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1032004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.377",
+      "lon": "19.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1032005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.427",
+      "lon": "19.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1032006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.431",
+      "lon": "19.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1032007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.418",
+      "lon": "19.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1032008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.334",
+      "lon": "19.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1032009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1032",
+      "level": 3,
+      "name": {
+        "local": "WC032",
+        "en": "Overstrand",
+        "slug": "overstrand-za1032"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1032",
+        "level": 3,
+        "name": {
+          "local": "WC032",
+          "en": "Overstrand",
+          "slug": "overstrand-za1032"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.306",
+      "lon": "19.005"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

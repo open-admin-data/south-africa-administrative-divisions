@@ -1,0 +1,31 @@
+{
+  "id": "ZA8",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "MP",
+    "en": "Mpumalanga",
+    "slug": "mpumalanga-za8"
+  },
+  "code": {
+    "id": "ZA8",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "ward": 400,
+    "municipality": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.745",
+    "lon": "30.147"
+  },
+  "metadata": {},
+  "source": {}
+}

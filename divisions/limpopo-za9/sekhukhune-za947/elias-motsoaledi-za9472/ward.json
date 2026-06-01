@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "ZA9472001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9472001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.21",
+      "lon": "29.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9472010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.311",
+      "lon": "29.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9472011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.23",
+      "lon": "29.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9472012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.298",
+      "lon": "29.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9472013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.195",
+      "lon": "29.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9472014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.159",
+      "lon": "29.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9472015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.052",
+      "lon": "29.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9472016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.177",
+      "lon": "29.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9472017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.038",
+      "lon": "29.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9472018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.018",
+      "lon": "29.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9472019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.057",
+      "lon": "29.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9472002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.254",
+      "lon": "29.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9472020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.023",
+      "lon": "29.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9472021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.973",
+      "lon": "29.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9472022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.985",
+      "lon": "29.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9472023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.044",
+      "lon": "29.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9472024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.009",
+      "lon": "29.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9472025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.003",
+      "lon": "29.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9472026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.043",
+      "lon": "29.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9472027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.066",
+      "lon": "29.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9472028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.047",
+      "lon": "29.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9472029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.055",
+      "lon": "29.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9472003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.158",
+      "lon": "29.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9472030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.231",
+      "lon": "29.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9472031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.121",
+      "lon": "29.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9472004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.184",
+      "lon": "29.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9472005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.221",
+      "lon": "29.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9472006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.237",
+      "lon": "29.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9472007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.263",
+      "lon": "29.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9472008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.312",
+      "lon": "29.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9472009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9472009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9472",
+      "level": 3,
+      "name": {
+        "local": "LIM472",
+        "en": "Elias Motsoaledi",
+        "slug": "elias-motsoaledi-za9472"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9472",
+        "level": 3,
+        "name": {
+          "local": "LIM472",
+          "en": "Elias Motsoaledi",
+          "slug": "elias-motsoaledi-za9472"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.294",
+      "lon": "29.15"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

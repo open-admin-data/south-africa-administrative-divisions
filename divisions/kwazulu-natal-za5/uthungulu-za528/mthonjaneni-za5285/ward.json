@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZA5285001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5285001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.479",
+      "lon": "31.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5285010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.601",
+      "lon": "31.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5285011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.548",
+      "lon": "31.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5285012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.465",
+      "lon": "31.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5285013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.433",
+      "lon": "31.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5285002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.603",
+      "lon": "31.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5285003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.575",
+      "lon": "31.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5285004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.552",
+      "lon": "31.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5285005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.696",
+      "lon": "31.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5285006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.716",
+      "lon": "31.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5285007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.649",
+      "lon": "31.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5285008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.696",
+      "lon": "31.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5285009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5285009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5285",
+      "level": 3,
+      "name": {
+        "local": "KZN285",
+        "en": "Mthonjaneni",
+        "slug": "mthonjaneni-za5285"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5285",
+        "level": 3,
+        "name": {
+          "local": "KZN285",
+          "en": "Mthonjaneni",
+          "slug": "mthonjaneni-za5285"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.666",
+      "lon": "31.6"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

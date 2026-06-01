@@ -1,0 +1,338 @@
+[
+  {
+    "id": "ZA8316",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP316",
+      "en": "Dr JS Moroka",
+      "slug": "dr-js-moroka-za8316"
+    },
+    "code": {
+      "id": "ZA8316",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA831",
+      "level": 2,
+      "name": {
+        "local": "DC31",
+        "en": "Nkangala",
+        "slug": "nkangala-za831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 31
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.115",
+      "lon": "28.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8314",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP314",
+      "en": "Emakhazeni",
+      "slug": "emakhazeni-za8314"
+    },
+    "code": {
+      "id": "ZA8314",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA831",
+      "level": 2,
+      "name": {
+        "local": "DC31",
+        "en": "Nkangala",
+        "slug": "nkangala-za831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.569",
+      "lon": "30.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8312",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP312",
+      "en": "Emalahleni",
+      "slug": "emalahleni-za8312"
+    },
+    "code": {
+      "id": "ZA8312",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA831",
+      "level": 2,
+      "name": {
+        "local": "DC31",
+        "en": "Nkangala",
+        "slug": "nkangala-za831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.018",
+      "lon": "29.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8313",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP313",
+      "en": "Steve Tshwete",
+      "slug": "steve-tshwete-za8313"
+    },
+    "code": {
+      "id": "ZA8313",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA831",
+      "level": 2,
+      "name": {
+        "local": "DC31",
+        "en": "Nkangala",
+        "slug": "nkangala-za831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.831",
+      "lon": "29.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP315",
+      "en": "Thembisile",
+      "slug": "thembisile-za8315"
+    },
+    "code": {
+      "id": "ZA8315",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA831",
+      "level": 2,
+      "name": {
+        "local": "DC31",
+        "en": "Nkangala",
+        "slug": "nkangala-za831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.49",
+      "lon": "28.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8311",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MP311",
+      "en": "Victor Khanye",
+      "slug": "victor-khanye-za8311"
+    },
+    "code": {
+      "id": "ZA8311",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA831",
+      "level": 2,
+      "name": {
+        "local": "DC31",
+        "en": "Nkangala",
+        "slug": "nkangala-za831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.106",
+      "lon": "28.72"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

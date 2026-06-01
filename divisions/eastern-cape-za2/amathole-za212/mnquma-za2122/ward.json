@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "ZA2122001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2122001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.326",
+      "lon": "28.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2122010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.431",
+      "lon": "28.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2122011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.483",
+      "lon": "28.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2122012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.385",
+      "lon": "27.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2122013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.268",
+      "lon": "27.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2122014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.336",
+      "lon": "27.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2122015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.313",
+      "lon": "27.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2122016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.173",
+      "lon": "27.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2122017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.115",
+      "lon": "27.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2122018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.202",
+      "lon": "28.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2122019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.109",
+      "lon": "28.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2122002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.326",
+      "lon": "28.162"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2122020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.207",
+      "lon": "28.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2122021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.128",
+      "lon": "28.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2122022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.282",
+      "lon": "28.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2122023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.412",
+      "lon": "28.221"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2122024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.358",
+      "lon": "28.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2122025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.401",
+      "lon": "28.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2122026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.474",
+      "lon": "28.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA2122027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.503",
+      "lon": "28.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA2122028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.555",
+      "lon": "28.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA2122029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.61",
+      "lon": "28.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2122003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.327",
+      "lon": "28.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA2122030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.541",
+      "lon": "28.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA2122031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.469",
+      "lon": "28.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2122004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.314",
+      "lon": "28.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2122005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.335",
+      "lon": "28.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2122006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.305",
+      "lon": "28.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2122007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.279",
+      "lon": "28.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2122008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.31",
+      "lon": "28.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2122009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2122009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2122",
+      "level": 3,
+      "name": {
+        "local": "EC122",
+        "en": "Mnquma",
+        "slug": "mnquma-za2122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2122",
+        "level": 3,
+        "name": {
+          "local": "EC122",
+          "en": "Mnquma",
+          "slug": "mnquma-za2122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.363",
+      "lon": "28.126"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

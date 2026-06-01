@@ -1,0 +1,48 @@
+{
+  "id": "ZA595",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "ETH",
+    "en": "eThekwini",
+    "slug": "ethekwini-za595"
+  },
+  "code": {
+    "id": "ZA595",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 1,
+    "ward": 110
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.885",
+    "lon": "30.838"
+  },
+  "metadata": {},
+  "source": {}
+}

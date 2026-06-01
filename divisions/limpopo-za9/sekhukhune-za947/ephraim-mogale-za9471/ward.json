@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZA9471001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9471001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.919",
+      "lon": "28.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9471010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.909",
+      "lon": "29.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9471011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.903",
+      "lon": "29.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9471012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.95",
+      "lon": "29.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9471013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.835",
+      "lon": "29.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9471014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.646",
+      "lon": "29.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9471015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.823",
+      "lon": "29.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9471016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.789",
+      "lon": "29.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9471002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.931",
+      "lon": "29.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9471003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.973",
+      "lon": "28.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9471004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.963",
+      "lon": "29.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9471005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.018",
+      "lon": "29.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9471006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.029",
+      "lon": "29.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9471007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.981",
+      "lon": "29.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9471008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.996",
+      "lon": "29.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9471009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9471",
+      "level": 3,
+      "name": {
+        "local": "LIM471",
+        "en": "Ephraim Mogale",
+        "slug": "ephraim-mogale-za9471"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9471",
+        "level": 3,
+        "name": {
+          "local": "LIM471",
+          "en": "Ephraim Mogale",
+          "slug": "ephraim-mogale-za9471"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.965",
+      "lon": "29.421"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

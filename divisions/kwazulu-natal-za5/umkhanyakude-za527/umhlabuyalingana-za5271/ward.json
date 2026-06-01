@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "ZA5271001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5271001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.986",
+      "lon": "32.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5271010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.94",
+      "lon": "32.851"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5271011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.048",
+      "lon": "32.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5271012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.927",
+      "lon": "32.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5271013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.166",
+      "lon": "32.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5271014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.347",
+      "lon": "32.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5271015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.342",
+      "lon": "32.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5271016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.196",
+      "lon": "32.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5271017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.928",
+      "lon": "32.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5271018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.022",
+      "lon": "32.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5271002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.649",
+      "lon": "32.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5271003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.434",
+      "lon": "32.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5271004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.086",
+      "lon": "32.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5271005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.355",
+      "lon": "32.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5271006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.072",
+      "lon": "32.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5271007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.493",
+      "lon": "32.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5271008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.306",
+      "lon": "32.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5271009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5271009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5271",
+      "level": 3,
+      "name": {
+        "local": "KZN271",
+        "en": "Umhlabuyalingana",
+        "slug": "umhlabuyalingana-za5271"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5271",
+        "level": 3,
+        "name": {
+          "local": "KZN271",
+          "en": "Umhlabuyalingana",
+          "slug": "umhlabuyalingana-za5271"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.951",
+      "lon": "32.354"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

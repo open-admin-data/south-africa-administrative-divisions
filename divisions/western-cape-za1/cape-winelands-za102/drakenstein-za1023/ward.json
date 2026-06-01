@@ -1,0 +1,2081 @@
+[
+  {
+    "id": "ZA1023001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1023001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.775",
+      "lon": "18.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA1023010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.655",
+      "lon": "18.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA1023011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.667",
+      "lon": "19.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA1023012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.68",
+      "lon": "18.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA1023013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.702",
+      "lon": "18.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA1023014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.696",
+      "lon": "18.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA1023015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.729",
+      "lon": "18.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA1023016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.697",
+      "lon": "18.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA1023017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.68",
+      "lon": "18.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA1023018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.582",
+      "lon": "18.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA1023019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.722",
+      "lon": "18.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1023002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.64",
+      "lon": "19.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA1023020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.728",
+      "lon": "18.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA1023021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.723",
+      "lon": "18.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA1023022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.717",
+      "lon": "18.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA1023023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.738",
+      "lon": "18.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA1023024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.716",
+      "lon": "18.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA1023025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.796",
+      "lon": "19.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA1023026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.735",
+      "lon": "19.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA1023027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.739",
+      "lon": "19.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA1023028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.782",
+      "lon": "19.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA1023029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.67",
+      "lon": "19.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1023003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.637",
+      "lon": "18.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA1023030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.173",
+      "lon": "19.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA1023031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.416",
+      "lon": "19.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA1023032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.7",
+      "lon": "19.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA1023033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.738",
+      "lon": "18.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1023004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.74",
+      "lon": "18.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1023005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.666",
+      "lon": "18.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1023006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.674",
+      "lon": "18.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1023007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.662",
+      "lon": "18.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1023008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.672",
+      "lon": "18.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1023009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1023009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1023",
+      "level": 3,
+      "name": {
+        "local": "WC023",
+        "en": "Drakenstein",
+        "slug": "drakenstein-za1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1023",
+        "level": 3,
+        "name": {
+          "local": "WC023",
+          "en": "Drakenstein",
+          "slug": "drakenstein-za1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.684",
+      "lon": "18.998"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "ZA7484001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA7484001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.228",
+      "lon": "27.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA7484010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.319",
+      "lon": "27.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA7484011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.445",
+      "lon": "27.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA7484012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.421",
+      "lon": "27.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA7484013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.359",
+      "lon": "27.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA7484014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.478",
+      "lon": "27.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA7484015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.375",
+      "lon": "27.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA7484016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.364",
+      "lon": "27.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA7484017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.351",
+      "lon": "27.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA7484018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.351",
+      "lon": "27.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA7484019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.374",
+      "lon": "27.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA7484002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.363",
+      "lon": "27.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA7484020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.469",
+      "lon": "27.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA7484021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.496",
+      "lon": "27.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA7484022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.551",
+      "lon": "27.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA7484023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.463",
+      "lon": "27.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA7484024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.487",
+      "lon": "27.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA7484025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.504",
+      "lon": "27.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA7484026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.506",
+      "lon": "27.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA7484027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.418",
+      "lon": "27.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA7484028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.356",
+      "lon": "27.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA7484003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.345",
+      "lon": "27.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA7484004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.339",
+      "lon": "27.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA7484005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.413",
+      "lon": "27.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA7484006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.333",
+      "lon": "27.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA7484007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.332",
+      "lon": "27.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA7484008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.324",
+      "lon": "27.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7484009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA7484009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7484",
+      "level": 3,
+      "name": {
+        "local": "GT484",
+        "en": "Merafong City",
+        "slug": "merafong-city-za7484"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7484",
+        "level": 3,
+        "name": {
+          "local": "GT484",
+          "en": "Merafong City",
+          "slug": "merafong-city-za7484"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.317",
+      "lon": "27.318"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

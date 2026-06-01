@@ -1,0 +1,56 @@
+{
+  "id": "ZA5253",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN253",
+    "en": "Emadlangeni",
+    "slug": "emadlangeni-za5253"
+  },
+  "code": {
+    "id": "ZA5253",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA525",
+    "level": 2,
+    "name": {
+      "local": "DC25",
+      "en": "Amajuba",
+      "slug": "amajuba-za525"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA525",
+      "level": 2,
+      "name": {
+        "local": "DC25",
+        "en": "Amajuba",
+        "slug": "amajuba-za525"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.638",
+    "lon": "30.305"
+  },
+  "metadata": {},
+  "source": {}
+}

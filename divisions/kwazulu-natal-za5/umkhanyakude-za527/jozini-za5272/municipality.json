@@ -1,0 +1,56 @@
+{
+  "id": "ZA5272",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN272",
+    "en": "Jozini",
+    "slug": "jozini-za5272"
+  },
+  "code": {
+    "id": "ZA5272",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA527",
+    "level": 2,
+    "name": {
+      "local": "DC27",
+      "en": "Umkhanyakude",
+      "slug": "umkhanyakude-za527"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA527",
+      "level": 2,
+      "name": {
+        "local": "DC27",
+        "en": "Umkhanyakude",
+        "slug": "umkhanyakude-za527"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.368",
+    "lon": "32.116"
+  },
+  "metadata": {},
+  "source": {}
+}

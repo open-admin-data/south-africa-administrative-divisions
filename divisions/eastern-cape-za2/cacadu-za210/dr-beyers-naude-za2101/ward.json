@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZA2101001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2101001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.619",
+      "lon": "23.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2101010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.918",
+      "lon": "24.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2101011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.939",
+      "lon": "24.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2101012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.154",
+      "lon": "24.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2101013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.169",
+      "lon": "23.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2101014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.268",
+      "lon": "24.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2101002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.001",
+      "lon": "24.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2101003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.282",
+      "lon": "24.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2101004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.259",
+      "lon": "24.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2101005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.251",
+      "lon": "24.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2101006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.236",
+      "lon": "24.54"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2101007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.331",
+      "lon": "24.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2101008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.273",
+      "lon": "23.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2101009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2101",
+      "level": 3,
+      "name": {
+        "local": "EC101",
+        "en": "Dr Beyers Naude",
+        "slug": "dr-beyers-naude-za2101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2101",
+        "level": 3,
+        "name": {
+          "local": "EC101",
+          "en": "Dr Beyers Naude",
+          "slug": "dr-beyers-naude-za2101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.315",
+      "lon": "23.645"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

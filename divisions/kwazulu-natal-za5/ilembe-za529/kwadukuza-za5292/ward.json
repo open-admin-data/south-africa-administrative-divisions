@@ -1,0 +1,1829 @@
+[
+  {
+    "id": "ZA5292001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5292001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.24",
+      "lon": "31.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5292010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.39",
+      "lon": "31.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5292011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.344",
+      "lon": "31.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5292012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.42",
+      "lon": "31.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5292013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.335",
+      "lon": "31.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5292014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.367",
+      "lon": "31.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5292015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.363",
+      "lon": "31.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5292016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.329",
+      "lon": "31.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5292017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.327",
+      "lon": "31.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5292018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.323",
+      "lon": "31.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5292019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.349",
+      "lon": "31.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5292002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.271",
+      "lon": "31.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5292020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.446",
+      "lon": "31.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5292021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.512",
+      "lon": "31.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5292022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.489",
+      "lon": "31.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA5292023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.438",
+      "lon": "31.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA5292024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.373",
+      "lon": "31.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA5292025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.177",
+      "lon": "31.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA5292026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.346",
+      "lon": "31.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA5292027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.299",
+      "lon": "31.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA5292028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.468",
+      "lon": "31.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA5292029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.399",
+      "lon": "31.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5292003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.287",
+      "lon": "31.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5292004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.5",
+      "lon": "31.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5292005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.315",
+      "lon": "31.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5292006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.529",
+      "lon": "31.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5292007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.42",
+      "lon": "31.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5292008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.443",
+      "lon": "31.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5292009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5292009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5292",
+      "level": 3,
+      "name": {
+        "local": "KZN292",
+        "en": "KwaDukuza",
+        "slug": "kwadukuza-za5292"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5292",
+        "level": 3,
+        "name": {
+          "local": "KZN292",
+          "en": "KwaDukuza",
+          "slug": "kwadukuza-za5292"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.375",
+      "lon": "31.223"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "ZA293",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "NMA",
+    "en": "Nelson Mandela Bay",
+    "slug": "nelson-mandela-bay-za293"
+  },
+  "code": {
+    "id": "ZA293",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA2",
+    "level": 1,
+    "name": {
+      "local": "EC",
+      "en": "Eastern Cape",
+      "slug": "eastern-cape-za2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 1,
+    "ward": 60
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.802",
+    "lon": "25.475"
+  },
+  "metadata": {},
+  "source": {}
+}

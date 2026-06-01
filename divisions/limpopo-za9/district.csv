@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.municipality,children_count.ward,geo.lat,geo.lon
+ZA935,DC35,Capricorn,capricorn-za935,ZA935,4,113,-23.543,29.476
+ZA933,DC33,Mopani,mopani-za933,ZA933,5,129,-23.825,30.815
+ZA947,DC47,Sekhukhune,sekhukhune-za947,ZA947,4,117,-24.828,29.936
+ZA934,DC34,Vhembe,vhembe-za934,ZA934,4,127,-22.79,30.329
+ZA936,DC36,Waterberg,waterberg-za936,ZA936,5,80,-24.067,28.021

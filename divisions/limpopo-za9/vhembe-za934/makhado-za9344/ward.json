@@ -1,0 +1,2396 @@
+[
+  {
+    "id": "ZA9344001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9344001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.189",
+      "lon": "30.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9344010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.919",
+      "lon": "30.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9344011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.246",
+      "lon": "30.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9344012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.292",
+      "lon": "30.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9344013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.201",
+      "lon": "30.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9344014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.183",
+      "lon": "30.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9344015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.125",
+      "lon": "30.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9344016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.152",
+      "lon": "30.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9344017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.948",
+      "lon": "30.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9344018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.341",
+      "lon": "29.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9344019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.269",
+      "lon": "29.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9344002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.166",
+      "lon": "30.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9344020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.269",
+      "lon": "29.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9344021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.83",
+      "lon": "29.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9344022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.094",
+      "lon": "29.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9344023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.128",
+      "lon": "29.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9344024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.087",
+      "lon": "29.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9344025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.043",
+      "lon": "29.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9344026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.11",
+      "lon": "29.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9344027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.053",
+      "lon": "30.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9344028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.069",
+      "lon": "30.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9344029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.048",
+      "lon": "30.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9344003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.085",
+      "lon": "30.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9344030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.992",
+      "lon": "30.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9344031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.072",
+      "lon": "30.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA9344032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.872",
+      "lon": "30.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA9344033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.88",
+      "lon": "30.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA9344034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.887",
+      "lon": "30.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA9344035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.875",
+      "lon": "30.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA9344036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.854",
+      "lon": "29.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA9344037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.763",
+      "lon": "30.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA9344038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.917",
+      "lon": "30.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9344004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.106",
+      "lon": "30.403"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9344005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.256",
+      "lon": "30.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9344006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.094",
+      "lon": "29.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9344007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.073",
+      "lon": "29.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9344008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.08",
+      "lon": "29.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9344009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9344",
+      "level": 3,
+      "name": {
+        "local": "LIM344",
+        "en": "Makhado",
+        "slug": "makhado-za9344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9344",
+        "level": 3,
+        "name": {
+          "local": "LIM344",
+          "en": "Makhado",
+          "slug": "makhado-za9344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.051",
+      "lon": "30.025"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

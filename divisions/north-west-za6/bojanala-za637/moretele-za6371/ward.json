@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "ZA6371001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6371001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.055",
+      "lon": "27.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6371010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.196",
+      "lon": "28.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6371011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.35",
+      "lon": "28.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6371012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.311",
+      "lon": "28.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6371013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.311",
+      "lon": "28.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6371014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.288",
+      "lon": "28.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6371015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.276",
+      "lon": "28.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA6371016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.293",
+      "lon": "28.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA6371017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.238",
+      "lon": "28.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA6371018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.275",
+      "lon": "28.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA6371019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.279",
+      "lon": "28.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6371002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.067",
+      "lon": "28.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA6371020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.256",
+      "lon": "28.124"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA6371021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.167",
+      "lon": "28.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA6371022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.318",
+      "lon": "28.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA6371023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.37",
+      "lon": "28.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA6371024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.288",
+      "lon": "28.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA6371025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.339",
+      "lon": "28.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA6371026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.358",
+      "lon": "28.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6371003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.071",
+      "lon": "28.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6371004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.011",
+      "lon": "27.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6371005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.197",
+      "lon": "27.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6371006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.038",
+      "lon": "28.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6371007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.287",
+      "lon": "27.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6371008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.352",
+      "lon": "28.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6371009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6371009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6371",
+      "level": 3,
+      "name": {
+        "local": "NW371",
+        "en": "Moretele",
+        "slug": "moretele-za6371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6371",
+        "level": 3,
+        "name": {
+          "local": "NW371",
+          "en": "Moretele",
+          "slug": "moretele-za6371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.363",
+      "lon": "28.077"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

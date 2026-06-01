@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZA5241001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5241001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5241",
+      "level": 3,
+      "name": {
+        "local": "KZN241",
+        "en": "Endumeni",
+        "slug": "endumeni-za5241"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      },
+      {
+        "id": "ZA5241",
+        "level": 3,
+        "name": {
+          "local": "KZN241",
+          "en": "Endumeni",
+          "slug": "endumeni-za5241"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.302",
+      "lon": "30.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5241002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5241002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5241",
+      "level": 3,
+      "name": {
+        "local": "KZN241",
+        "en": "Endumeni",
+        "slug": "endumeni-za5241"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      },
+      {
+        "id": "ZA5241",
+        "level": 3,
+        "name": {
+          "local": "KZN241",
+          "en": "Endumeni",
+          "slug": "endumeni-za5241"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.157",
+      "lon": "30.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5241003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5241003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5241",
+      "level": 3,
+      "name": {
+        "local": "KZN241",
+        "en": "Endumeni",
+        "slug": "endumeni-za5241"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      },
+      {
+        "id": "ZA5241",
+        "level": 3,
+        "name": {
+          "local": "KZN241",
+          "en": "Endumeni",
+          "slug": "endumeni-za5241"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.201",
+      "lon": "30.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5241004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5241004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5241",
+      "level": 3,
+      "name": {
+        "local": "KZN241",
+        "en": "Endumeni",
+        "slug": "endumeni-za5241"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      },
+      {
+        "id": "ZA5241",
+        "level": 3,
+        "name": {
+          "local": "KZN241",
+          "en": "Endumeni",
+          "slug": "endumeni-za5241"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.174",
+      "lon": "30.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5241005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5241005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5241",
+      "level": 3,
+      "name": {
+        "local": "KZN241",
+        "en": "Endumeni",
+        "slug": "endumeni-za5241"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      },
+      {
+        "id": "ZA5241",
+        "level": 3,
+        "name": {
+          "local": "KZN241",
+          "en": "Endumeni",
+          "slug": "endumeni-za5241"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.155",
+      "lon": "30.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5241006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5241006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5241",
+      "level": 3,
+      "name": {
+        "local": "KZN241",
+        "en": "Endumeni",
+        "slug": "endumeni-za5241"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      },
+      {
+        "id": "ZA5241",
+        "level": 3,
+        "name": {
+          "local": "KZN241",
+          "en": "Endumeni",
+          "slug": "endumeni-za5241"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.084",
+      "lon": "30.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5241007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5241007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5241",
+      "level": 3,
+      "name": {
+        "local": "KZN241",
+        "en": "Endumeni",
+        "slug": "endumeni-za5241"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      },
+      {
+        "id": "ZA5241",
+        "level": 3,
+        "name": {
+          "local": "KZN241",
+          "en": "Endumeni",
+          "slug": "endumeni-za5241"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.216",
+      "lon": "30.061"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

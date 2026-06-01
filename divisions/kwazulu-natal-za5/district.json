@@ -1,0 +1,530 @@
+[
+  {
+    "id": "ZA525",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC25",
+      "en": "Amajuba",
+      "slug": "amajuba-za525"
+    },
+    "code": {
+      "id": "ZA525",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 3,
+      "ward": 53
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.741",
+      "lon": "30.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA595",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "ETH",
+      "en": "eThekwini",
+      "slug": "ethekwini-za595"
+    },
+    "code": {
+      "id": "ZA595",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 1,
+      "ward": 110
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.885",
+      "lon": "30.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA529",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC29",
+      "en": "iLembe",
+      "slug": "ilembe-za529"
+    },
+    "code": {
+      "id": "ZA529",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 77
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.241",
+      "lon": "31.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA543",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC43",
+      "en": "Sisonke",
+      "slug": "sisonke-za543"
+    },
+    "code": {
+      "id": "ZA543",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 61
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.084",
+      "lon": "29.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA521",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC21",
+      "en": "Ugu",
+      "slug": "ugu-za521"
+    },
+    "code": {
+      "id": "ZA521",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 85
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.583",
+      "lon": "30.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA522",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC22",
+      "en": "Umgungundlovu",
+      "slug": "umgungundlovu-za522"
+    },
+    "code": {
+      "id": "ZA522",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 7,
+      "ward": 88
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.53",
+      "lon": "30.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA527",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC27",
+      "en": "Umkhanyakude",
+      "slug": "umkhanyakude-za527"
+    },
+    "code": {
+      "id": "ZA527",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 71
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.662",
+      "lon": "32.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA524",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC24",
+      "en": "Umzinyathi",
+      "slug": "umzinyathi-za524"
+    },
+    "code": {
+      "id": "ZA524",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 56
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.614",
+      "lon": "30.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA523",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC23",
+      "en": "Uthukela",
+      "slug": "uthukela-za523"
+    },
+    "code": {
+      "id": "ZA523",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 3,
+      "ward": 74
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.737",
+      "lon": "29.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA528",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC28",
+      "en": "Uthungulu",
+      "slug": "uthungulu-za528"
+    },
+    "code": {
+      "id": "ZA528",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 105
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.763",
+      "lon": "31.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA526",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC26",
+      "en": "Zululand",
+      "slug": "zululand-za526"
+    },
+    "code": {
+      "id": "ZA526",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 90
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.898",
+      "lon": "31.294"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

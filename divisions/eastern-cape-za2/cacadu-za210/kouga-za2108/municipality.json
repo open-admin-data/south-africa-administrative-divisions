@@ -1,0 +1,56 @@
+{
+  "id": "ZA2108",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC108",
+    "en": "Kouga",
+    "slug": "kouga-za2108"
+  },
+  "code": {
+    "id": "ZA2108",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA210",
+    "level": 2,
+    "name": {
+      "local": "DC10",
+      "en": "Cacadu",
+      "slug": "cacadu-za210"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.912",
+    "lon": "24.85"
+  },
+  "metadata": {},
+  "source": {}
+}

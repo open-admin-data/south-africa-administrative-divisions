@@ -1,0 +1,8 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+ZA2102,EC102,Blue Crane Route,blue-crane-route-za2102,ZA2102,6,-32.774,25.488
+ZA2101,EC101,Dr Beyers Naude,dr-beyers-naude-za2101,ZA2101,14,-32.733,23.884
+ZA2109,EC109,Kou-Kamma,kou-kamma-za2109,ZA2109,6,-33.851,24.148
+ZA2108,EC108,Kouga,kouga-za2108,ZA2108,15,-33.912,24.85
+ZA2104,EC104,Makana,makana-za2104,ZA2104,14,-33.252,26.512
+ZA2105,EC105,Ndlambe,ndlambe-za2105,ZA2105,10,-33.51,26.852
+ZA2106,EC106,Sundays River Valley,sundays-river-valley-za2106,ZA2106,8,-33.543,25.521

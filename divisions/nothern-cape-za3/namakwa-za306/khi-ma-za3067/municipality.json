@@ -1,0 +1,56 @@
+{
+  "id": "ZA3067",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "NC067",
+    "en": "Khâi-Ma",
+    "slug": "khi-ma-za3067"
+  },
+  "code": {
+    "id": "ZA3067",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA306",
+    "level": 2,
+    "name": {
+      "local": "DC6",
+      "en": "Namakwa",
+      "slug": "namakwa-za306"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    {
+      "id": "ZA306",
+      "level": 2,
+      "name": {
+        "local": "DC6",
+        "en": "Namakwa",
+        "slug": "namakwa-za306"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.495",
+    "lon": "19.267"
+  },
+  "metadata": {},
+  "source": {}
+}

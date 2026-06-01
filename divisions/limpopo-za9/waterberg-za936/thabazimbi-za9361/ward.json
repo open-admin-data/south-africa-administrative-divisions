@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZA9361001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9361001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.254",
+      "lon": "27.17"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9361010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.58",
+      "lon": "27.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9361011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.839",
+      "lon": "27.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9361012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.58",
+      "lon": "27.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9361002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.641",
+      "lon": "27.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9361003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.714",
+      "lon": "27.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9361004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.841",
+      "lon": "27.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9361005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.773",
+      "lon": "26.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9361006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.756",
+      "lon": "27.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9361007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.018",
+      "lon": "27.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9361008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.871",
+      "lon": "27.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9361009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9361009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9361",
+      "level": 3,
+      "name": {
+        "local": "LIM361",
+        "en": "Thabazimbi",
+        "slug": "thabazimbi-za9361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9361",
+        "level": 3,
+        "name": {
+          "local": "LIM361",
+          "en": "Thabazimbi",
+          "slug": "thabazimbi-za9361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.602",
+      "lon": "27.342"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

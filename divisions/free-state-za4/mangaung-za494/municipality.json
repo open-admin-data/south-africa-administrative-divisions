@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZA4940",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "MAN",
+      "en": "Mangaung",
+      "slug": "mangaung-za4940"
+    },
+    "code": {
+      "id": "ZA4940",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA494",
+      "level": 2,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za494"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 50
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.382",
+      "lon": "26.464"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

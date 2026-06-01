@@ -1,0 +1,56 @@
+{
+  "id": "ZA2137",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC137",
+    "en": "Engcobo",
+    "slug": "engcobo-za2137"
+  },
+  "code": {
+    "id": "ZA2137",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA213",
+    "level": 2,
+    "name": {
+      "local": "DC13",
+      "en": "Chris Hani",
+      "slug": "chris-hani-za213"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA213",
+      "level": 2,
+      "name": {
+        "local": "DC13",
+        "en": "Chris Hani",
+        "slug": "chris-hani-za213"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 20
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.707",
+    "lon": "28.064"
+  },
+  "metadata": {},
+  "source": {}
+}

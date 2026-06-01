@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ZA1051001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1051001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1051",
+      "level": 3,
+      "name": {
+        "local": "WC051",
+        "en": "Laingsburg",
+        "slug": "laingsburg-za1051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1051",
+        "level": 3,
+        "name": {
+          "local": "WC051",
+          "en": "Laingsburg",
+          "slug": "laingsburg-za1051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.207",
+      "lon": "20.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1051002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1051002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1051",
+      "level": 3,
+      "name": {
+        "local": "WC051",
+        "en": "Laingsburg",
+        "slug": "laingsburg-za1051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1051",
+        "level": 3,
+        "name": {
+          "local": "WC051",
+          "en": "Laingsburg",
+          "slug": "laingsburg-za1051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.016",
+      "lon": "20.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1051003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1051003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1051",
+      "level": 3,
+      "name": {
+        "local": "WC051",
+        "en": "Laingsburg",
+        "slug": "laingsburg-za1051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1051",
+        "level": 3,
+        "name": {
+          "local": "WC051",
+          "en": "Laingsburg",
+          "slug": "laingsburg-za1051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.153",
+      "lon": "20.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1051004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1051004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1051",
+      "level": 3,
+      "name": {
+        "local": "WC051",
+        "en": "Laingsburg",
+        "slug": "laingsburg-za1051"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1051",
+        "level": 3,
+        "name": {
+          "local": "WC051",
+          "en": "Laingsburg",
+          "slug": "laingsburg-za1051"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.198",
+      "lon": "20.94"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

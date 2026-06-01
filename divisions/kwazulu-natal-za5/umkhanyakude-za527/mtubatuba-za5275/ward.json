@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ZA5275001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5275001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.434",
+      "lon": "32.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5275010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.2",
+      "lon": "32.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5275011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.236",
+      "lon": "32.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5275012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.276",
+      "lon": "32.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5275013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.397",
+      "lon": "32.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5275014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.395",
+      "lon": "32.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5275015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.337",
+      "lon": "32.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5275016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.322",
+      "lon": "32.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5275017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.288",
+      "lon": "32.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5275018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.287",
+      "lon": "32.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5275019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.193",
+      "lon": "32.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5275002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.439",
+      "lon": "32.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5275020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.436",
+      "lon": "32.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5275003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.331",
+      "lon": "32.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5275004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.43",
+      "lon": "32.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5275005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.412",
+      "lon": "32.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5275006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.384",
+      "lon": "32.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5275007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.182",
+      "lon": "32.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5275008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.168",
+      "lon": "32.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5275009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5275009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5275",
+      "level": 3,
+      "name": {
+        "local": "KZN275",
+        "en": "Mtubatuba",
+        "slug": "mtubatuba-za5275"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA527",
+        "level": 2,
+        "name": {
+          "local": "DC27",
+          "en": "Umkhanyakude",
+          "slug": "umkhanyakude-za527"
+        }
+      },
+      {
+        "id": "ZA5275",
+        "level": 3,
+        "name": {
+          "local": "KZN275",
+          "en": "Mtubatuba",
+          "slug": "mtubatuba-za5275"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.163",
+      "lon": "32.478"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "ZA934",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC34",
+    "en": "Vhembe",
+    "slug": "vhembe-za934"
+  },
+  "code": {
+    "id": "ZA934",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA9",
+    "level": 1,
+    "name": {
+      "local": "LIM",
+      "en": "Limpopo",
+      "slug": "limpopo-za9"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 127
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-22.79",
+    "lon": "30.329"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZA6382001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6382001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.404",
+      "lon": "25.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6382010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.507",
+      "lon": "25.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6382011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.804",
+      "lon": "25.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6382012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.657",
+      "lon": "25.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6382013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.837",
+      "lon": "26.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6382014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.609",
+      "lon": "25.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6382015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.829",
+      "lon": "25.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6382002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.367",
+      "lon": "25.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6382003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.375",
+      "lon": "25.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6382004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.426",
+      "lon": "25.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6382005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.477",
+      "lon": "25.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6382006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.514",
+      "lon": "25.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6382007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.537",
+      "lon": "25.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6382008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.54",
+      "lon": "25.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6382009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6382009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6382",
+      "level": 3,
+      "name": {
+        "local": "NW382",
+        "en": "Tswaing",
+        "slug": "tswaing-za6382"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6382",
+        "level": 3,
+        "name": {
+          "local": "NW382",
+          "en": "Tswaing",
+          "slug": "tswaing-za6382"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.682",
+      "lon": "25.306"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ZA637",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC37",
+      "en": "Bojanala",
+      "slug": "bojanala-za637"
+    },
+    "code": {
+      "id": "ZA637",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 154
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.43",
+      "lon": "27.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA640",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC40",
+      "en": "Dr Kenneth Kaunda",
+      "slug": "dr-kenneth-kaunda-za640"
+    },
+    "code": {
+      "id": "ZA640",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 3,
+      "ward": 84
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.884",
+      "lon": "26.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA639",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC39",
+      "en": "Dr Ruth Segomotsi Mompati",
+      "slug": "dr-ruth-segomotsi-mompati-za639"
+    },
+    "code": {
+      "id": "ZA639",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 66
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.694",
+      "lon": "24.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA638",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC38",
+      "en": "Ngaka Modiri Molema",
+      "slug": "ngaka-modiri-molema-za638"
+    },
+    "code": {
+      "id": "ZA638",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 103
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.802",
+      "lon": "25.754"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

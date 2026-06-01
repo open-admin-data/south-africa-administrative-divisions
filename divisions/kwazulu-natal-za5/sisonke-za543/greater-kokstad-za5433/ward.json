@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZA5433001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5433001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.544",
+      "lon": "29.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5433010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.534",
+      "lon": "29.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5433002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.137",
+      "lon": "29.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5433003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.554",
+      "lon": "29.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5433004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.525",
+      "lon": "29.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5433005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.55",
+      "lon": "29.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5433006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.465",
+      "lon": "29.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5433007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.517",
+      "lon": "29.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5433008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.544",
+      "lon": "29.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5433009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5433009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5433",
+      "level": 3,
+      "name": {
+        "local": "KZN433",
+        "en": "Greater Kokstad",
+        "slug": "greater-kokstad-za5433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5433",
+        "level": 3,
+        "name": {
+          "local": "KZN433",
+          "en": "Greater Kokstad",
+          "slug": "greater-kokstad-za5433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.545",
+      "lon": "29.43"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

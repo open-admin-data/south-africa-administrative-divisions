@@ -1,0 +1,29 @@
+# South Africa Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Per-Province Data Files
+
+- [Eastern Cape](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/eastern-cape-za2.txt) — 8 districts, 33 municipalitys, 705 wards
+- [Free State](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/free-state-za4.txt) — 5 districts, 19 municipalitys, 309 wards
+- [Gauteng](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/gauteng-za7.txt) — 5 districts, 9 municipalitys, 529 wards
+- [KwaZulu-Natal](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/kwazulu-natal-za5.txt) — 11 districts, 44 municipalitys, 870 wards
+- [Limpopo](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/limpopo-za9.txt) — 5 districts, 22 municipalitys, 566 wards
+- [Mpumalanga](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/mpumalanga-za8.txt) — 3 districts, 17 municipalitys, 400 wards
+- [North West](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/north-west-za6.txt) — 4 districts, 18 municipalitys, 407 wards
+- [Nothern Cape](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/nothern-cape-za3.txt) — 5 districts, 26 municipalitys, 204 wards
+- [Western Cape](https://github.com/open-admin-data/south-africa-administrative-divisions/blob/main/docs/llms-full/western-cape-za1.txt) — 6 districts, 25 municipalitys, 402 wards
+
+## Summary
+
+| Province | Districts | Municipalitys | Wards | 
+|---|---|---|---|
+| Eastern Cape | 8 | 33 | 705 | 
+| Free State | 5 | 19 | 309 | 
+| Gauteng | 5 | 9 | 529 | 
+| KwaZulu-Natal | 11 | 44 | 870 | 
+| Limpopo | 5 | 22 | 566 | 
+| Mpumalanga | 3 | 17 | 400 | 
+| North West | 4 | 18 | 407 | 
+| Nothern Cape | 5 | 26 | 204 | 
+| Western Cape | 6 | 25 | 402 | 

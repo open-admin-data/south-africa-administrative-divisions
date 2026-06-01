@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZA6396001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6396001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6396",
+      "level": 3,
+      "name": {
+        "local": "NW396",
+        "en": "Lekwa-Teemane",
+        "slug": "lekwa-teemane-za6396"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6396",
+        "level": 3,
+        "name": {
+          "local": "NW396",
+          "en": "Lekwa-Teemane",
+          "slug": "lekwa-teemane-za6396"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.622",
+      "lon": "25.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6396002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6396002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6396",
+      "level": 3,
+      "name": {
+        "local": "NW396",
+        "en": "Lekwa-Teemane",
+        "slug": "lekwa-teemane-za6396"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6396",
+        "level": 3,
+        "name": {
+          "local": "NW396",
+          "en": "Lekwa-Teemane",
+          "slug": "lekwa-teemane-za6396"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.642",
+      "lon": "25.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6396003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6396003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6396",
+      "level": 3,
+      "name": {
+        "local": "NW396",
+        "en": "Lekwa-Teemane",
+        "slug": "lekwa-teemane-za6396"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6396",
+        "level": 3,
+        "name": {
+          "local": "NW396",
+          "en": "Lekwa-Teemane",
+          "slug": "lekwa-teemane-za6396"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.662",
+      "lon": "25.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6396004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6396004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6396",
+      "level": 3,
+      "name": {
+        "local": "NW396",
+        "en": "Lekwa-Teemane",
+        "slug": "lekwa-teemane-za6396"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6396",
+        "level": 3,
+        "name": {
+          "local": "NW396",
+          "en": "Lekwa-Teemane",
+          "slug": "lekwa-teemane-za6396"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.452",
+      "lon": "25.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6396005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6396005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6396",
+      "level": 3,
+      "name": {
+        "local": "NW396",
+        "en": "Lekwa-Teemane",
+        "slug": "lekwa-teemane-za6396"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6396",
+        "level": 3,
+        "name": {
+          "local": "NW396",
+          "en": "Lekwa-Teemane",
+          "slug": "lekwa-teemane-za6396"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.888",
+      "lon": "25.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6396006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6396006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6396",
+      "level": 3,
+      "name": {
+        "local": "NW396",
+        "en": "Lekwa-Teemane",
+        "slug": "lekwa-teemane-za6396"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6396",
+        "level": 3,
+        "name": {
+          "local": "NW396",
+          "en": "Lekwa-Teemane",
+          "slug": "lekwa-teemane-za6396"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.664",
+      "lon": "25.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6396007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6396007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6396",
+      "level": 3,
+      "name": {
+        "local": "NW396",
+        "en": "Lekwa-Teemane",
+        "slug": "lekwa-teemane-za6396"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6396",
+        "level": 3,
+        "name": {
+          "local": "NW396",
+          "en": "Lekwa-Teemane",
+          "slug": "lekwa-teemane-za6396"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.902",
+      "lon": "25.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6396008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6396008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6396",
+      "level": 3,
+      "name": {
+        "local": "NW396",
+        "en": "Lekwa-Teemane",
+        "slug": "lekwa-teemane-za6396"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA639",
+        "level": 2,
+        "name": {
+          "local": "DC39",
+          "en": "Dr Ruth Segomotsi Mompati",
+          "slug": "dr-ruth-segomotsi-mompati-za639"
+        }
+      },
+      {
+        "id": "ZA6396",
+        "level": 3,
+        "name": {
+          "local": "NW396",
+          "en": "Lekwa-Teemane",
+          "slug": "lekwa-teemane-za6396"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.975",
+      "lon": "24.98"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

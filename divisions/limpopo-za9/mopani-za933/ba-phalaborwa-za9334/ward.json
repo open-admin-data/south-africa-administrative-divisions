@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "ZA9334001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9334001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.949",
+      "lon": "31.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9334010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.052",
+      "lon": "31.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9334011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.682",
+      "lon": "31.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9334012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.871",
+      "lon": "31.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9334013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.877",
+      "lon": "31.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9334014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.866",
+      "lon": "31.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9334015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.862",
+      "lon": "31.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9334016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.874",
+      "lon": "31.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9334017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.778",
+      "lon": "31.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9334018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.87",
+      "lon": "30.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9334019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.934",
+      "lon": "31.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9334002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.007",
+      "lon": "31.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9334003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.905",
+      "lon": "31.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9334004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.933",
+      "lon": "31.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9334005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.934",
+      "lon": "31.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9334006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.943",
+      "lon": "31.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9334007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.927",
+      "lon": "31.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9334008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.959",
+      "lon": "30.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9334009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9334009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9334",
+      "level": 3,
+      "name": {
+        "local": "LIM334",
+        "en": "Ba-Phalaborwa",
+        "slug": "ba-phalaborwa-za9334"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA933",
+        "level": 2,
+        "name": {
+          "local": "DC33",
+          "en": "Mopani",
+          "slug": "mopani-za933"
+        }
+      },
+      {
+        "id": "ZA9334",
+        "level": 3,
+        "name": {
+          "local": "LIM334",
+          "en": "Ba-Phalaborwa",
+          "slug": "ba-phalaborwa-za9334"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.968",
+      "lon": "31"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

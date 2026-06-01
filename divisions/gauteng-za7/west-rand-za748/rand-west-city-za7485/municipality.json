@@ -1,0 +1,56 @@
+{
+  "id": "ZA7485",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "GT485",
+    "en": "Rand West City",
+    "slug": "rand-west-city-za7485"
+  },
+  "code": {
+    "id": "ZA7485",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA748",
+    "level": 2,
+    "name": {
+      "local": "DC48",
+      "en": "West Rand",
+      "slug": "west-rand-za748"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    },
+    {
+      "id": "ZA748",
+      "level": 2,
+      "name": {
+        "local": "DC48",
+        "en": "West Rand",
+        "slug": "west-rand-za748"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.334",
+    "lon": "27.668"
+  },
+  "metadata": {},
+  "source": {}
+}

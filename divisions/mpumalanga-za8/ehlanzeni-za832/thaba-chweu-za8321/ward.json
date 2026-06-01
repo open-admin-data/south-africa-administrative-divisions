@@ -1,0 +1,884 @@
+[
+  {
+    "id": "ZA8321001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8321001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.087",
+      "lon": "30.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8321010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.818",
+      "lon": "30.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8321011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.212",
+      "lon": "30.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8321012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.082",
+      "lon": "30.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8321013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.001",
+      "lon": "30.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8321014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.094",
+      "lon": "30.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8321002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.103",
+      "lon": "30.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8321003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.094",
+      "lon": "30.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8321004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.265",
+      "lon": "30.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8321005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.112",
+      "lon": "30.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8321006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.082",
+      "lon": "30.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8321007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.102",
+      "lon": "30.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8321008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.561",
+      "lon": "30.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8321009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8321009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8321",
+      "level": 3,
+      "name": {
+        "local": "MP321",
+        "en": "Thaba Chweu",
+        "slug": "thaba-chweu-za8321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8321",
+        "level": 3,
+        "name": {
+          "local": "MP321",
+          "en": "Thaba Chweu",
+          "slug": "thaba-chweu-za8321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.637",
+      "lon": "30.798"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

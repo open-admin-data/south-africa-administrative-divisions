@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "ZA1025001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1025001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.371",
+      "lon": "20.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA1025010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.665",
+      "lon": "19.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA1025011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.655",
+      "lon": "19.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA1025012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.662",
+      "lon": "19.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA1025013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.671",
+      "lon": "19.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA1025014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.656",
+      "lon": "19.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA1025015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.631",
+      "lon": "19.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA1025016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.641",
+      "lon": "19.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA1025017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.645",
+      "lon": "19.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA1025018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.72",
+      "lon": "19.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA1025019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.824",
+      "lon": "19.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1025002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.467",
+      "lon": "19.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA1025020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.629",
+      "lon": "19.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA1025021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.683",
+      "lon": "19.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1025003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.428",
+      "lon": "19.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1025004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.45",
+      "lon": "19.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1025005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.53",
+      "lon": "19.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1025006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.627",
+      "lon": "19.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1025007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.635",
+      "lon": "19.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1025008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.639",
+      "lon": "19.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1025009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1025009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1025",
+      "level": 3,
+      "name": {
+        "local": "WC025",
+        "en": "Breede Valley",
+        "slug": "breede-valley-za1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA102",
+        "level": 2,
+        "name": {
+          "local": "DC2",
+          "en": "Cape Winelands",
+          "slug": "cape-winelands-za102"
+        }
+      },
+      {
+        "id": "ZA1025",
+        "level": 3,
+        "name": {
+          "local": "WC025",
+          "en": "Breede Valley",
+          "slug": "breede-valley-za1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.65",
+      "lon": "19.46"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

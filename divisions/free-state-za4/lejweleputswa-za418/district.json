@@ -1,0 +1,48 @@
+{
+  "id": "ZA418",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC18",
+    "en": "Lejweleputswa",
+    "slug": "lejweleputswa-za418"
+  },
+  "code": {
+    "id": "ZA418",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA4",
+    "level": 1,
+    "name": {
+      "local": "FS",
+      "en": "Free State",
+      "slug": "free-state-za4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 5,
+    "ward": 70
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.099",
+    "lon": "26.243"
+  },
+  "metadata": {},
+  "source": {}
+}

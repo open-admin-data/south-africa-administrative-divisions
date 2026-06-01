@@ -1,0 +1,31 @@
+{
+  "id": "ZA3",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "NC",
+    "en": "Nothern Cape",
+    "slug": "nothern-cape-za3"
+  },
+  "code": {
+    "id": "ZA3",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 204,
+    "municipality": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.855",
+    "lon": "22.021"
+  },
+  "metadata": {},
+  "source": {}
+}

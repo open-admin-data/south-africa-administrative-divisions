@@ -1,0 +1,48 @@
+{
+  "id": "ZA639",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC39",
+    "en": "Dr Ruth Segomotsi Mompati",
+    "slug": "dr-ruth-segomotsi-mompati-za639"
+  },
+  "code": {
+    "id": "ZA639",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA6",
+    "level": 1,
+    "name": {
+      "local": "NW",
+      "en": "North West",
+      "slug": "north-west-za6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 5,
+    "ward": 66
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.694",
+    "lon": "24.34"
+  },
+  "metadata": {},
+  "source": {}
+}

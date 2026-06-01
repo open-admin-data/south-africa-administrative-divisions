@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA4161001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4161001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4161",
+      "level": 3,
+      "name": {
+        "local": "FS161",
+        "en": "Letsemeng",
+        "slug": "letsemeng-za4161"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4161",
+        "level": 3,
+        "name": {
+          "local": "FS161",
+          "en": "Letsemeng",
+          "slug": "letsemeng-za4161"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.68",
+      "lon": "24.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4161002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4161002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4161",
+      "level": 3,
+      "name": {
+        "local": "FS161",
+        "en": "Letsemeng",
+        "slug": "letsemeng-za4161"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4161",
+        "level": 3,
+        "name": {
+          "local": "FS161",
+          "en": "Letsemeng",
+          "slug": "letsemeng-za4161"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.116",
+      "lon": "24.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4161003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4161003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4161",
+      "level": 3,
+      "name": {
+        "local": "FS161",
+        "en": "Letsemeng",
+        "slug": "letsemeng-za4161"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4161",
+        "level": 3,
+        "name": {
+          "local": "FS161",
+          "en": "Letsemeng",
+          "slug": "letsemeng-za4161"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.208",
+      "lon": "24.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4161004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4161004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4161",
+      "level": 3,
+      "name": {
+        "local": "FS161",
+        "en": "Letsemeng",
+        "slug": "letsemeng-za4161"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4161",
+        "level": 3,
+        "name": {
+          "local": "FS161",
+          "en": "Letsemeng",
+          "slug": "letsemeng-za4161"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.371",
+      "lon": "24.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4161005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4161005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4161",
+      "level": 3,
+      "name": {
+        "local": "FS161",
+        "en": "Letsemeng",
+        "slug": "letsemeng-za4161"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4161",
+        "level": 3,
+        "name": {
+          "local": "FS161",
+          "en": "Letsemeng",
+          "slug": "letsemeng-za4161"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.398",
+      "lon": "25.257"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4161006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4161006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4161",
+      "level": 3,
+      "name": {
+        "local": "FS161",
+        "en": "Letsemeng",
+        "slug": "letsemeng-za4161"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA416",
+        "level": 2,
+        "name": {
+          "local": "DC16",
+          "en": "Xhariep",
+          "slug": "xhariep-za416"
+        }
+      },
+      {
+        "id": "ZA4161",
+        "level": 3,
+        "name": {
+          "local": "FS161",
+          "en": "Letsemeng",
+          "slug": "letsemeng-za4161"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.127",
+      "lon": "25.406"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

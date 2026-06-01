@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "ZA5435001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5435001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.049",
+      "lon": "29.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5435010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.458",
+      "lon": "29.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5435011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.401",
+      "lon": "29.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5435012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.466",
+      "lon": "29.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5435013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.432",
+      "lon": "29.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5435014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.505",
+      "lon": "29.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5435015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.39",
+      "lon": "30.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5435016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.266",
+      "lon": "29.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5435017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.309",
+      "lon": "29.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5435018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.435",
+      "lon": "29.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5435019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.246",
+      "lon": "29.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5435002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.113",
+      "lon": "29.674"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5435020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.359",
+      "lon": "29.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5435021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.199",
+      "lon": "29.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5435022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.496",
+      "lon": "29.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5435003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.128",
+      "lon": "29.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5435004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.185",
+      "lon": "29.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5435005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.106",
+      "lon": "29.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5435006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.229",
+      "lon": "29.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5435007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.2",
+      "lon": "29.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5435008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.312",
+      "lon": "29.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5435009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5435009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5435",
+      "level": 3,
+      "name": {
+        "local": "KZN435",
+        "en": "Umzimkhulu",
+        "slug": "umzimkhulu-za5435"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5435",
+        "level": 3,
+        "name": {
+          "local": "KZN435",
+          "en": "Umzimkhulu",
+          "slug": "umzimkhulu-za5435"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.324",
+      "lon": "29.841"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

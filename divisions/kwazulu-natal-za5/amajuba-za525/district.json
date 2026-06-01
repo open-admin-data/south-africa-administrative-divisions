@@ -1,0 +1,48 @@
+{
+  "id": "ZA525",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC25",
+    "en": "Amajuba",
+    "slug": "amajuba-za525"
+  },
+  "code": {
+    "id": "ZA525",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 3,
+    "ward": 53
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.741",
+    "lon": "30.166"
+  },
+  "metadata": {},
+  "source": {}
+}

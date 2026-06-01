@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA2102001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2102001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2102",
+      "level": 3,
+      "name": {
+        "local": "EC102",
+        "en": "Blue Crane Route",
+        "slug": "blue-crane-route-za2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2102",
+        "level": 3,
+        "name": {
+          "local": "EC102",
+          "en": "Blue Crane Route",
+          "slug": "blue-crane-route-za2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.784",
+      "lon": "25.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2102002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2102002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2102",
+      "level": 3,
+      "name": {
+        "local": "EC102",
+        "en": "Blue Crane Route",
+        "slug": "blue-crane-route-za2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2102",
+        "level": 3,
+        "name": {
+          "local": "EC102",
+          "en": "Blue Crane Route",
+          "slug": "blue-crane-route-za2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.742",
+      "lon": "25.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2102003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2102003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2102",
+      "level": 3,
+      "name": {
+        "local": "EC102",
+        "en": "Blue Crane Route",
+        "slug": "blue-crane-route-za2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2102",
+        "level": 3,
+        "name": {
+          "local": "EC102",
+          "en": "Blue Crane Route",
+          "slug": "blue-crane-route-za2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.729",
+      "lon": "25.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2102004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2102004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2102",
+      "level": 3,
+      "name": {
+        "local": "EC102",
+        "en": "Blue Crane Route",
+        "slug": "blue-crane-route-za2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2102",
+        "level": 3,
+        "name": {
+          "local": "EC102",
+          "en": "Blue Crane Route",
+          "slug": "blue-crane-route-za2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.5",
+      "lon": "25.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2102005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2102005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2102",
+      "level": 3,
+      "name": {
+        "local": "EC102",
+        "en": "Blue Crane Route",
+        "slug": "blue-crane-route-za2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2102",
+        "level": 3,
+        "name": {
+          "local": "EC102",
+          "en": "Blue Crane Route",
+          "slug": "blue-crane-route-za2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.698",
+      "lon": "25.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2102006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2102006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2102",
+      "level": 3,
+      "name": {
+        "local": "EC102",
+        "en": "Blue Crane Route",
+        "slug": "blue-crane-route-za2102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2102",
+        "level": 3,
+        "name": {
+          "local": "EC102",
+          "en": "Blue Crane Route",
+          "slug": "blue-crane-route-za2102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.954",
+      "lon": "25.458"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

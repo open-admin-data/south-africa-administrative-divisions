@@ -1,0 +1,48 @@
+{
+  "id": "ZA947",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC47",
+    "en": "Sekhukhune",
+    "slug": "sekhukhune-za947"
+  },
+  "code": {
+    "id": "ZA947",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA9",
+    "level": 1,
+    "name": {
+      "local": "LIM",
+      "en": "Limpopo",
+      "slug": "limpopo-za9"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 117
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.828",
+    "lon": "29.936"
+  },
+  "metadata": {},
+  "source": {}
+}

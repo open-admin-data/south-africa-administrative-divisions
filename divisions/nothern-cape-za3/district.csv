@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.municipality,children_count.ward,geo.lat,geo.lon
+ZA309,DC9,Frances Baard,frances-baard-za309,ZA309,4,55,-28.33,24.376
+ZA345,DC45,John Taolo Gaetsewe,john-taolo-gaetsewe-za345,ZA345,3,36,-26.986,22.995
+ZA306,DC6,Namakwa,namakwa-za306,ZA306,6,30,-30.489,19.942
+ZA307,DC7,Pixley ka Seme,pixley-ka-seme-za307,ZA307,8,42,-30.211,23.04
+ZA308,DC8,Z F Mgcawu,z-f-mgcawu-za308,ZA308,5,41,-27.398,21.335

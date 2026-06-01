@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZA5436001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5436001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.619",
+      "lon": "29.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5436010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.852",
+      "lon": "29.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5436011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.741",
+      "lon": "29.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5436012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.884",
+      "lon": "29.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5436013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.896",
+      "lon": "29.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5436014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.025",
+      "lon": "29.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5436015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.931",
+      "lon": "30.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5436002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.748",
+      "lon": "29.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5436003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.85",
+      "lon": "29.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5436004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.975",
+      "lon": "29.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5436005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.991",
+      "lon": "29.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5436006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.978",
+      "lon": "29.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5436007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.954",
+      "lon": "29.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5436008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.03",
+      "lon": "29.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5436009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5436009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5436",
+      "level": 3,
+      "name": {
+        "local": "KZN436",
+        "en": "Dr Nkosazana Dlamini Zuma",
+        "slug": "dr-nkosazana-dlamini-zuma-za5436"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA543",
+        "level": 2,
+        "name": {
+          "local": "DC43",
+          "en": "Sisonke",
+          "slug": "sisonke-za543"
+        }
+      },
+      {
+        "id": "ZA5436",
+        "level": 3,
+        "name": {
+          "local": "KZN436",
+          "en": "Dr Nkosazana Dlamini Zuma",
+          "slug": "dr-nkosazana-dlamini-zuma-za5436"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.869",
+      "lon": "29.834"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,695 @@
+[
+  {
+    "id": "ZA2145001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2145001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.022",
+      "lon": "25.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2145010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.798",
+      "lon": "26.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2145011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.026",
+      "lon": "26.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2145002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.289",
+      "lon": "25.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2145003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.88",
+      "lon": "26.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2145004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.009",
+      "lon": "26.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2145005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.166",
+      "lon": "25.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2145006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.68",
+      "lon": "26.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2145007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.692",
+      "lon": "26.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2145008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.697",
+      "lon": "26.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2145009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2145009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2145",
+      "level": 3,
+      "name": {
+        "local": "EC145",
+        "en": "Walter Sisulu",
+        "slug": "walter-sisulu-za2145"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2145",
+        "level": 3,
+        "name": {
+          "local": "EC145",
+          "en": "Walter Sisulu",
+          "slug": "walter-sisulu-za2145"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.703",
+      "lon": "26.708"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

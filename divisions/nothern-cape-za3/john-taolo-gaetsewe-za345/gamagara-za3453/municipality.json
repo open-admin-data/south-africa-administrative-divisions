@@ -1,0 +1,56 @@
+{
+  "id": "ZA3453",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "NC453",
+    "en": "Gamagara",
+    "slug": "gamagara-za3453"
+  },
+  "code": {
+    "id": "ZA3453",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA345",
+    "level": 2,
+    "name": {
+      "local": "DC45",
+      "en": "John Taolo Gaetsewe",
+      "slug": "john-taolo-gaetsewe-za345"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    {
+      "id": "ZA345",
+      "level": 2,
+      "name": {
+        "local": "DC45",
+        "en": "John Taolo Gaetsewe",
+        "slug": "john-taolo-gaetsewe-za345"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.672",
+    "lon": "22.979"
+  },
+  "metadata": {},
+  "source": {}
+}

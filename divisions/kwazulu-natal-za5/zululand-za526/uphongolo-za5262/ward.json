@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZA5262001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5262001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.623",
+      "lon": "31.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5262010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.35",
+      "lon": "31.591"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5262011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.389",
+      "lon": "31.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5262012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.315",
+      "lon": "31.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5262013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.341",
+      "lon": "31.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5262014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.481",
+      "lon": "31.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5262015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.386",
+      "lon": "31.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5262002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.353",
+      "lon": "31.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5262003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.357",
+      "lon": "31.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5262004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.298",
+      "lon": "31.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5262005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.264",
+      "lon": "31.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5262006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.402",
+      "lon": "31.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5262007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.314",
+      "lon": "31.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5262008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.372",
+      "lon": "31.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5262009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5262009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5262",
+      "level": 3,
+      "name": {
+        "local": "KZN262",
+        "en": "uPhongolo",
+        "slug": "uphongolo-za5262"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5262",
+        "level": 3,
+        "name": {
+          "local": "KZN262",
+          "en": "uPhongolo",
+          "slug": "uphongolo-za5262"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.388",
+      "lon": "31.542"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA5241",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN241",
+      "en": "Endumeni",
+      "slug": "endumeni-za5241"
+    },
+    "code": {
+      "id": "ZA5241",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA524",
+      "level": 2,
+      "name": {
+        "local": "DC24",
+        "en": "Umzinyathi",
+        "slug": "umzinyathi-za524"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.185",
+      "lon": "30.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5244",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN244",
+      "en": "Msinga",
+      "slug": "msinga-za5244"
+    },
+    "code": {
+      "id": "ZA5244",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA524",
+      "level": 2,
+      "name": {
+        "local": "DC24",
+        "en": "Umzinyathi",
+        "slug": "umzinyathi-za524"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.604",
+      "lon": "30.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5242",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN242",
+      "en": "Nqutu",
+      "slug": "nqutu-za5242"
+    },
+    "code": {
+      "id": "ZA5242",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA524",
+      "level": 2,
+      "name": {
+        "local": "DC24",
+        "en": "Umzinyathi",
+        "slug": "umzinyathi-za524"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.298",
+      "lon": "30.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5245",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN245",
+      "en": "Umvoti",
+      "slug": "umvoti-za5245"
+    },
+    "code": {
+      "id": "ZA5245",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA524",
+      "level": 2,
+      "name": {
+        "local": "DC24",
+        "en": "Umzinyathi",
+        "slug": "umzinyathi-za524"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA524",
+        "level": 2,
+        "name": {
+          "local": "DC24",
+          "en": "Umzinyathi",
+          "slug": "umzinyathi-za524"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.006",
+      "lon": "30.653"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "id": "ZA4",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "FS",
+    "en": "Free State",
+    "slug": "free-state-za4"
+  },
+  "code": {
+    "id": "ZA4",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 309,
+    "municipality": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.681",
+    "lon": "26.628"
+  },
+  "metadata": {},
+  "source": {}
+}

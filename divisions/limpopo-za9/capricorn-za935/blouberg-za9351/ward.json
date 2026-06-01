@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "ZA9351001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9351001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.389",
+      "lon": "28.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9351010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.128",
+      "lon": "29.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9351011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.21",
+      "lon": "29.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9351012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.04",
+      "lon": "29.175"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9351013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.989",
+      "lon": "28.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9351014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.146",
+      "lon": "28.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9351015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.949",
+      "lon": "29.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9351016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.929",
+      "lon": "28.84"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9351017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.801",
+      "lon": "28.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9351018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.715",
+      "lon": "28.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9351019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.279",
+      "lon": "29.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9351002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.299",
+      "lon": "28.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9351020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.818",
+      "lon": "28.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9351021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.457",
+      "lon": "28.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9351022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.548",
+      "lon": "28.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9351003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.251",
+      "lon": "28.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9351004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.264",
+      "lon": "28.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9351005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.081",
+      "lon": "28.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9351006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.113",
+      "lon": "28.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9351007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.151",
+      "lon": "28.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9351008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.242",
+      "lon": "29.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9351009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9351009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9351",
+      "level": 3,
+      "name": {
+        "local": "LIM351",
+        "en": "Blouberg",
+        "slug": "blouberg-za9351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9351",
+        "level": 3,
+        "name": {
+          "local": "LIM351",
+          "en": "Blouberg",
+          "slug": "blouberg-za9351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.109",
+      "lon": "29.038"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

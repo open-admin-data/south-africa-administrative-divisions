@@ -1,0 +1,394 @@
+[
+  {
+    "id": "ZA2102",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC102",
+      "en": "Blue Crane Route",
+      "slug": "blue-crane-route-za2102"
+    },
+    "code": {
+      "id": "ZA2102",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.774",
+      "lon": "25.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2101",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC101",
+      "en": "Dr Beyers Naude",
+      "slug": "dr-beyers-naude-za2101"
+    },
+    "code": {
+      "id": "ZA2101",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.733",
+      "lon": "23.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2109",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC109",
+      "en": "Kou-Kamma",
+      "slug": "kou-kamma-za2109"
+    },
+    "code": {
+      "id": "ZA2109",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.851",
+      "lon": "24.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2108",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC108",
+      "en": "Kouga",
+      "slug": "kouga-za2108"
+    },
+    "code": {
+      "id": "ZA2108",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.912",
+      "lon": "24.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2104",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC104",
+      "en": "Makana",
+      "slug": "makana-za2104"
+    },
+    "code": {
+      "id": "ZA2104",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.252",
+      "lon": "26.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC105",
+      "en": "Ndlambe",
+      "slug": "ndlambe-za2105"
+    },
+    "code": {
+      "id": "ZA2105",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.51",
+      "lon": "26.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2106",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC106",
+      "en": "Sundays River Valley",
+      "slug": "sundays-river-valley-za2106"
+    },
+    "code": {
+      "id": "ZA2106",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA210",
+      "level": 2,
+      "name": {
+        "local": "DC10",
+        "en": "Cacadu",
+        "slug": "cacadu-za210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.543",
+      "lon": "25.521"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

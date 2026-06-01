@@ -1,0 +1,450 @@
+[
+  {
+    "id": "ZA3073",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC073",
+      "en": "Emthanjeni",
+      "slug": "emthanjeni-za3073"
+    },
+    "code": {
+      "id": "ZA3073",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.692",
+      "lon": "23.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3074",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC074",
+      "en": "Kareeberg",
+      "slug": "kareeberg-za3074"
+    },
+    "code": {
+      "id": "ZA3074",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.61",
+      "lon": "22.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3075",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC075",
+      "en": "Renosterberg",
+      "slug": "renosterberg-za3075"
+    },
+    "code": {
+      "id": "ZA3075",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.285",
+      "lon": "24.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3078",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC078",
+      "en": "Siyancuma",
+      "slug": "siyancuma-za3078"
+    },
+    "code": {
+      "id": "ZA3078",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.052",
+      "lon": "23.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3077",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC077",
+      "en": "Siyathemba",
+      "slug": "siyathemba-za3077"
+    },
+    "code": {
+      "id": "ZA3077",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.592",
+      "lon": "22.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3076",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC076",
+      "en": "Thembelihle",
+      "slug": "thembelihle-za3076"
+    },
+    "code": {
+      "id": "ZA3076",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.641",
+      "lon": "23.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3071",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC071",
+      "en": "Ubuntu",
+      "slug": "ubuntu-za3071"
+    },
+    "code": {
+      "id": "ZA3071",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.402",
+      "lon": "23.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3072",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC072",
+      "en": "Umsobomvu",
+      "slug": "umsobomvu-za3072"
+    },
+    "code": {
+      "id": "ZA3072",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.823",
+      "lon": "25.08"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

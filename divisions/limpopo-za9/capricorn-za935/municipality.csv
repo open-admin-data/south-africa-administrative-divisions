@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+ZA9351,LIM351,Blouberg,blouberg-za9351,ZA9351,22,-23.018,28.757
+ZA9355,LIM355,Lepele-Nkumpi,lepele-nkumpi-za9355,ZA9355,30,-24.292,29.55
+ZA9353,LIM353,Molemole,molemole-za9353,ZA9353,16,-23.525,29.55
+ZA9354,LIM354,Polokwane,polokwane-za9354,ZA9354,45,-23.912,29.468

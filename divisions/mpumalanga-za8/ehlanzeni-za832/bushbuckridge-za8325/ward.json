@@ -1,0 +1,2396 @@
+[
+  {
+    "id": "ZA8325001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8325001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.997",
+      "lon": "31.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8325010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.763",
+      "lon": "31.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8325011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.779",
+      "lon": "31.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8325012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.743",
+      "lon": "31.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8325013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.766",
+      "lon": "31.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8325014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.716",
+      "lon": "31.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA8325015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.612",
+      "lon": "30.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA8325016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.65",
+      "lon": "30.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA8325017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.626",
+      "lon": "31.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA8325018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.612",
+      "lon": "31.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA8325019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.589",
+      "lon": "31.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8325002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.971",
+      "lon": "31.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA8325020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.591",
+      "lon": "31.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA8325021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.642",
+      "lon": "31.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA8325022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.686",
+      "lon": "31.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA8325023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.957",
+      "lon": "31.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA8325024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.899",
+      "lon": "31.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA8325025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.909",
+      "lon": "31.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA8325026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.876",
+      "lon": "31.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA8325027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.819",
+      "lon": "31.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA8325028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.8",
+      "lon": "31.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA8325029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.767",
+      "lon": "31.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8325003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.968",
+      "lon": "31.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA8325030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.584",
+      "lon": "31.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA8325031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.726",
+      "lon": "31.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA8325032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.728",
+      "lon": "30.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA8325033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.662",
+      "lon": "31.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA8325034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.568",
+      "lon": "31.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA8325035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.905",
+      "lon": "31.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA8325036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.708",
+      "lon": "31.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA8325037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.813",
+      "lon": "31.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA8325038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.663",
+      "lon": "31.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8325004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.972",
+      "lon": "31.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8325005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.953",
+      "lon": "31.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8325006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.921",
+      "lon": "31.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8325007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.684",
+      "lon": "30.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8325008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.808",
+      "lon": "31.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8325009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8325009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8325",
+      "level": 3,
+      "name": {
+        "local": "MP325",
+        "en": "Bushbuckridge",
+        "slug": "bushbuckridge-za8325"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA832",
+        "level": 2,
+        "name": {
+          "local": "DC32",
+          "en": "Ehlanzeni",
+          "slug": "ehlanzeni-za832"
+        }
+      },
+      {
+        "id": "ZA8325",
+        "level": 3,
+        "name": {
+          "local": "MP325",
+          "en": "Bushbuckridge",
+          "slug": "bushbuckridge-za8325"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.929",
+      "lon": "31.043"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

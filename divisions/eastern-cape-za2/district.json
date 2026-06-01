@@ -1,0 +1,386 @@
+[
+  {
+    "id": "ZA244",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC44",
+      "en": "Alfred Nzo",
+      "slug": "alfred-nzo-za244"
+    },
+    "code": {
+      "id": "ZA244",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 101
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.65",
+      "lon": "28.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA212",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC12",
+      "en": "Amathole",
+      "slug": "amathole-za212"
+    },
+    "code": {
+      "id": "ZA212",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 6,
+      "ward": 120
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.641",
+      "lon": "27.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA292",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "BUF",
+      "en": "Buffalo City",
+      "slug": "buffalo-city-za292"
+    },
+    "code": {
+      "id": "ZA292",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 1,
+      "ward": 50
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.98",
+      "lon": "27.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA210",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC10",
+      "en": "Cacadu",
+      "slug": "cacadu-za210"
+    },
+    "code": {
+      "id": "ZA210",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 7,
+      "ward": 73
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.951",
+      "lon": "24.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA213",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC13",
+      "en": "Chris Hani",
+      "slug": "chris-hani-za213"
+    },
+    "code": {
+      "id": "ZA213",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 6,
+      "ward": 110
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.861",
+      "lon": "26.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA214",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC14",
+      "en": "Joe Gqabi",
+      "slug": "joe-gqabi-za214"
+    },
+    "code": {
+      "id": "ZA214",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 3,
+      "ward": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.899",
+      "lon": "27.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA293",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "NMA",
+      "en": "Nelson Mandela Bay",
+      "slug": "nelson-mandela-bay-za293"
+    },
+    "code": {
+      "id": "ZA293",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 1,
+      "ward": 60
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.802",
+      "lon": "25.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA215",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC15",
+      "en": "O.R.Tambo",
+      "slug": "ortambo-za215"
+    },
+    "code": {
+      "id": "ZA215",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 146
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.416",
+      "lon": "29.15"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

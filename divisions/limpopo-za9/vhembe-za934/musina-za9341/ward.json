@@ -1,0 +1,758 @@
+[
+  {
+    "id": "ZA9341001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9341001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.507",
+      "lon": "30.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9341010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.546",
+      "lon": "30.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9341011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.573",
+      "lon": "30.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9341012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.556",
+      "lon": "31.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9341002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.442",
+      "lon": "29.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9341003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.331",
+      "lon": "30.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9341004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.336",
+      "lon": "30.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9341005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.341",
+      "lon": "30.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9341006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.38",
+      "lon": "30.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9341007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.603",
+      "lon": "30.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9341008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.478",
+      "lon": "30.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9341009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9341",
+      "level": 3,
+      "name": {
+        "local": "LIM341",
+        "en": "Musina",
+        "slug": "musina-za9341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9341",
+        "level": 3,
+        "name": {
+          "local": "LIM341",
+          "en": "Musina",
+          "slug": "musina-za9341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.421",
+      "lon": "30.717"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

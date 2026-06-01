@@ -1,0 +1,2837 @@
+[
+  {
+    "id": "ZA9354001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9354001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.059",
+      "lon": "29.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9354010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.823",
+      "lon": "29.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9354011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.854",
+      "lon": "29.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9354012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.843",
+      "lon": "29.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9354013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.863",
+      "lon": "29.391"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9354014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.859",
+      "lon": "29.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9354015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.622",
+      "lon": "29.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9354016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.795",
+      "lon": "29.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9354017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.856",
+      "lon": "29.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9354018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.736",
+      "lon": "29.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9354019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.907",
+      "lon": "29.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9354002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.157",
+      "lon": "29.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9354020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.931",
+      "lon": "29.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9354021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.896",
+      "lon": "29.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9354022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.932",
+      "lon": "29.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9354023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.841",
+      "lon": "29.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9354024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.824",
+      "lon": "29.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9354025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.882",
+      "lon": "29.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9354026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.891",
+      "lon": "29.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9354027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.911",
+      "lon": "29.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9354028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.909",
+      "lon": "29.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9354029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.756",
+      "lon": "29.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9354003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.074",
+      "lon": "29.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9354030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.814",
+      "lon": "29.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9354031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.857",
+      "lon": "29.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA9354032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.758",
+      "lon": "29.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA9354033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.728",
+      "lon": "29.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA9354034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.886",
+      "lon": "29.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA9354035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.661",
+      "lon": "29.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA9354036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.78",
+      "lon": "29.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA9354037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.824",
+      "lon": "29.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA9354038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.673",
+      "lon": "29.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA9354039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.893",
+      "lon": "29.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9354004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.984",
+      "lon": "29.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354040",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "40",
+      "en": "40",
+      "slug": "40"
+    },
+    "code": {
+      "id": "ZA9354040",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.931",
+      "lon": "29.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354041",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "41",
+      "en": "41",
+      "slug": "41"
+    },
+    "code": {
+      "id": "ZA9354041",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.854",
+      "lon": "29.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354042",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "42",
+      "en": "42",
+      "slug": "42"
+    },
+    "code": {
+      "id": "ZA9354042",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.752",
+      "lon": "29.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354043",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "43",
+      "en": "43",
+      "slug": "43"
+    },
+    "code": {
+      "id": "ZA9354043",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.767",
+      "lon": "28.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354044",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "44",
+      "en": "44",
+      "slug": "44"
+    },
+    "code": {
+      "id": "ZA9354044",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.649",
+      "lon": "28.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354045",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "45",
+      "en": "45",
+      "slug": "45"
+    },
+    "code": {
+      "id": "ZA9354045",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.646",
+      "lon": "29.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9354005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.97",
+      "lon": "29.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9354006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.943",
+      "lon": "29.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9354007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.958",
+      "lon": "29.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9354008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.887",
+      "lon": "29.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9354009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9354009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9354",
+      "level": 3,
+      "name": {
+        "local": "LIM354",
+        "en": "Polokwane",
+        "slug": "polokwane-za9354"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9354",
+        "level": 3,
+        "name": {
+          "local": "LIM354",
+          "en": "Polokwane",
+          "slug": "polokwane-za9354"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.811",
+      "lon": "29.247"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

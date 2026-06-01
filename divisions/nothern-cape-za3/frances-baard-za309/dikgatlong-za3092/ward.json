@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZA3092001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3092001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3092",
+      "level": 3,
+      "name": {
+        "local": "NC092",
+        "en": "Dikgatlong",
+        "slug": "dikgatlong-za3092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3092",
+        "level": 3,
+        "name": {
+          "local": "NC092",
+          "en": "Dikgatlong",
+          "slug": "dikgatlong-za3092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.531",
+      "lon": "24.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3092002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3092002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3092",
+      "level": 3,
+      "name": {
+        "local": "NC092",
+        "en": "Dikgatlong",
+        "slug": "dikgatlong-za3092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3092",
+        "level": 3,
+        "name": {
+          "local": "NC092",
+          "en": "Dikgatlong",
+          "slug": "dikgatlong-za3092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.509",
+      "lon": "24.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3092003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3092003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3092",
+      "level": 3,
+      "name": {
+        "local": "NC092",
+        "en": "Dikgatlong",
+        "slug": "dikgatlong-za3092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3092",
+        "level": 3,
+        "name": {
+          "local": "NC092",
+          "en": "Dikgatlong",
+          "slug": "dikgatlong-za3092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.604",
+      "lon": "24.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3092004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3092004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3092",
+      "level": 3,
+      "name": {
+        "local": "NC092",
+        "en": "Dikgatlong",
+        "slug": "dikgatlong-za3092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3092",
+        "level": 3,
+        "name": {
+          "local": "NC092",
+          "en": "Dikgatlong",
+          "slug": "dikgatlong-za3092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.384",
+      "lon": "24.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3092005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3092005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3092",
+      "level": 3,
+      "name": {
+        "local": "NC092",
+        "en": "Dikgatlong",
+        "slug": "dikgatlong-za3092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3092",
+        "level": 3,
+        "name": {
+          "local": "NC092",
+          "en": "Dikgatlong",
+          "slug": "dikgatlong-za3092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.345",
+      "lon": "24.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3092006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3092006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3092",
+      "level": 3,
+      "name": {
+        "local": "NC092",
+        "en": "Dikgatlong",
+        "slug": "dikgatlong-za3092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3092",
+        "level": 3,
+        "name": {
+          "local": "NC092",
+          "en": "Dikgatlong",
+          "slug": "dikgatlong-za3092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.176",
+      "lon": "24.168"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3092007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3092007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3092",
+      "level": 3,
+      "name": {
+        "local": "NC092",
+        "en": "Dikgatlong",
+        "slug": "dikgatlong-za3092"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3092",
+        "level": 3,
+        "name": {
+          "local": "NC092",
+          "en": "Dikgatlong",
+          "slug": "dikgatlong-za3092"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.423",
+      "lon": "24.319"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

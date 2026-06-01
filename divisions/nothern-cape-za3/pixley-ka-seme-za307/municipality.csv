@@ -1,0 +1,9 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+ZA3073,NC073,Emthanjeni,emthanjeni-za3073,ZA3073,8,-30.692,23.762
+ZA3074,NC074,Kareeberg,kareeberg-za3074,ZA3074,4,-30.61,22.192
+ZA3075,NC075,Renosterberg,renosterberg-za3075,ZA3075,4,-30.285,24.407
+ZA3078,NC078,Siyancuma,siyancuma-za3078,ZA3078,7,-29.052,23.445
+ZA3077,NC077,Siyathemba,siyathemba-za3077,ZA3077,5,-29.592,22.52
+ZA3076,NC076,Thembelihle,thembelihle-za3076,ZA3076,4,-29.641,23.782
+ZA3071,NC071,Ubuntu,ubuntu-za3071,ZA3071,4,-31.402,23.141
+ZA3072,NC072,Umsobomvu,umsobomvu-za3072,ZA3072,6,-30.823,25.08

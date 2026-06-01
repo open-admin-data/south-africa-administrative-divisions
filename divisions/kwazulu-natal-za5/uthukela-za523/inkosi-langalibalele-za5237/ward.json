@@ -1,0 +1,1451 @@
+[
+  {
+    "id": "ZA5237001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5237001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.08",
+      "lon": "29.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5237010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.008",
+      "lon": "29.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5237011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.162",
+      "lon": "29.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5237012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.219",
+      "lon": "29.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5237013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.131",
+      "lon": "29.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5237014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.077",
+      "lon": "29.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5237015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.043",
+      "lon": "29.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5237016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.097",
+      "lon": "29.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5237017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.015",
+      "lon": "29.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5237018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.918",
+      "lon": "29.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5237019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.799",
+      "lon": "29.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5237002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.974",
+      "lon": "29.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5237020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.787",
+      "lon": "29.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5237021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.954",
+      "lon": "30.058"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5237022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.858",
+      "lon": "30.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA5237023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.012",
+      "lon": "29.959"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5237003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.985",
+      "lon": "29.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5237004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.925",
+      "lon": "29.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5237005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.92",
+      "lon": "29.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5237006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.974",
+      "lon": "29.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5237007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.074",
+      "lon": "29.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5237008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.031",
+      "lon": "29.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5237009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5237009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5237",
+      "level": 3,
+      "name": {
+        "local": "KZN237",
+        "en": "Inkosi Langalibalele",
+        "slug": "inkosi-langalibalele-za5237"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA523",
+        "level": 2,
+        "name": {
+          "local": "DC23",
+          "en": "Uthukela",
+          "slug": "uthukela-za523"
+        }
+      },
+      {
+        "id": "ZA5237",
+        "level": 3,
+        "name": {
+          "local": "KZN237",
+          "en": "Inkosi Langalibalele",
+          "slug": "inkosi-langalibalele-za5237"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.052",
+      "lon": "29.781"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

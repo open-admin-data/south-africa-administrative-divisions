@@ -1,0 +1,31 @@
+{
+  "id": "ZA9",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "LIM",
+    "en": "Limpopo",
+    "slug": "limpopo-za9"
+  },
+  "code": {
+    "id": "ZA9",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "ward": 566,
+    "municipality": 22
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.774",
+    "lon": "29.342"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ZA3452",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "NC452",
+    "en": "Ga-Segonyana",
+    "slug": "ga-segonyana-za3452"
+  },
+  "code": {
+    "id": "ZA3452",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA345",
+    "level": 2,
+    "name": {
+      "local": "DC45",
+      "en": "John Taolo Gaetsewe",
+      "slug": "john-taolo-gaetsewe-za345"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    {
+      "id": "ZA345",
+      "level": 2,
+      "name": {
+        "local": "DC45",
+        "en": "John Taolo Gaetsewe",
+        "slug": "john-taolo-gaetsewe-za345"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.549",
+    "lon": "23.513"
+  },
+  "metadata": {},
+  "source": {}
+}

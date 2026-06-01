@@ -1,0 +1,56 @@
+{
+  "id": "ZA5212",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN212",
+    "en": "Umdoni",
+    "slug": "umdoni-za5212"
+  },
+  "code": {
+    "id": "ZA5212",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA521",
+    "level": 2,
+    "name": {
+      "local": "DC21",
+      "en": "Ugu",
+      "slug": "ugu-za521"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA521",
+      "level": 2,
+      "name": {
+        "local": "DC21",
+        "en": "Ugu",
+        "slug": "ugu-za521"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.294",
+    "lon": "30.55"
+  },
+  "metadata": {},
+  "source": {}
+}

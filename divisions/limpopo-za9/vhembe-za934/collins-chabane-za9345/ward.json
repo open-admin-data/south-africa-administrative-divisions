@@ -1,0 +1,2270 @@
+[
+  {
+    "id": "ZA9345001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9345001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.336",
+      "lon": "30.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9345010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.233",
+      "lon": "30.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9345011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.201",
+      "lon": "30.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9345012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.215",
+      "lon": "30.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9345013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.172",
+      "lon": "30.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9345014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.12",
+      "lon": "30.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9345015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.12",
+      "lon": "30.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9345016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.145",
+      "lon": "30.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9345017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.08",
+      "lon": "30.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9345018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.062",
+      "lon": "30.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9345019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.01",
+      "lon": "30.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9345002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.289",
+      "lon": "30.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9345020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.096",
+      "lon": "30.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9345021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.009",
+      "lon": "30.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9345022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.953",
+      "lon": "30.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9345023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.991",
+      "lon": "30.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9345024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.05",
+      "lon": "30.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9345025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.03",
+      "lon": "30.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9345026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.948",
+      "lon": "30.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9345027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.896",
+      "lon": "30.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9345028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.856",
+      "lon": "30.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9345029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.929",
+      "lon": "30.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9345003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.275",
+      "lon": "30.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9345030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.806",
+      "lon": "30.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9345031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.759",
+      "lon": "30.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA9345032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.824",
+      "lon": "30.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA9345033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.921",
+      "lon": "31.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA9345034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.985",
+      "lon": "30.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA9345035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.042",
+      "lon": "30.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA9345036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.879",
+      "lon": "31.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9345004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.223",
+      "lon": "30.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9345005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.211",
+      "lon": "30.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9345006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.204",
+      "lon": "30.279"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9345007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.167",
+      "lon": "30.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9345008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.169",
+      "lon": "30.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9345009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9345009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9345",
+      "level": 3,
+      "name": {
+        "local": "LIM345",
+        "en": "Collins Chabane",
+        "slug": "collins-chabane-za9345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      },
+      {
+        "id": "ZA9345",
+        "level": 3,
+        "name": {
+          "local": "LIM345",
+          "en": "Collins Chabane",
+          "slug": "collins-chabane-za9345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.157",
+      "lon": "30.324"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

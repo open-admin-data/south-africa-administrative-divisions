@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZA3085001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3085001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3085",
+      "level": 3,
+      "name": {
+        "local": "NC085",
+        "en": "Tsantsabane",
+        "slug": "tsantsabane-za3085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3085",
+        "level": 3,
+        "name": {
+          "local": "NC085",
+          "en": "Tsantsabane",
+          "slug": "tsantsabane-za3085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.287",
+      "lon": "23.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3085002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3085002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3085",
+      "level": 3,
+      "name": {
+        "local": "NC085",
+        "en": "Tsantsabane",
+        "slug": "tsantsabane-za3085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3085",
+        "level": 3,
+        "name": {
+          "local": "NC085",
+          "en": "Tsantsabane",
+          "slug": "tsantsabane-za3085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.321",
+      "lon": "23.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3085003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3085003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3085",
+      "level": 3,
+      "name": {
+        "local": "NC085",
+        "en": "Tsantsabane",
+        "slug": "tsantsabane-za3085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3085",
+        "level": 3,
+        "name": {
+          "local": "NC085",
+          "en": "Tsantsabane",
+          "slug": "tsantsabane-za3085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.143",
+      "lon": "23.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3085004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3085004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3085",
+      "level": 3,
+      "name": {
+        "local": "NC085",
+        "en": "Tsantsabane",
+        "slug": "tsantsabane-za3085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3085",
+        "level": 3,
+        "name": {
+          "local": "NC085",
+          "en": "Tsantsabane",
+          "slug": "tsantsabane-za3085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.318",
+      "lon": "23.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3085005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3085005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3085",
+      "level": 3,
+      "name": {
+        "local": "NC085",
+        "en": "Tsantsabane",
+        "slug": "tsantsabane-za3085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3085",
+        "level": 3,
+        "name": {
+          "local": "NC085",
+          "en": "Tsantsabane",
+          "slug": "tsantsabane-za3085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.314",
+      "lon": "23.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3085006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3085006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3085",
+      "level": 3,
+      "name": {
+        "local": "NC085",
+        "en": "Tsantsabane",
+        "slug": "tsantsabane-za3085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3085",
+        "level": 3,
+        "name": {
+          "local": "NC085",
+          "en": "Tsantsabane",
+          "slug": "tsantsabane-za3085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.897",
+      "lon": "22.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3085007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3085007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3085",
+      "level": 3,
+      "name": {
+        "local": "NC085",
+        "en": "Tsantsabane",
+        "slug": "tsantsabane-za3085"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3085",
+        "level": 3,
+        "name": {
+          "local": "NC085",
+          "en": "Tsantsabane",
+          "slug": "tsantsabane-za3085"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.462",
+      "lon": "23.129"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA4185",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "FS185",
+    "en": "Nala",
+    "slug": "nala-za4185"
+  },
+  "code": {
+    "id": "ZA4185",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA418",
+    "level": 2,
+    "name": {
+      "local": "DC18",
+      "en": "Lejweleputswa",
+      "slug": "lejweleputswa-za418"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    {
+      "id": "ZA418",
+      "level": 2,
+      "name": {
+        "local": "DC18",
+        "en": "Lejweleputswa",
+        "slug": "lejweleputswa-za418"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.601",
+    "lon": "26.468"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+ZA1033,WC033,Cape Agulhas,cape-agulhas-za1033,ZA1033,6,-34.519,20.062
+ZA1032,WC032,Overstrand,overstrand-za1032,ZA1032,13,-34.496,19.531
+ZA1034,WC034,Swellendam,swellendam-za1034,ZA1034,6,-34.037,20.497
+ZA1031,WC031,Theewaterskloof,theewaterskloof-za1031,ZA1031,14,-34.154,19.48

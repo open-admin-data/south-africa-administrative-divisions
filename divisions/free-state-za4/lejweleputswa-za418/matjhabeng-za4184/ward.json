@@ -1,0 +1,2270 @@
+[
+  {
+    "id": "ZA4184001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4184001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.256",
+      "lon": "27.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA4184010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.735",
+      "lon": "26.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA4184011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.01",
+      "lon": "26.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA4184012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.963",
+      "lon": "26.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA4184013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.964",
+      "lon": "26.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA4184014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.972",
+      "lon": "26.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA4184015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.96",
+      "lon": "26.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA4184016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.958",
+      "lon": "26.821"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA4184017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.957",
+      "lon": "26.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA4184018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.853",
+      "lon": "26.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA4184019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.78",
+      "lon": "26.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4184002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.012",
+      "lon": "27.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA4184020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.858",
+      "lon": "26.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA4184021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.863",
+      "lon": "26.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA4184022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.862",
+      "lon": "26.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA4184023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.984",
+      "lon": "26.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA4184024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.173",
+      "lon": "26.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA4184025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.937",
+      "lon": "26.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA4184026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.963",
+      "lon": "26.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA4184027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.958",
+      "lon": "26.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA4184028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.95",
+      "lon": "26.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA4184029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.961",
+      "lon": "26.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4184003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.974",
+      "lon": "27.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA4184030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.974",
+      "lon": "26.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA4184031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.975",
+      "lon": "26.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA4184032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.992",
+      "lon": "26.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA4184033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.997",
+      "lon": "26.713"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA4184034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.964",
+      "lon": "26.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA4184035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.957",
+      "lon": "26.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA4184036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.776",
+      "lon": "26.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4184004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.161",
+      "lon": "26.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4184005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.125",
+      "lon": "26.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4184006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.147",
+      "lon": "26.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4184007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.145",
+      "lon": "26.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4184008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.037",
+      "lon": "26.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4184009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4184009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4184",
+      "level": 3,
+      "name": {
+        "local": "FS184",
+        "en": "Matjhabeng",
+        "slug": "matjhabeng-za4184"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4184",
+        "level": 3,
+        "name": {
+          "local": "FS184",
+          "en": "Matjhabeng",
+          "slug": "matjhabeng-za4184"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.16",
+      "lon": "26.796"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

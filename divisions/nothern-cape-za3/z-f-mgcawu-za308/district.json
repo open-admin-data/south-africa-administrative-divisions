@@ -1,0 +1,48 @@
+{
+  "id": "ZA308",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC8",
+    "en": "Z F Mgcawu",
+    "slug": "z-f-mgcawu-za308"
+  },
+  "code": {
+    "id": "ZA308",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA3",
+    "level": 1,
+    "name": {
+      "local": "NC",
+      "en": "Nothern Cape",
+      "slug": "nothern-cape-za3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 5,
+    "ward": 41
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.398",
+    "lon": "21.335"
+  },
+  "metadata": {},
+  "source": {}
+}

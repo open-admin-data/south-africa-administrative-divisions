@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZA1053001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1053001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1053",
+      "level": 3,
+      "name": {
+        "local": "WC053",
+        "en": "Beaufort West",
+        "slug": "beaufort-west-za1053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1053",
+        "level": 3,
+        "name": {
+          "local": "WC053",
+          "en": "Beaufort West",
+          "slug": "beaufort-west-za1053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.922",
+      "lon": "23.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1053002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1053002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1053",
+      "level": 3,
+      "name": {
+        "local": "WC053",
+        "en": "Beaufort West",
+        "slug": "beaufort-west-za1053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1053",
+        "level": 3,
+        "name": {
+          "local": "WC053",
+          "en": "Beaufort West",
+          "slug": "beaufort-west-za1053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.419",
+      "lon": "22.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1053003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1053003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1053",
+      "level": 3,
+      "name": {
+        "local": "WC053",
+        "en": "Beaufort West",
+        "slug": "beaufort-west-za1053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1053",
+        "level": 3,
+        "name": {
+          "local": "WC053",
+          "en": "Beaufort West",
+          "slug": "beaufort-west-za1053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.373",
+      "lon": "22.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1053004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1053004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1053",
+      "level": 3,
+      "name": {
+        "local": "WC053",
+        "en": "Beaufort West",
+        "slug": "beaufort-west-za1053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1053",
+        "level": 3,
+        "name": {
+          "local": "WC053",
+          "en": "Beaufort West",
+          "slug": "beaufort-west-za1053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.367",
+      "lon": "22.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1053005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1053005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1053",
+      "level": 3,
+      "name": {
+        "local": "WC053",
+        "en": "Beaufort West",
+        "slug": "beaufort-west-za1053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1053",
+        "level": 3,
+        "name": {
+          "local": "WC053",
+          "en": "Beaufort West",
+          "slug": "beaufort-west-za1053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.365",
+      "lon": "22.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1053006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1053006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1053",
+      "level": 3,
+      "name": {
+        "local": "WC053",
+        "en": "Beaufort West",
+        "slug": "beaufort-west-za1053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1053",
+        "level": 3,
+        "name": {
+          "local": "WC053",
+          "en": "Beaufort West",
+          "slug": "beaufort-west-za1053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.649",
+      "lon": "22.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1053007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1053007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1053",
+      "level": 3,
+      "name": {
+        "local": "WC053",
+        "en": "Beaufort West",
+        "slug": "beaufort-west-za1053"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA105",
+        "level": 2,
+        "name": {
+          "local": "DC5",
+          "en": "Central Karoo",
+          "slug": "central-karoo-za105"
+        }
+      },
+      {
+        "id": "ZA1053",
+        "level": 3,
+        "name": {
+          "local": "WC053",
+          "en": "Beaufort West",
+          "slug": "beaufort-west-za1053"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.186",
+      "lon": "22.261"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

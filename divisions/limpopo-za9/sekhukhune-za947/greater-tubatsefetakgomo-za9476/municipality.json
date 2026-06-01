@@ -1,0 +1,56 @@
+{
+  "id": "ZA9476",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "LIM476",
+    "en": "Greater Tubatse/Fetakgomo",
+    "slug": "greater-tubatsefetakgomo-za9476"
+  },
+  "code": {
+    "id": "ZA9476",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA947",
+    "level": 2,
+    "name": {
+      "local": "DC47",
+      "en": "Sekhukhune",
+      "slug": "sekhukhune-za947"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    {
+      "id": "ZA947",
+      "level": 2,
+      "name": {
+        "local": "DC47",
+        "en": "Sekhukhune",
+        "slug": "sekhukhune-za947"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 39
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.664",
+    "lon": "30.406"
+  },
+  "metadata": {},
+  "source": {}
+}

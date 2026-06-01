@@ -1,0 +1,443 @@
+[
+  {
+    "id": "ZA2123001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2123001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2123",
+      "level": 3,
+      "name": {
+        "local": "EC123",
+        "en": "Great Kei",
+        "slug": "great-kei-za2123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2123",
+        "level": 3,
+        "name": {
+          "local": "EC123",
+          "en": "Great Kei",
+          "slug": "great-kei-za2123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.84",
+      "lon": "28.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2123002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2123002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2123",
+      "level": 3,
+      "name": {
+        "local": "EC123",
+        "en": "Great Kei",
+        "slug": "great-kei-za2123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2123",
+        "level": 3,
+        "name": {
+          "local": "EC123",
+          "en": "Great Kei",
+          "slug": "great-kei-za2123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.762",
+      "lon": "28.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2123003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2123003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2123",
+      "level": 3,
+      "name": {
+        "local": "EC123",
+        "en": "Great Kei",
+        "slug": "great-kei-za2123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2123",
+        "level": 3,
+        "name": {
+          "local": "EC123",
+          "en": "Great Kei",
+          "slug": "great-kei-za2123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.707",
+      "lon": "28.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2123004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2123004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2123",
+      "level": 3,
+      "name": {
+        "local": "EC123",
+        "en": "Great Kei",
+        "slug": "great-kei-za2123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2123",
+        "level": 3,
+        "name": {
+          "local": "EC123",
+          "en": "Great Kei",
+          "slug": "great-kei-za2123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.73",
+      "lon": "27.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2123005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2123005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2123",
+      "level": 3,
+      "name": {
+        "local": "EC123",
+        "en": "Great Kei",
+        "slug": "great-kei-za2123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2123",
+        "level": 3,
+        "name": {
+          "local": "EC123",
+          "en": "Great Kei",
+          "slug": "great-kei-za2123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.686",
+      "lon": "28.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2123006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2123006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2123",
+      "level": 3,
+      "name": {
+        "local": "EC123",
+        "en": "Great Kei",
+        "slug": "great-kei-za2123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2123",
+        "level": 3,
+        "name": {
+          "local": "EC123",
+          "en": "Great Kei",
+          "slug": "great-kei-za2123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.57",
+      "lon": "28.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2123007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2123007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2123",
+      "level": 3,
+      "name": {
+        "local": "EC123",
+        "en": "Great Kei",
+        "slug": "great-kei-za2123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA212",
+        "level": 2,
+        "name": {
+          "local": "DC12",
+          "en": "Amathole",
+          "slug": "amathole-za212"
+        }
+      },
+      {
+        "id": "ZA2123",
+        "level": 3,
+        "name": {
+          "local": "EC123",
+          "en": "Great Kei",
+          "slug": "great-kei-za2123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-32.636",
+      "lon": "27.8"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

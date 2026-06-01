@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ZA420",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC20",
+      "en": "Fezile Dabi",
+      "slug": "fezile-dabi-za420"
+    },
+    "code": {
+      "id": "ZA420",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 71
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.475",
+      "lon": "27.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA418",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC18",
+      "en": "Lejweleputswa",
+      "slug": "lejweleputswa-za418"
+    },
+    "code": {
+      "id": "ZA418",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 70
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.099",
+      "lon": "26.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA494",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "MAN",
+      "en": "Mangaung",
+      "slug": "mangaung-za494"
+    },
+    "code": {
+      "id": "ZA494",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 1,
+      "ward": 50
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.382",
+      "lon": "26.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA419",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC19",
+      "en": "Thabo Mofutsanyane",
+      "slug": "thabo-mofutsanyane-za419"
+    },
+    "code": {
+      "id": "ZA419",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 6,
+      "ward": 98
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.289",
+      "lon": "28.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA416",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC16",
+      "en": "Xhariep",
+      "slug": "xhariep-za416"
+    },
+    "code": {
+      "id": "ZA416",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 3,
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.761",
+      "lon": "25.581"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

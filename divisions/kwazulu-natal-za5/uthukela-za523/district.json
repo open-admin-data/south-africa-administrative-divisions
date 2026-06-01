@@ -1,0 +1,48 @@
+{
+  "id": "ZA523",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC23",
+    "en": "Uthukela",
+    "slug": "uthukela-za523"
+  },
+  "code": {
+    "id": "ZA523",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 3,
+    "ward": 74
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.737",
+    "lon": "29.586"
+  },
+  "metadata": {},
+  "source": {}
+}

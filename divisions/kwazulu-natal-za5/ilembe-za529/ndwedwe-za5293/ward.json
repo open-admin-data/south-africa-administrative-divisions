@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "ZA5293001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5293001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.242",
+      "lon": "31.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5293010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.46",
+      "lon": "30.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5293011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.479",
+      "lon": "31.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5293012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.523",
+      "lon": "31.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5293013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.549",
+      "lon": "30.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5293014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.563",
+      "lon": "30.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5293015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.52",
+      "lon": "30.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5293016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.508",
+      "lon": "30.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5293017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.587",
+      "lon": "30.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5293018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.556",
+      "lon": "30.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5293019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.493",
+      "lon": "30.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5293002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.395",
+      "lon": "30.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5293003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.387",
+      "lon": "31.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5293004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.31",
+      "lon": "30.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5293005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.306",
+      "lon": "30.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5293006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.351",
+      "lon": "30.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5293007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.342",
+      "lon": "31.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5293008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.401",
+      "lon": "30.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5293009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5293009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5293",
+      "level": 3,
+      "name": {
+        "local": "KZN293",
+        "en": "Ndwedwe",
+        "slug": "ndwedwe-za5293"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA529",
+        "level": 2,
+        "name": {
+          "local": "DC29",
+          "en": "iLembe",
+          "slug": "ilembe-za529"
+        }
+      },
+      {
+        "id": "ZA5293",
+        "level": 3,
+        "name": {
+          "local": "KZN293",
+          "en": "Ndwedwe",
+          "slug": "ndwedwe-za5293"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.432",
+      "lon": "30.856"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

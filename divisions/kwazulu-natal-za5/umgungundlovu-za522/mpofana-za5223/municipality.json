@@ -1,0 +1,56 @@
+{
+  "id": "ZA5223",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN223",
+    "en": "Mpofana",
+    "slug": "mpofana-za5223"
+  },
+  "code": {
+    "id": "ZA5223",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA522",
+    "level": 2,
+    "name": {
+      "local": "DC22",
+      "en": "Umgungundlovu",
+      "slug": "umgungundlovu-za522"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA522",
+      "level": 2,
+      "name": {
+        "local": "DC22",
+        "en": "Umgungundlovu",
+        "slug": "umgungundlovu-za522"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.165",
+    "lon": "30.112"
+  },
+  "metadata": {},
+  "source": {}
+}

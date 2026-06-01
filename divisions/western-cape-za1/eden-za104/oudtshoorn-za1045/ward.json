@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZA1045001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1045001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.59",
+      "lon": "22.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA1045010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.574",
+      "lon": "22.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA1045011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.481",
+      "lon": "22.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA1045012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.721",
+      "lon": "22.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA1045013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.6",
+      "lon": "22.225"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1045002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.612",
+      "lon": "22.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1045003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.599",
+      "lon": "22.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1045004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.6",
+      "lon": "22.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1045005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.611",
+      "lon": "22.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1045006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.583",
+      "lon": "22.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1045007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.583",
+      "lon": "22.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1045008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.604",
+      "lon": "22.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1045009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1045009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1045",
+      "level": 3,
+      "name": {
+        "local": "WC045",
+        "en": "Oudtshoorn",
+        "slug": "oudtshoorn-za1045"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1045",
+        "level": 3,
+        "name": {
+          "local": "WC045",
+          "en": "Oudtshoorn",
+          "slug": "oudtshoorn-za1045"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.541",
+      "lon": "22.386"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

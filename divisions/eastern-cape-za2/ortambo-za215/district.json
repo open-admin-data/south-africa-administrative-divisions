@@ -1,0 +1,48 @@
+{
+  "id": "ZA215",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC15",
+    "en": "O.R.Tambo",
+    "slug": "ortambo-za215"
+  },
+  "code": {
+    "id": "ZA215",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA2",
+    "level": 1,
+    "name": {
+      "local": "EC",
+      "en": "Eastern Cape",
+      "slug": "eastern-cape-za2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 5,
+    "ward": 146
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.416",
+    "lon": "29.15"
+  },
+  "metadata": {},
+  "source": {}
+}

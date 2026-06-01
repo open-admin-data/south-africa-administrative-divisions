@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZA3094001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3094001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.803",
+      "lon": "24.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA3094010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.955",
+      "lon": "24.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3094002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.783",
+      "lon": "24.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3094003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.755",
+      "lon": "24.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3094004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.692",
+      "lon": "24.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3094005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.74",
+      "lon": "24.807"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3094006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.782",
+      "lon": "24.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3094007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.914",
+      "lon": "24.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA3094008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.889",
+      "lon": "24.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA3094009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3094",
+      "level": 3,
+      "name": {
+        "local": "NC094",
+        "en": "Phokwane",
+        "slug": "phokwane-za3094"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      },
+      {
+        "id": "ZA3094",
+        "level": 3,
+        "name": {
+          "local": "NC094",
+          "en": "Phokwane",
+          "slug": "phokwane-za3094"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.861",
+      "lon": "24.727"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

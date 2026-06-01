@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZA2141001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2141001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.333",
+      "lon": "28.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2141010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.63",
+      "lon": "28.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2141011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.549",
+      "lon": "28.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2141012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.502",
+      "lon": "28.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2141013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.507",
+      "lon": "28.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2141014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.593",
+      "lon": "28.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2141015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.683",
+      "lon": "28.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2141016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.872",
+      "lon": "28.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2141017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.14",
+      "lon": "28.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2141002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.201",
+      "lon": "28.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2141003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.071",
+      "lon": "28.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2141004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.931",
+      "lon": "28.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2141005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.21",
+      "lon": "28.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2141006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.14",
+      "lon": "28.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2141007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.929",
+      "lon": "28.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2141008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.766",
+      "lon": "28.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2141009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2141009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2141",
+      "level": 3,
+      "name": {
+        "local": "EC141",
+        "en": "Elundini",
+        "slug": "elundini-za2141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2141",
+        "level": 3,
+        "name": {
+          "local": "EC141",
+          "en": "Elundini",
+          "slug": "elundini-za2141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.693",
+      "lon": "28.512"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA5292",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN292",
+    "en": "KwaDukuza",
+    "slug": "kwadukuza-za5292"
+  },
+  "code": {
+    "id": "ZA5292",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA529",
+    "level": 2,
+    "name": {
+      "local": "DC29",
+      "en": "iLembe",
+      "slug": "ilembe-za529"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA529",
+      "level": 2,
+      "name": {
+        "local": "DC29",
+        "en": "iLembe",
+        "slug": "ilembe-za529"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.354",
+    "lon": "31.28"
+  },
+  "metadata": {},
+  "source": {}
+}

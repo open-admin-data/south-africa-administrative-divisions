@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,children_count.municipality,children_count.ward,geo.lat,geo.lon
+ZA798,JHB,City of Johannesburg,city-of-johannesburg-za798,ZA798,1,135,-26.215,27.919
+ZA799,TSH,City of Tshwane,city-of-tshwane-za799,ZA799,1,107,-25.594,28.303
+ZA797,EKU,Ekurhuleni,ekurhuleni-za797,ZA797,1,112,-26.185,28.321
+ZA742,DC42,Sedibeng,sedibeng-za742,ZA742,3,73,-26.548,28.102
+ZA748,DC48,West Rand,west-rand-za748,ZA748,3,102,-26.223,27.513

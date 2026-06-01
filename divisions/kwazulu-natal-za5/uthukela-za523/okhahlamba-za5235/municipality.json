@@ -1,0 +1,56 @@
+{
+  "id": "ZA5235",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN235",
+    "en": "Okhahlamba",
+    "slug": "okhahlamba-za5235"
+  },
+  "code": {
+    "id": "ZA5235",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA523",
+    "level": 2,
+    "name": {
+      "local": "DC23",
+      "en": "Uthukela",
+      "slug": "uthukela-za523"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA523",
+      "level": 2,
+      "name": {
+        "local": "DC23",
+        "en": "Uthukela",
+        "slug": "uthukela-za523"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.761",
+    "lon": "29.337"
+  },
+  "metadata": {},
+  "source": {}
+}

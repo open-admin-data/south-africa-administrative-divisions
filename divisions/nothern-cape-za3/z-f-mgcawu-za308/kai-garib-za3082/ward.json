@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZA3082001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3082001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.725",
+      "lon": "20.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA3082010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.601",
+      "lon": "19.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3082002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.707",
+      "lon": "20.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3082003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.803",
+      "lon": "20.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3082004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.847",
+      "lon": "20.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3082005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.801",
+      "lon": "21.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3082006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.694",
+      "lon": "20.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3082007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.622",
+      "lon": "20.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA3082008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.607",
+      "lon": "21.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3082009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA3082009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3082",
+      "level": 3,
+      "name": {
+        "local": "NC082",
+        "en": "Kai Garib",
+        "slug": "kai-garib-za3082"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3082",
+        "level": 3,
+        "name": {
+          "local": "NC082",
+          "en": "Kai Garib",
+          "slug": "kai-garib-za3082"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.353",
+      "lon": "20.669"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,2270 @@
+[
+  {
+    "id": "ZA5216001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5216001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.988",
+      "lon": "30.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5216010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.953",
+      "lon": "30.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5216011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.981",
+      "lon": "30.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5216012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.721",
+      "lon": "30.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5216013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.584",
+      "lon": "30.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5216014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.647",
+      "lon": "30.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5216015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.643",
+      "lon": "30.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5216016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.679",
+      "lon": "30.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5216017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.741",
+      "lon": "30.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5216018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.75",
+      "lon": "30.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5216019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.834",
+      "lon": "30.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5216002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.889",
+      "lon": "30.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5216020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.76",
+      "lon": "30.402"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5216021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.723",
+      "lon": "30.374"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5216022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.734",
+      "lon": "30.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA5216023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.733",
+      "lon": "30.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA5216024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.757",
+      "lon": "30.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA5216025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.776",
+      "lon": "30.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA5216026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.793",
+      "lon": "30.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA5216027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.811",
+      "lon": "30.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA5216028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.815",
+      "lon": "30.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA5216029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.846",
+      "lon": "30.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5216003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.799",
+      "lon": "30.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA5216030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.863",
+      "lon": "30.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA5216031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.801",
+      "lon": "30.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA5216032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.769",
+      "lon": "30.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA5216033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.804",
+      "lon": "30.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA5216034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.685",
+      "lon": "30.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA5216035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.732",
+      "lon": "30.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA5216036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.806",
+      "lon": "30.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5216004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.614",
+      "lon": "30.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5216005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.805",
+      "lon": "30.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5216006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.849",
+      "lon": "30.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5216007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.901",
+      "lon": "30.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5216008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.893",
+      "lon": "30.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5216009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5216009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5216",
+      "level": 3,
+      "name": {
+        "local": "KZN216",
+        "en": "Ray Nkonyeni",
+        "slug": "ray-nkonyeni-za5216"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      },
+      {
+        "id": "ZA5216",
+        "level": 3,
+        "name": {
+          "local": "KZN216",
+          "en": "Ray Nkonyeni",
+          "slug": "ray-nkonyeni-za5216"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.941",
+      "lon": "30.263"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

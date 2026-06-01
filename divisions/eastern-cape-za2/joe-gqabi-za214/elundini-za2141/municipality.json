@@ -1,0 +1,56 @@
+{
+  "id": "ZA2141",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC141",
+    "en": "Elundini",
+    "slug": "elundini-za2141"
+  },
+  "code": {
+    "id": "ZA2141",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA214",
+    "level": 2,
+    "name": {
+      "local": "DC14",
+      "en": "Joe Gqabi",
+      "slug": "joe-gqabi-za214"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA214",
+      "level": 2,
+      "name": {
+        "local": "DC14",
+        "en": "Joe Gqabi",
+        "slug": "joe-gqabi-za214"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.927",
+    "lon": "28.344"
+  },
+  "metadata": {},
+  "source": {}
+}

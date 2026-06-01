@@ -1,0 +1,1325 @@
+[
+  {
+    "id": "ZA4204001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4204001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.929",
+      "lon": "27.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA4204010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.849",
+      "lon": "27.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA4204011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.844",
+      "lon": "27.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA4204012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.838",
+      "lon": "27.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA4204013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.867",
+      "lon": "27.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA4204014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.814",
+      "lon": "27.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA4204015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.815",
+      "lon": "27.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA4204016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.802",
+      "lon": "27.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA4204017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.819",
+      "lon": "27.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA4204018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.784",
+      "lon": "27.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA4204019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.768",
+      "lon": "27.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4204002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.863",
+      "lon": "27.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA4204020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.884",
+      "lon": "28.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA4204021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.853",
+      "lon": "27.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4204003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.898",
+      "lon": "28.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4204004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.898",
+      "lon": "28.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4204005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.016",
+      "lon": "28.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4204006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.849",
+      "lon": "27.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4204007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.831",
+      "lon": "27.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4204008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.846",
+      "lon": "27.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4204009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4204009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4204",
+      "level": 3,
+      "name": {
+        "local": "FS204",
+        "en": "Metsimaholo",
+        "slug": "metsimaholo-za4204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4204",
+        "level": 3,
+        "name": {
+          "local": "FS204",
+          "en": "Metsimaholo",
+          "slug": "metsimaholo-za4204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.84",
+      "lon": "27.856"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

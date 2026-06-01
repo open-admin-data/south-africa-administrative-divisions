@@ -1,0 +1,31 @@
+{
+  "id": "ZA5",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "KZN",
+    "en": "KwaZulu-Natal",
+    "slug": "kwazulu-natal-za5"
+  },
+  "code": {
+    "id": "ZA5",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 11,
+    "ward": 870,
+    "municipality": 44
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.943",
+    "lon": "30.461"
+  },
+  "metadata": {},
+  "source": {}
+}

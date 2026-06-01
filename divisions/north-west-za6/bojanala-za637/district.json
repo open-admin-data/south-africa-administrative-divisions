@@ -1,0 +1,48 @@
+{
+  "id": "ZA637",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC37",
+    "en": "Bojanala",
+    "slug": "bojanala-za637"
+  },
+  "code": {
+    "id": "ZA637",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA6",
+    "level": 1,
+    "name": {
+      "local": "NW",
+      "en": "North West",
+      "slug": "north-west-za6"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 5,
+    "ward": 154
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.43",
+    "lon": "27.195"
+  },
+  "metadata": {},
+  "source": {}
+}

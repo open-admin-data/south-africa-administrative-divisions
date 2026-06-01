@@ -1,0 +1,48 @@
+{
+  "id": "ZA345",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC45",
+    "en": "John Taolo Gaetsewe",
+    "slug": "john-taolo-gaetsewe-za345"
+  },
+  "code": {
+    "id": "ZA345",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA3",
+    "level": 1,
+    "name": {
+      "local": "NC",
+      "en": "Nothern Cape",
+      "slug": "nothern-cape-za3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 3,
+    "ward": 36
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.986",
+    "lon": "22.995"
+  },
+  "metadata": {},
+  "source": {}
+}

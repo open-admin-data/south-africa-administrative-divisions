@@ -1,0 +1,48 @@
+{
+  "id": "ZA524",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC24",
+    "en": "Umzinyathi",
+    "slug": "umzinyathi-za524"
+  },
+  "code": {
+    "id": "ZA524",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 56
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.614",
+    "lon": "30.518"
+  },
+  "metadata": {},
+  "source": {}
+}

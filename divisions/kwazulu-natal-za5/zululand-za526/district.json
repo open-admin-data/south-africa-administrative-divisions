@@ -1,0 +1,48 @@
+{
+  "id": "ZA526",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC26",
+    "en": "Zululand",
+    "slug": "zululand-za526"
+  },
+  "code": {
+    "id": "ZA526",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 5,
+    "ward": 90
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.898",
+    "lon": "31.294"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZA9362001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9362001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.656",
+      "lon": "27.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9362010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.261",
+      "lon": "28.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9362011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.025",
+      "lon": "28.082"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9362012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.202",
+      "lon": "27.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9362013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.664",
+      "lon": "27.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9362002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.66",
+      "lon": "27.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9362003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.649",
+      "lon": "27.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9362004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.687",
+      "lon": "27.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9362005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.769",
+      "lon": "28.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9362006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.573",
+      "lon": "28.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9362007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.508",
+      "lon": "28.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9362008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.423",
+      "lon": "28.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9362009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9362009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9362",
+      "level": 3,
+      "name": {
+        "local": "LIM362",
+        "en": "Lephalale",
+        "slug": "lephalale-za9362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9362",
+        "level": 3,
+        "name": {
+          "local": "LIM362",
+          "en": "Lephalale",
+          "slug": "lephalale-za9362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.332",
+      "lon": "28.052"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA9345",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM345",
+      "en": "Collins Chabane",
+      "slug": "collins-chabane-za9345"
+    },
+    "code": {
+      "id": "ZA9345",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA934",
+      "level": 2,
+      "name": {
+        "local": "DC34",
+        "en": "Vhembe",
+        "slug": "vhembe-za934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.96",
+      "lon": "31.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9344",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM344",
+      "en": "Makhado",
+      "slug": "makhado-za9344"
+    },
+    "code": {
+      "id": "ZA9344",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA934",
+      "level": 2,
+      "name": {
+        "local": "DC34",
+        "en": "Vhembe",
+        "slug": "vhembe-za934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 38
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.02",
+      "lon": "29.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9341",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM341",
+      "en": "Musina",
+      "slug": "musina-za9341"
+    },
+    "code": {
+      "id": "ZA9341",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA934",
+      "level": 2,
+      "name": {
+        "local": "DC34",
+        "en": "Vhembe",
+        "slug": "vhembe-za934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.472",
+      "lon": "30.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9343",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM343",
+      "en": "Thulamela",
+      "slug": "thulamela-za9343"
+    },
+    "code": {
+      "id": "ZA9343",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA934",
+      "level": 2,
+      "name": {
+        "local": "DC34",
+        "en": "Vhembe",
+        "slug": "vhembe-za934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA934",
+        "level": 2,
+        "name": {
+          "local": "DC34",
+          "en": "Vhembe",
+          "slug": "vhembe-za934"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 41
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-22.785",
+      "lon": "30.512"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

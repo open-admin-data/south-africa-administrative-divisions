@@ -1,0 +1,48 @@
+{
+  "id": "ZA494",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "MAN",
+    "en": "Mangaung",
+    "slug": "mangaung-za494"
+  },
+  "code": {
+    "id": "ZA494",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA4",
+    "level": 1,
+    "name": {
+      "local": "FS",
+      "en": "Free State",
+      "slug": "free-state-za4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 1,
+    "ward": 50
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.382",
+    "lon": "26.464"
+  },
+  "metadata": {},
+  "source": {}
+}

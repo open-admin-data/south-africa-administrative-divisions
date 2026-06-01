@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ZA2157",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC157",
+      "en": "King Sabata Dalindyebo",
+      "slug": "king-sabata-dalindyebo-za2157"
+    },
+    "code": {
+      "id": "ZA2157",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA215",
+      "level": 2,
+      "name": {
+        "local": "DC15",
+        "en": "O.R.Tambo",
+        "slug": "ortambo-za215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.751",
+      "lon": "28.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC156",
+      "en": "Mhlontlo",
+      "slug": "mhlontlo-za2156"
+    },
+    "code": {
+      "id": "ZA2156",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA215",
+      "level": 2,
+      "name": {
+        "local": "DC15",
+        "en": "O.R.Tambo",
+        "slug": "ortambo-za215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 26
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.14",
+      "lon": "28.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2153",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC153",
+      "en": "Ngquza Hill",
+      "slug": "ngquza-hill-za2153"
+    },
+    "code": {
+      "id": "ZA2153",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA215",
+      "level": 2,
+      "name": {
+        "local": "DC15",
+        "en": "O.R.Tambo",
+        "slug": "ortambo-za215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.221",
+      "lon": "29.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2155",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC155",
+      "en": "Nyandeni",
+      "slug": "nyandeni-za2155"
+    },
+    "code": {
+      "id": "ZA2155",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA215",
+      "level": 2,
+      "name": {
+        "local": "DC15",
+        "en": "O.R.Tambo",
+        "slug": "ortambo-za215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 32
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.61",
+      "lon": "29.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2154",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC154",
+      "en": "Port St Johns",
+      "slug": "port-st-johns-za2154"
+    },
+    "code": {
+      "id": "ZA2154",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA215",
+      "level": 2,
+      "name": {
+        "local": "DC15",
+        "en": "O.R.Tambo",
+        "slug": "ortambo-za215"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.551",
+      "lon": "29.472"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

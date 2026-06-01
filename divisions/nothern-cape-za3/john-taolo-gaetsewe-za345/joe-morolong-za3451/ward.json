@@ -1,0 +1,947 @@
+[
+  {
+    "id": "ZA3451001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3451001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.33",
+      "lon": "23.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA3451010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.955",
+      "lon": "23.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA3451011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.007",
+      "lon": "23.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA3451012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.09",
+      "lon": "23.937"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA3451013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.244",
+      "lon": "23.822"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA3451014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.326",
+      "lon": "23.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA3451015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.469",
+      "lon": "23.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3451002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.699",
+      "lon": "23.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3451003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.718",
+      "lon": "23.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3451004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.836",
+      "lon": "22.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3451005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.11",
+      "lon": "23.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3451006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.011",
+      "lon": "23.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3451007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.168",
+      "lon": "23.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA3451008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.932",
+      "lon": "23.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3451009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA3451009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3451",
+      "level": 3,
+      "name": {
+        "local": "NC451",
+        "en": "Joe Morolong",
+        "slug": "joe-morolong-za3451"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA345",
+        "level": 2,
+        "name": {
+          "local": "DC45",
+          "en": "John Taolo Gaetsewe",
+          "slug": "john-taolo-gaetsewe-za345"
+        }
+      },
+      {
+        "id": "ZA3451",
+        "level": 3,
+        "name": {
+          "local": "NC451",
+          "en": "Joe Morolong",
+          "slug": "joe-morolong-za3451"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.99",
+      "lon": "23.788"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

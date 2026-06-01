@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZA7990",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "TSH",
+      "en": "City of Tshwane",
+      "slug": "city-of-tshwane-za7990"
+    },
+    "code": {
+      "id": "ZA7990",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA799",
+      "level": 2,
+      "name": {
+        "local": "TSH",
+        "en": "City of Tshwane",
+        "slug": "city-of-tshwane-za799"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA799",
+        "level": 2,
+        "name": {
+          "local": "TSH",
+          "en": "City of Tshwane",
+          "slug": "city-of-tshwane-za799"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 107
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.594",
+      "lon": "28.303"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

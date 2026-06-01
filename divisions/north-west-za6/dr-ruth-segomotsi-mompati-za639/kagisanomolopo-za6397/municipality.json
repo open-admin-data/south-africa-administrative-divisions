@@ -1,0 +1,56 @@
+{
+  "id": "ZA6397",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "NW397",
+    "en": "Kagisano/Molopo",
+    "slug": "kagisanomolopo-za6397"
+  },
+  "code": {
+    "id": "ZA6397",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA639",
+    "level": 2,
+    "name": {
+      "local": "DC39",
+      "en": "Dr Ruth Segomotsi Mompati",
+      "slug": "dr-ruth-segomotsi-mompati-za639"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA6",
+      "level": 1,
+      "name": {
+        "local": "NW",
+        "en": "North West",
+        "slug": "north-west-za6"
+      }
+    },
+    {
+      "id": "ZA639",
+      "level": 2,
+      "name": {
+        "local": "DC39",
+        "en": "Dr Ruth Segomotsi Mompati",
+        "slug": "dr-ruth-segomotsi-mompati-za639"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.199",
+    "lon": "24.04"
+  },
+  "metadata": {},
+  "source": {}
+}

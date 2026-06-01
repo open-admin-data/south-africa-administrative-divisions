@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZA7423001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA7423001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.574",
+      "lon": "28.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA7423010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.433",
+      "lon": "28.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA7423011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.538",
+      "lon": "28.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA7423012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.317",
+      "lon": "28.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA7423013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.351",
+      "lon": "28.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA7423002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.555",
+      "lon": "28.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA7423003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.557",
+      "lon": "28.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA7423004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.552",
+      "lon": "28.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA7423005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.567",
+      "lon": "28.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA7423006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.539",
+      "lon": "28.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA7423007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.531",
+      "lon": "28.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA7423008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.517",
+      "lon": "28.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7423009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA7423009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7423",
+      "level": 3,
+      "name": {
+        "local": "GT423",
+        "en": "Lesedi",
+        "slug": "lesedi-za7423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA742",
+        "level": 2,
+        "name": {
+          "local": "DC42",
+          "en": "Sedibeng",
+          "slug": "sedibeng-za742"
+        }
+      },
+      {
+        "id": "ZA7423",
+        "level": 3,
+        "name": {
+          "local": "GT423",
+          "en": "Lesedi",
+          "slug": "lesedi-za7423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.495",
+      "lon": "28.365"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

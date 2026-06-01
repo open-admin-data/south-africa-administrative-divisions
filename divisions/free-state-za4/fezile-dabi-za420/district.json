@@ -1,0 +1,48 @@
+{
+  "id": "ZA420",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC20",
+    "en": "Fezile Dabi",
+    "slug": "fezile-dabi-za420"
+  },
+  "code": {
+    "id": "ZA420",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA4",
+    "level": 1,
+    "name": {
+      "local": "FS",
+      "en": "Free State",
+      "slug": "free-state-za4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 71
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.475",
+    "lon": "27.778"
+  },
+  "metadata": {},
+  "source": {}
+}

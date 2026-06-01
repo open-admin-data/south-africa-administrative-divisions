@@ -1,0 +1,56 @@
+{
+  "id": "ZA5284",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN284",
+    "en": "uMlalazi",
+    "slug": "umlalazi-za5284"
+  },
+  "code": {
+    "id": "ZA5284",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA528",
+    "level": 2,
+    "name": {
+      "local": "DC28",
+      "en": "Uthungulu",
+      "slug": "uthungulu-za528"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA528",
+      "level": 2,
+      "name": {
+        "local": "DC28",
+        "en": "Uthungulu",
+        "slug": "uthungulu-za528"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 27
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.936",
+    "lon": "31.407"
+  },
+  "metadata": {},
+  "source": {}
+}

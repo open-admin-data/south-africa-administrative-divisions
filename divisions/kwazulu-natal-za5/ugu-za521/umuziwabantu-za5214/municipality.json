@@ -1,0 +1,56 @@
+{
+  "id": "ZA5214",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN214",
+    "en": "uMuziwabantu",
+    "slug": "umuziwabantu-za5214"
+  },
+  "code": {
+    "id": "ZA5214",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA521",
+    "level": 2,
+    "name": {
+      "local": "DC21",
+      "en": "Ugu",
+      "slug": "ugu-za521"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA521",
+      "level": 2,
+      "name": {
+        "local": "DC21",
+        "en": "Ugu",
+        "slug": "ugu-za521"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.648",
+    "lon": "29.798"
+  },
+  "metadata": {},
+  "source": {}
+}

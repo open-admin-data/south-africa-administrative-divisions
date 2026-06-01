@@ -1,0 +1,2459 @@
+[
+  {
+    "id": "ZA5225001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5225001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.611",
+      "lon": "30.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5225010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.684",
+      "lon": "30.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5225011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.69",
+      "lon": "30.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5225012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.647",
+      "lon": "30.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5225013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.665",
+      "lon": "30.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5225014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.704",
+      "lon": "30.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5225015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.671",
+      "lon": "30.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5225016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.662",
+      "lon": "30.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5225017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.686",
+      "lon": "30.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5225018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.704",
+      "lon": "30.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5225019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.652",
+      "lon": "30.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5225002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.607",
+      "lon": "30.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5225020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.638",
+      "lon": "30.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5225021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.653",
+      "lon": "30.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5225022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.65",
+      "lon": "30.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA5225023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.638",
+      "lon": "30.344"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA5225024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.647",
+      "lon": "30.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA5225025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.571",
+      "lon": "30.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA5225026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.608",
+      "lon": "30.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA5225027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.613",
+      "lon": "30.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA5225028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.549",
+      "lon": "30.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA5225029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.559",
+      "lon": "30.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5225003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.631",
+      "lon": "30.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA5225030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.545",
+      "lon": "30.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA5225031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.561",
+      "lon": "30.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA5225032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.584",
+      "lon": "30.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA5225033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.609",
+      "lon": "30.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA5225034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.581",
+      "lon": "30.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA5225035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.596",
+      "lon": "30.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA5225036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.641",
+      "lon": "30.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA5225037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.664",
+      "lon": "30.444"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA5225038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.611",
+      "lon": "30.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA5225039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.761",
+      "lon": "30.027"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5225004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.649",
+      "lon": "30.222"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5225005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.683",
+      "lon": "30.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5225006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.705",
+      "lon": "30.19"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5225007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.713",
+      "lon": "30.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5225008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.671",
+      "lon": "30.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5225009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5225009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5225",
+      "level": 3,
+      "name": {
+        "local": "KZN225",
+        "en": "The Msunduzi",
+        "slug": "the-msunduzi-za5225"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA522",
+        "level": 2,
+        "name": {
+          "local": "DC22",
+          "en": "Umgungundlovu",
+          "slug": "umgungundlovu-za522"
+        }
+      },
+      {
+        "id": "ZA5225",
+        "level": 3,
+        "name": {
+          "local": "KZN225",
+          "en": "The Msunduzi",
+          "slug": "the-msunduzi-za5225"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.649",
+      "lon": "30.152"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA5216",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN216",
+      "en": "Ray Nkonyeni",
+      "slug": "ray-nkonyeni-za5216"
+    },
+    "code": {
+      "id": "ZA5216",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA521",
+      "level": 2,
+      "name": {
+        "local": "DC21",
+        "en": "Ugu",
+        "slug": "ugu-za521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.81",
+      "lon": "30.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5212",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN212",
+      "en": "Umdoni",
+      "slug": "umdoni-za5212"
+    },
+    "code": {
+      "id": "ZA5212",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA521",
+      "level": 2,
+      "name": {
+        "local": "DC21",
+        "en": "Ugu",
+        "slug": "ugu-za521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.294",
+      "lon": "30.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5214",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN214",
+      "en": "uMuziwabantu",
+      "slug": "umuziwabantu-za5214"
+    },
+    "code": {
+      "id": "ZA5214",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA521",
+      "level": 2,
+      "name": {
+        "local": "DC21",
+        "en": "Ugu",
+        "slug": "ugu-za521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.648",
+      "lon": "29.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5213",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "KZN213",
+      "en": "Umzumbe",
+      "slug": "umzumbe-za5213"
+    },
+    "code": {
+      "id": "ZA5213",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA521",
+      "level": 2,
+      "name": {
+        "local": "DC21",
+        "en": "Ugu",
+        "slug": "ugu-za521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA521",
+        "level": 2,
+        "name": {
+          "local": "DC21",
+          "en": "Ugu",
+          "slug": "ugu-za521"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.486",
+      "lon": "30.353"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA8314",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "MP314",
+    "en": "Emakhazeni",
+    "slug": "emakhazeni-za8314"
+  },
+  "code": {
+    "id": "ZA8314",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA831",
+    "level": 2,
+    "name": {
+      "local": "DC31",
+      "en": "Nkangala",
+      "slug": "nkangala-za831"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA8",
+      "level": 1,
+      "name": {
+        "local": "MP",
+        "en": "Mpumalanga",
+        "slug": "mpumalanga-za8"
+      }
+    },
+    {
+      "id": "ZA831",
+      "level": 2,
+      "name": {
+        "local": "DC31",
+        "en": "Nkangala",
+        "slug": "nkangala-za831"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.569",
+    "lon": "30.131"
+  },
+  "metadata": {},
+  "source": {}
+}

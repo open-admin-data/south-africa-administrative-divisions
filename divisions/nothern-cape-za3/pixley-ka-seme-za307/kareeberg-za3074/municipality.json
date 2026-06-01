@@ -1,0 +1,56 @@
+{
+  "id": "ZA3074",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "NC074",
+    "en": "Kareeberg",
+    "slug": "kareeberg-za3074"
+  },
+  "code": {
+    "id": "ZA3074",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA307",
+    "level": 2,
+    "name": {
+      "local": "DC7",
+      "en": "Pixley ka Seme",
+      "slug": "pixley-ka-seme-za307"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    {
+      "id": "ZA307",
+      "level": 2,
+      "name": {
+        "local": "DC7",
+        "en": "Pixley ka Seme",
+        "slug": "pixley-ka-seme-za307"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.61",
+    "lon": "22.192"
+  },
+  "metadata": {},
+  "source": {}
+}

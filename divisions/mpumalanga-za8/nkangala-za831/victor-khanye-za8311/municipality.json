@@ -1,0 +1,56 @@
+{
+  "id": "ZA8311",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "MP311",
+    "en": "Victor Khanye",
+    "slug": "victor-khanye-za8311"
+  },
+  "code": {
+    "id": "ZA8311",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA831",
+    "level": 2,
+    "name": {
+      "local": "DC31",
+      "en": "Nkangala",
+      "slug": "nkangala-za831"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA8",
+      "level": 1,
+      "name": {
+        "local": "MP",
+        "en": "Mpumalanga",
+        "slug": "mpumalanga-za8"
+      }
+    },
+    {
+      "id": "ZA831",
+      "level": 2,
+      "name": {
+        "local": "DC31",
+        "en": "Nkangala",
+        "slug": "nkangala-za831"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.106",
+    "lon": "28.72"
+  },
+  "metadata": {},
+  "source": {}
+}

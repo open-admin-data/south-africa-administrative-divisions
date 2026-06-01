@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZA4205001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4205001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.271",
+      "lon": "28.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4205002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4205002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.257",
+      "lon": "28.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4205003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4205003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.018",
+      "lon": "28.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4205004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4205004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.167",
+      "lon": "28.341"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4205005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4205005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.276",
+      "lon": "28.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4205006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4205006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.27",
+      "lon": "28.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4205007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4205007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.263",
+      "lon": "28.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4205008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4205008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.481",
+      "lon": "28.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4205009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4205009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4205",
+      "level": 3,
+      "name": {
+        "local": "FS205",
+        "en": "Mafube",
+        "slug": "mafube-za4205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4205",
+        "level": 3,
+        "name": {
+          "local": "FS205",
+          "en": "Mafube",
+          "slug": "mafube-za4205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.027",
+      "lon": "28.626"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

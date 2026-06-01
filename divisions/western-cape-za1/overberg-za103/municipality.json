@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA1033",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "WC033",
+      "en": "Cape Agulhas",
+      "slug": "cape-agulhas-za1033"
+    },
+    "code": {
+      "id": "ZA1033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA103",
+      "level": 2,
+      "name": {
+        "local": "DC3",
+        "en": "Overberg",
+        "slug": "overberg-za103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.519",
+      "lon": "20.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1032",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "WC032",
+      "en": "Overstrand",
+      "slug": "overstrand-za1032"
+    },
+    "code": {
+      "id": "ZA1032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA103",
+      "level": 2,
+      "name": {
+        "local": "DC3",
+        "en": "Overberg",
+        "slug": "overberg-za103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.496",
+      "lon": "19.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1034",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "WC034",
+      "en": "Swellendam",
+      "slug": "swellendam-za1034"
+    },
+    "code": {
+      "id": "ZA1034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA103",
+      "level": 2,
+      "name": {
+        "local": "DC3",
+        "en": "Overberg",
+        "slug": "overberg-za103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.037",
+      "lon": "20.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1031",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "WC031",
+      "en": "Theewaterskloof",
+      "slug": "theewaterskloof-za1031"
+    },
+    "code": {
+      "id": "ZA1031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA103",
+      "level": 2,
+      "name": {
+        "local": "DC3",
+        "en": "Overberg",
+        "slug": "overberg-za103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.154",
+      "lon": "19.48"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

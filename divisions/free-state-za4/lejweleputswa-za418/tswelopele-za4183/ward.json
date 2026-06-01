@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZA4183001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4183001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4183",
+      "level": 3,
+      "name": {
+        "local": "FS183",
+        "en": "Tswelopele",
+        "slug": "tswelopele-za4183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4183",
+        "level": 3,
+        "name": {
+          "local": "FS183",
+          "en": "Tswelopele",
+          "slug": "tswelopele-za4183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.309",
+      "lon": "26.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4183002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4183002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4183",
+      "level": 3,
+      "name": {
+        "local": "FS183",
+        "en": "Tswelopele",
+        "slug": "tswelopele-za4183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4183",
+        "level": 3,
+        "name": {
+          "local": "FS183",
+          "en": "Tswelopele",
+          "slug": "tswelopele-za4183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.301",
+      "lon": "26.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4183003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4183003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4183",
+      "level": 3,
+      "name": {
+        "local": "FS183",
+        "en": "Tswelopele",
+        "slug": "tswelopele-za4183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4183",
+        "level": 3,
+        "name": {
+          "local": "FS183",
+          "en": "Tswelopele",
+          "slug": "tswelopele-za4183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.308",
+      "lon": "26.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4183004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4183004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4183",
+      "level": 3,
+      "name": {
+        "local": "FS183",
+        "en": "Tswelopele",
+        "slug": "tswelopele-za4183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4183",
+        "level": 3,
+        "name": {
+          "local": "FS183",
+          "en": "Tswelopele",
+          "slug": "tswelopele-za4183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.281",
+      "lon": "26.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4183005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4183005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4183",
+      "level": 3,
+      "name": {
+        "local": "FS183",
+        "en": "Tswelopele",
+        "slug": "tswelopele-za4183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4183",
+        "level": 3,
+        "name": {
+          "local": "FS183",
+          "en": "Tswelopele",
+          "slug": "tswelopele-za4183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.096",
+      "lon": "26.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4183006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4183006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4183",
+      "level": 3,
+      "name": {
+        "local": "FS183",
+        "en": "Tswelopele",
+        "slug": "tswelopele-za4183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4183",
+        "level": 3,
+        "name": {
+          "local": "FS183",
+          "en": "Tswelopele",
+          "slug": "tswelopele-za4183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.842",
+      "lon": "25.932"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4183007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4183007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4183",
+      "level": 3,
+      "name": {
+        "local": "FS183",
+        "en": "Tswelopele",
+        "slug": "tswelopele-za4183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4183",
+        "level": 3,
+        "name": {
+          "local": "FS183",
+          "en": "Tswelopele",
+          "slug": "tswelopele-za4183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.84",
+      "lon": "25.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4183008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4183008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4183",
+      "level": 3,
+      "name": {
+        "local": "FS183",
+        "en": "Tswelopele",
+        "slug": "tswelopele-za4183"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4183",
+        "level": 3,
+        "name": {
+          "local": "FS183",
+          "en": "Tswelopele",
+          "slug": "tswelopele-za4183"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.804",
+      "lon": "25.647"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA1910",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "CPT",
+    "en": "City of Cape Town",
+    "slug": "city-of-cape-town-za1910"
+  },
+  "code": {
+    "id": "ZA1910",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA191",
+    "level": 2,
+    "name": {
+      "local": "CPT",
+      "en": "City of Cape Town",
+      "slug": "city-of-cape-town-za191"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA191",
+      "level": 2,
+      "name": {
+        "local": "CPT",
+        "en": "City of Cape Town",
+        "slug": "city-of-cape-town-za191"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 116
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.915",
+    "lon": "18.583"
+  },
+  "metadata": {},
+  "source": {}
+}

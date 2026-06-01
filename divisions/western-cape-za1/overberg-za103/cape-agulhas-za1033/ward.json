@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA1033001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1033001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1033",
+      "level": 3,
+      "name": {
+        "local": "WC033",
+        "en": "Cape Agulhas",
+        "slug": "cape-agulhas-za1033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1033",
+        "level": 3,
+        "name": {
+          "local": "WC033",
+          "en": "Cape Agulhas",
+          "slug": "cape-agulhas-za1033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.467",
+      "lon": "19.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1033002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1033002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1033",
+      "level": 3,
+      "name": {
+        "local": "WC033",
+        "en": "Cape Agulhas",
+        "slug": "cape-agulhas-za1033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1033",
+        "level": 3,
+        "name": {
+          "local": "WC033",
+          "en": "Cape Agulhas",
+          "slug": "cape-agulhas-za1033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.381",
+      "lon": "19.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1033003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1033003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1033",
+      "level": 3,
+      "name": {
+        "local": "WC033",
+        "en": "Cape Agulhas",
+        "slug": "cape-agulhas-za1033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1033",
+        "level": 3,
+        "name": {
+          "local": "WC033",
+          "en": "Cape Agulhas",
+          "slug": "cape-agulhas-za1033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.524",
+      "lon": "20.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1033004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1033004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1033",
+      "level": 3,
+      "name": {
+        "local": "WC033",
+        "en": "Cape Agulhas",
+        "slug": "cape-agulhas-za1033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1033",
+        "level": 3,
+        "name": {
+          "local": "WC033",
+          "en": "Cape Agulhas",
+          "slug": "cape-agulhas-za1033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.454",
+      "lon": "20.313"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1033005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1033005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1033",
+      "level": 3,
+      "name": {
+        "local": "WC033",
+        "en": "Cape Agulhas",
+        "slug": "cape-agulhas-za1033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1033",
+        "level": 3,
+        "name": {
+          "local": "WC033",
+          "en": "Cape Agulhas",
+          "slug": "cape-agulhas-za1033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.68",
+      "lon": "19.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1033006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1033006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1033",
+      "level": 3,
+      "name": {
+        "local": "WC033",
+        "en": "Cape Agulhas",
+        "slug": "cape-agulhas-za1033"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA103",
+        "level": 2,
+        "name": {
+          "local": "DC3",
+          "en": "Overberg",
+          "slug": "overberg-za103"
+        }
+      },
+      {
+        "id": "ZA1033",
+        "level": 3,
+        "name": {
+          "local": "WC033",
+          "en": "Cape Agulhas",
+          "slug": "cape-agulhas-za1033"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.629",
+      "lon": "20.135"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

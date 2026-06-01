@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "ZA8303001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8303001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.019",
+      "lon": "30.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8303010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.024",
+      "lon": "30.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8303011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.026",
+      "lon": "30.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8303012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.031",
+      "lon": "30.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8303013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.034",
+      "lon": "30.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8303014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.012",
+      "lon": "30.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA8303015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.188",
+      "lon": "30.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA8303016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.043",
+      "lon": "30.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA8303017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.024",
+      "lon": "30.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA8303018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.962",
+      "lon": "30.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA8303019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.612",
+      "lon": "30.65"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8303002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.895",
+      "lon": "30.329"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8303003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.132",
+      "lon": "30.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8303004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.814",
+      "lon": "30.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8303005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.673",
+      "lon": "30.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8303006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.836",
+      "lon": "30.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8303007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.002",
+      "lon": "30.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8303008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.969",
+      "lon": "30.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8303009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8303009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8303",
+      "level": 3,
+      "name": {
+        "local": "MP303",
+        "en": "Mkhondo",
+        "slug": "mkhondo-za8303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8303",
+        "level": 3,
+        "name": {
+          "local": "MP303",
+          "en": "Mkhondo",
+          "slug": "mkhondo-za8303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.203",
+      "lon": "31.018"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

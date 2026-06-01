@@ -1,0 +1,56 @@
+{
+  "id": "ZA9335",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "LIM335",
+    "en": "Maruleng",
+    "slug": "maruleng-za9335"
+  },
+  "code": {
+    "id": "ZA9335",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA933",
+    "level": 2,
+    "name": {
+      "local": "DC33",
+      "en": "Mopani",
+      "slug": "mopani-za933"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    {
+      "id": "ZA933",
+      "level": 2,
+      "name": {
+        "local": "DC33",
+        "en": "Mopani",
+        "slug": "mopani-za933"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.27",
+    "lon": "30.711"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ZA2444",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC444",
+    "en": "Ntabankulu",
+    "slug": "ntabankulu-za2444"
+  },
+  "code": {
+    "id": "ZA2444",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA244",
+    "level": 2,
+    "name": {
+      "local": "DC44",
+      "en": "Alfred Nzo",
+      "slug": "alfred-nzo-za244"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA244",
+      "level": 2,
+      "name": {
+        "local": "DC44",
+        "en": "Alfred Nzo",
+        "slug": "alfred-nzo-za244"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.997",
+    "lon": "29.28"
+  },
+  "metadata": {},
+  "source": {}
+}

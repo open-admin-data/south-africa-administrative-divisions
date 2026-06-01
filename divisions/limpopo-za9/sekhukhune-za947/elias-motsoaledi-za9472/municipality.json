@@ -1,0 +1,56 @@
+{
+  "id": "ZA9472",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "LIM472",
+    "en": "Elias Motsoaledi",
+    "slug": "elias-motsoaledi-za9472"
+  },
+  "code": {
+    "id": "ZA9472",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA947",
+    "level": 2,
+    "name": {
+      "local": "DC47",
+      "en": "Sekhukhune",
+      "slug": "sekhukhune-za947"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    {
+      "id": "ZA947",
+      "level": 2,
+      "name": {
+        "local": "DC47",
+        "en": "Sekhukhune",
+        "slug": "sekhukhune-za947"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 31
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.17",
+    "lon": "29.525"
+  },
+  "metadata": {},
+  "source": {}
+}

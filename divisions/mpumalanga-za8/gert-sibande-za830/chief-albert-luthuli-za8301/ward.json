@@ -1,0 +1,1577 @@
+[
+  {
+    "id": "ZA8301001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8301001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.459",
+      "lon": "30.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8301010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.037",
+      "lon": "30.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8301011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.257",
+      "lon": "30.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8301012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.012",
+      "lon": "31.042"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8301013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.005",
+      "lon": "30.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8301014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.071",
+      "lon": "30.793"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA8301015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.076",
+      "lon": "30.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA8301016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.165",
+      "lon": "30.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA8301017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.014",
+      "lon": "30.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA8301018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.968",
+      "lon": "30.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA8301019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.026",
+      "lon": "30.925"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8301002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.432",
+      "lon": "30.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA8301020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.052",
+      "lon": "30.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA8301021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.032",
+      "lon": "30.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA8301022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.092",
+      "lon": "30.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA8301023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.961",
+      "lon": "30.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA8301024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.035",
+      "lon": "30.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA8301025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.055",
+      "lon": "30.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8301003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.394",
+      "lon": "30.803"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8301004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.334",
+      "lon": "30.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8301005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.214",
+      "lon": "30.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8301006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.251",
+      "lon": "30.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8301007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.29",
+      "lon": "30.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8301008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.176",
+      "lon": "30.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8301009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8301009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8301",
+      "level": 3,
+      "name": {
+        "local": "MP301",
+        "en": "Chief Albert Luthuli",
+        "slug": "chief-albert-luthuli-za8301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8301",
+        "level": 3,
+        "name": {
+          "local": "MP301",
+          "en": "Chief Albert Luthuli",
+          "slug": "chief-albert-luthuli-za8301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.297",
+      "lon": "30.82"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

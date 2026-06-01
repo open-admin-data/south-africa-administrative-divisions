@@ -1,0 +1,821 @@
+[
+  {
+    "id": "ZA5254001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5254001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.047",
+      "lon": "29.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5254010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.848",
+      "lon": "30.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5254011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.914",
+      "lon": "30.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5254012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.909",
+      "lon": "30.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5254013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.893",
+      "lon": "30.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5254002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.031",
+      "lon": "30.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5254003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.07",
+      "lon": "30.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5254004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.021",
+      "lon": "30.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5254005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.86",
+      "lon": "30.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5254006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.941",
+      "lon": "30.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5254007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.959",
+      "lon": "30.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5254008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.842",
+      "lon": "30.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5254009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5254009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5254",
+      "level": 3,
+      "name": {
+        "local": "KZN254",
+        "en": "Dannhauser",
+        "slug": "dannhauser-za5254"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA525",
+        "level": 2,
+        "name": {
+          "local": "DC25",
+          "en": "Amajuba",
+          "slug": "amajuba-za525"
+        }
+      },
+      {
+        "id": "ZA5254",
+        "level": 3,
+        "name": {
+          "local": "KZN254",
+          "en": "Dannhauser",
+          "slug": "dannhauser-za5254"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.834",
+      "lon": "30.173"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "ZA9473001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9473001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.958",
+      "lon": "29.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9473010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.777",
+      "lon": "29.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9473011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.79",
+      "lon": "29.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9473012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.781",
+      "lon": "29.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9473013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.799",
+      "lon": "29.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9473014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.765",
+      "lon": "30.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9473015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.665",
+      "lon": "30.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9473016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.732",
+      "lon": "29.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9473017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.68",
+      "lon": "29.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9473018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.755",
+      "lon": "29.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9473019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.73",
+      "lon": "29.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9473002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.893",
+      "lon": "29.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9473020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.714",
+      "lon": "29.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9473021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.687",
+      "lon": "29.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9473022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.625",
+      "lon": "29.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9473023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.652",
+      "lon": "29.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9473024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.676",
+      "lon": "29.685"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9473025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.604",
+      "lon": "29.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9473026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.746",
+      "lon": "29.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9473027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.6",
+      "lon": "29.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9473028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.516",
+      "lon": "29.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9473029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.594",
+      "lon": "29.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9473003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.885",
+      "lon": "29.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9473030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.712",
+      "lon": "29.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9473031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.731",
+      "lon": "29.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9473004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.954",
+      "lon": "29.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9473005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.898",
+      "lon": "29.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9473006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.93",
+      "lon": "29.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9473007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.856",
+      "lon": "29.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9473008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.835",
+      "lon": "29.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9473009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9473",
+      "level": 3,
+      "name": {
+        "local": "LIM473",
+        "en": "Makhuduthamaga",
+        "slug": "makhuduthamaga-za9473"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      },
+      {
+        "id": "ZA9473",
+        "level": 3,
+        "name": {
+          "local": "LIM473",
+          "en": "Makhuduthamaga",
+          "slug": "makhuduthamaga-za9473"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.808",
+      "lon": "29.834"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

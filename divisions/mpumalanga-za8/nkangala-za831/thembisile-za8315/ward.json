@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "ZA8315001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8315001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.47",
+      "lon": "28.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8315010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.484",
+      "lon": "28.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8315011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.504",
+      "lon": "28.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8315012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.338",
+      "lon": "28.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8315013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.328",
+      "lon": "28.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8315014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.446",
+      "lon": "28.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA8315015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.396",
+      "lon": "28.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA8315016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.378",
+      "lon": "28.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA8315017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.379",
+      "lon": "28.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA8315018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.386",
+      "lon": "28.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA8315019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.342",
+      "lon": "28.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8315002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.423",
+      "lon": "28.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA8315020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.39",
+      "lon": "28.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA8315021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.306",
+      "lon": "28.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA8315022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.384",
+      "lon": "28.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA8315023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.359",
+      "lon": "28.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA8315024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.338",
+      "lon": "29.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA8315025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.326",
+      "lon": "28.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA8315026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.304",
+      "lon": "28.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA8315027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.267",
+      "lon": "28.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA8315028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.302",
+      "lon": "28.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA8315029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.296",
+      "lon": "28.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8315003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.464",
+      "lon": "28.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA8315030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.409",
+      "lon": "28.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA8315031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.381",
+      "lon": "28.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA8315032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.556",
+      "lon": "28.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8315004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.409",
+      "lon": "28.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8315005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.414",
+      "lon": "28.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8315006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.417",
+      "lon": "28.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8315007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.278",
+      "lon": "29.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8315008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.524",
+      "lon": "29.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8315009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8315009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8315",
+      "level": 3,
+      "name": {
+        "local": "MP315",
+        "en": "Thembisile",
+        "slug": "thembisile-za8315"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA831",
+        "level": 2,
+        "name": {
+          "local": "DC31",
+          "en": "Nkangala",
+          "slug": "nkangala-za831"
+        }
+      },
+      {
+        "id": "ZA8315",
+        "level": 3,
+        "name": {
+          "local": "MP315",
+          "en": "Thembisile",
+          "slug": "thembisile-za8315"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.429",
+      "lon": "28.782"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

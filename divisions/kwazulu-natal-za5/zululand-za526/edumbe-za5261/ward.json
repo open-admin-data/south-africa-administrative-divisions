@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZA5261001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5261001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5261",
+      "level": 3,
+      "name": {
+        "local": "KZN261",
+        "en": "eDumbe",
+        "slug": "edumbe-za5261"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5261",
+        "level": 3,
+        "name": {
+          "local": "KZN261",
+          "en": "eDumbe",
+          "slug": "edumbe-za5261"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.463",
+      "lon": "30.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5261002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5261002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5261",
+      "level": 3,
+      "name": {
+        "local": "KZN261",
+        "en": "eDumbe",
+        "slug": "edumbe-za5261"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5261",
+        "level": 3,
+        "name": {
+          "local": "KZN261",
+          "en": "eDumbe",
+          "slug": "edumbe-za5261"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.376",
+      "lon": "30.921"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5261003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5261003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5261",
+      "level": 3,
+      "name": {
+        "local": "KZN261",
+        "en": "eDumbe",
+        "slug": "edumbe-za5261"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5261",
+        "level": 3,
+        "name": {
+          "local": "KZN261",
+          "en": "eDumbe",
+          "slug": "edumbe-za5261"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.428",
+      "lon": "30.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5261004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5261004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5261",
+      "level": 3,
+      "name": {
+        "local": "KZN261",
+        "en": "eDumbe",
+        "slug": "edumbe-za5261"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5261",
+        "level": 3,
+        "name": {
+          "local": "KZN261",
+          "en": "eDumbe",
+          "slug": "edumbe-za5261"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.378",
+      "lon": "30.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5261005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5261005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5261",
+      "level": 3,
+      "name": {
+        "local": "KZN261",
+        "en": "eDumbe",
+        "slug": "edumbe-za5261"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5261",
+        "level": 3,
+        "name": {
+          "local": "KZN261",
+          "en": "eDumbe",
+          "slug": "edumbe-za5261"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.449",
+      "lon": "30.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5261006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5261006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5261",
+      "level": 3,
+      "name": {
+        "local": "KZN261",
+        "en": "eDumbe",
+        "slug": "edumbe-za5261"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5261",
+        "level": 3,
+        "name": {
+          "local": "KZN261",
+          "en": "eDumbe",
+          "slug": "edumbe-za5261"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.425",
+      "lon": "31.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5261007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5261007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5261",
+      "level": 3,
+      "name": {
+        "local": "KZN261",
+        "en": "eDumbe",
+        "slug": "edumbe-za5261"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5261",
+        "level": 3,
+        "name": {
+          "local": "KZN261",
+          "en": "eDumbe",
+          "slug": "edumbe-za5261"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.56",
+      "lon": "30.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5261008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5261008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5261",
+      "level": 3,
+      "name": {
+        "local": "KZN261",
+        "en": "eDumbe",
+        "slug": "edumbe-za5261"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5261",
+        "level": 3,
+        "name": {
+          "local": "KZN261",
+          "en": "eDumbe",
+          "slug": "edumbe-za5261"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.407",
+      "lon": "30.874"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

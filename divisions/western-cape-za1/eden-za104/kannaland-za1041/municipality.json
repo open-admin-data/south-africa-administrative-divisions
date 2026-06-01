@@ -1,0 +1,56 @@
+{
+  "id": "ZA1041",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC041",
+    "en": "Kannaland",
+    "slug": "kannaland-za1041"
+  },
+  "code": {
+    "id": "ZA1041",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA104",
+    "level": 2,
+    "name": {
+      "local": "DC4",
+      "en": "Eden",
+      "slug": "eden-za104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA104",
+      "level": 2,
+      "name": {
+        "local": "DC4",
+        "en": "Eden",
+        "slug": "eden-za104"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.619",
+    "lon": "21.228"
+  },
+  "metadata": {},
+  "source": {}
+}

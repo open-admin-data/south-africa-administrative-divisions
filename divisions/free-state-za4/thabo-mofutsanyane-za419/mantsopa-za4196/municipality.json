@@ -1,0 +1,56 @@
+{
+  "id": "ZA4196",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "FS196",
+    "en": "Mantsopa",
+    "slug": "mantsopa-za4196"
+  },
+  "code": {
+    "id": "ZA4196",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA419",
+    "level": 2,
+    "name": {
+      "local": "DC19",
+      "en": "Thabo Mofutsanyane",
+      "slug": "thabo-mofutsanyane-za419"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    {
+      "id": "ZA419",
+      "level": 2,
+      "name": {
+        "local": "DC19",
+        "en": "Thabo Mofutsanyane",
+        "slug": "thabo-mofutsanyane-za419"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.15",
+    "lon": "27.289"
+  },
+  "metadata": {},
+  "source": {}
+}

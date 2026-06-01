@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ZA798",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "JHB",
+      "en": "City of Johannesburg",
+      "slug": "city-of-johannesburg-za798"
+    },
+    "code": {
+      "id": "ZA798",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 1,
+      "ward": 135
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.215",
+      "lon": "27.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA799",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "TSH",
+      "en": "City of Tshwane",
+      "slug": "city-of-tshwane-za799"
+    },
+    "code": {
+      "id": "ZA799",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 1,
+      "ward": 107
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.594",
+      "lon": "28.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA797",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "EKU",
+      "en": "Ekurhuleni",
+      "slug": "ekurhuleni-za797"
+    },
+    "code": {
+      "id": "ZA797",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 1,
+      "ward": 112
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.185",
+      "lon": "28.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA742",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC42",
+      "en": "Sedibeng",
+      "slug": "sedibeng-za742"
+    },
+    "code": {
+      "id": "ZA742",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 3,
+      "ward": 73
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.548",
+      "lon": "28.102"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA748",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC48",
+      "en": "West Rand",
+      "slug": "west-rand-za748"
+    },
+    "code": {
+      "id": "ZA748",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 3,
+      "ward": 102
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.223",
+      "lon": "27.513"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

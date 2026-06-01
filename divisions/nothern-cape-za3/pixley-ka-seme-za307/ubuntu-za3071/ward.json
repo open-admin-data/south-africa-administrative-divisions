@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ZA3071001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3071001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3071",
+      "level": 3,
+      "name": {
+        "local": "NC071",
+        "en": "Ubuntu",
+        "slug": "ubuntu-za3071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3071",
+        "level": 3,
+        "name": {
+          "local": "NC071",
+          "en": "Ubuntu",
+          "slug": "ubuntu-za3071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.412",
+      "lon": "23.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3071002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3071002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3071",
+      "level": 3,
+      "name": {
+        "local": "NC071",
+        "en": "Ubuntu",
+        "slug": "ubuntu-za3071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3071",
+        "level": 3,
+        "name": {
+          "local": "NC071",
+          "en": "Ubuntu",
+          "slug": "ubuntu-za3071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.42",
+      "lon": "23.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3071003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3071003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3071",
+      "level": 3,
+      "name": {
+        "local": "NC071",
+        "en": "Ubuntu",
+        "slug": "ubuntu-za3071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3071",
+        "level": 3,
+        "name": {
+          "local": "NC071",
+          "en": "Ubuntu",
+          "slug": "ubuntu-za3071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.421",
+      "lon": "22.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3071004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3071004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3071",
+      "level": 3,
+      "name": {
+        "local": "NC071",
+        "en": "Ubuntu",
+        "slug": "ubuntu-za3071"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3071",
+        "level": 3,
+        "name": {
+          "local": "NC071",
+          "en": "Ubuntu",
+          "slug": "ubuntu-za3071"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.214",
+      "lon": "23.185"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

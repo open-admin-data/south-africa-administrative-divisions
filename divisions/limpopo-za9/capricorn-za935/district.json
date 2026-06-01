@@ -1,0 +1,48 @@
+{
+  "id": "ZA935",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC35",
+    "en": "Capricorn",
+    "slug": "capricorn-za935"
+  },
+  "code": {
+    "id": "ZA935",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA9",
+    "level": 1,
+    "name": {
+      "local": "LIM",
+      "en": "Limpopo",
+      "slug": "limpopo-za9"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 113
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-23.543",
+    "lon": "29.476"
+  },
+  "metadata": {},
+  "source": {}
+}

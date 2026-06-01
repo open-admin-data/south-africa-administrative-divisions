@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA9472",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM472",
+      "en": "Elias Motsoaledi",
+      "slug": "elias-motsoaledi-za9472"
+    },
+    "code": {
+      "id": "ZA9472",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA947",
+      "level": 2,
+      "name": {
+        "local": "DC47",
+        "en": "Sekhukhune",
+        "slug": "sekhukhune-za947"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 31
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.17",
+      "lon": "29.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9471",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM471",
+      "en": "Ephraim Mogale",
+      "slug": "ephraim-mogale-za9471"
+    },
+    "code": {
+      "id": "ZA9471",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA947",
+      "level": 2,
+      "name": {
+        "local": "DC47",
+        "en": "Sekhukhune",
+        "slug": "sekhukhune-za947"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.858",
+      "lon": "29.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9476",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM476",
+      "en": "Greater Tubatse/Fetakgomo",
+      "slug": "greater-tubatsefetakgomo-za9476"
+    },
+    "code": {
+      "id": "ZA9476",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA947",
+      "level": 2,
+      "name": {
+        "local": "DC47",
+        "en": "Sekhukhune",
+        "slug": "sekhukhune-za947"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 39
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.664",
+      "lon": "30.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9473",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "LIM473",
+      "en": "Makhuduthamaga",
+      "slug": "makhuduthamaga-za9473"
+    },
+    "code": {
+      "id": "ZA9473",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA947",
+      "level": 2,
+      "name": {
+        "local": "DC47",
+        "en": "Sekhukhune",
+        "slug": "sekhukhune-za947"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA947",
+        "level": 2,
+        "name": {
+          "local": "DC47",
+          "en": "Sekhukhune",
+          "slug": "sekhukhune-za947"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 31
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.737",
+      "lon": "29.799"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

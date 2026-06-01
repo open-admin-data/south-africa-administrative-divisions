@@ -1,0 +1,56 @@
+{
+  "id": "ZA7970",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EKU",
+    "en": "Ekurhuleni",
+    "slug": "ekurhuleni-za7970"
+  },
+  "code": {
+    "id": "ZA7970",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA797",
+    "level": 2,
+    "name": {
+      "local": "EKU",
+      "en": "Ekurhuleni",
+      "slug": "ekurhuleni-za797"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    },
+    {
+      "id": "ZA797",
+      "level": 2,
+      "name": {
+        "local": "EKU",
+        "en": "Ekurhuleni",
+        "slug": "ekurhuleni-za797"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 112
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.185",
+    "lon": "28.321"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,3152 @@
+[
+  {
+    "id": "ZA4940001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4940001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.13",
+      "lon": "26.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA4940010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.211",
+      "lon": "26.232"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA4940011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.188",
+      "lon": "26.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA4940012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.213",
+      "lon": "26.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA4940013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.182",
+      "lon": "26.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA4940014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.193",
+      "lon": "26.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA4940015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.179",
+      "lon": "26.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA4940016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.143",
+      "lon": "26.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA4940017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.181",
+      "lon": "26.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA4940018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.305",
+      "lon": "26.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA4940019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.153",
+      "lon": "26.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4940002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.14",
+      "lon": "26.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA4940020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.092",
+      "lon": "26.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA4940021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.086",
+      "lon": "26.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA4940022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.097",
+      "lon": "26.157"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA4940023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.108",
+      "lon": "26.18"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA4940024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.148",
+      "lon": "26.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA4940025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.154",
+      "lon": "26.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA4940026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.125",
+      "lon": "26.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA4940027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.181",
+      "lon": "26.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA4940028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.199",
+      "lon": "26.662"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA4940029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.219",
+      "lon": "26.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4940003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.152",
+      "lon": "26.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA4940030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.215",
+      "lon": "26.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA4940031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.234",
+      "lon": "26.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA4940032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.253",
+      "lon": "26.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA4940033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.257",
+      "lon": "26.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA4940034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.278",
+      "lon": "26.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA4940035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.278",
+      "lon": "26.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA4940036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.252",
+      "lon": "26.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA4940037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.272",
+      "lon": "26.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA4940038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.283",
+      "lon": "26.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA4940039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.241",
+      "lon": "26.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4940004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.154",
+      "lon": "26.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940040",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "40",
+      "en": "40",
+      "slug": "40"
+    },
+    "code": {
+      "id": "ZA4940040",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.193",
+      "lon": "26.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940041",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "41",
+      "en": "41",
+      "slug": "41"
+    },
+    "code": {
+      "id": "ZA4940041",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.066",
+      "lon": "26.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940042",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "42",
+      "en": "42",
+      "slug": "42"
+    },
+    "code": {
+      "id": "ZA4940042",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.156",
+      "lon": "26.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940043",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "43",
+      "en": "43",
+      "slug": "43"
+    },
+    "code": {
+      "id": "ZA4940043",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.464",
+      "lon": "26.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940044",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "44",
+      "en": "44",
+      "slug": "44"
+    },
+    "code": {
+      "id": "ZA4940044",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.876",
+      "lon": "26.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940045",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "45",
+      "en": "45",
+      "slug": "45"
+    },
+    "code": {
+      "id": "ZA4940045",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.168",
+      "lon": "26.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940046",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "46",
+      "en": "46",
+      "slug": "46"
+    },
+    "code": {
+      "id": "ZA4940046",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.194",
+      "lon": "26.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940047",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "47",
+      "en": "47",
+      "slug": "47"
+    },
+    "code": {
+      "id": "ZA4940047",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.095",
+      "lon": "26.303"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940048",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "48",
+      "en": "48",
+      "slug": "48"
+    },
+    "code": {
+      "id": "ZA4940048",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.033",
+      "lon": "25.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940049",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "49",
+      "en": "49",
+      "slug": "49"
+    },
+    "code": {
+      "id": "ZA4940049",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.184",
+      "lon": "26.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4940005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.163",
+      "lon": "26.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940050",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "50",
+      "en": "50",
+      "slug": "50"
+    },
+    "code": {
+      "id": "ZA4940050",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.831",
+      "lon": "26.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4940006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.171",
+      "lon": "26.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4940007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.184",
+      "lon": "26.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4940008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.158",
+      "lon": "26.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4940009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4940009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4940",
+      "level": 3,
+      "name": {
+        "local": "MAN",
+        "en": "Mangaung",
+        "slug": "mangaung-za4940"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA494",
+        "level": 2,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za494"
+        }
+      },
+      {
+        "id": "ZA4940",
+        "level": 3,
+        "name": {
+          "local": "MAN",
+          "en": "Mangaung",
+          "slug": "mangaung-za4940"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.196",
+      "lon": "26.222"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1451 @@
+[
+  {
+    "id": "ZA4201001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4201001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.944",
+      "lon": "27.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA4201010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.653",
+      "lon": "27.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA4201011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.632",
+      "lon": "27.214"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA4201012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.651",
+      "lon": "27.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA4201013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.663",
+      "lon": "27.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA4201014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.646",
+      "lon": "27.171"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA4201015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.651",
+      "lon": "27.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA4201016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.664",
+      "lon": "27.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA4201017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.638",
+      "lon": "27.252"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA4201018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.229",
+      "lon": "26.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA4201019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.18",
+      "lon": "26.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4201002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.866",
+      "lon": "27.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA4201020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.197",
+      "lon": "26.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA4201021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.07",
+      "lon": "26.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA4201022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.061",
+      "lon": "26.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA4201023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.322",
+      "lon": "27.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4201003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.631",
+      "lon": "27.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4201004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.627",
+      "lon": "27.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4201005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.628",
+      "lon": "27.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4201006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.635",
+      "lon": "27.186"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4201007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.567",
+      "lon": "27.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4201008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.644",
+      "lon": "27.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4201009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4201009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4201",
+      "level": 3,
+      "name": {
+        "local": "FS201",
+        "en": "Moqhaka",
+        "slug": "moqhaka-za4201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4201",
+        "level": 3,
+        "name": {
+          "local": "FS201",
+          "en": "Moqhaka",
+          "slug": "moqhaka-za4201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.644",
+      "lon": "27.194"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

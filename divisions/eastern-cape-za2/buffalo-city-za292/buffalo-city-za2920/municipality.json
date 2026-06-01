@@ -1,0 +1,56 @@
+{
+  "id": "ZA2920",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "BUF",
+    "en": "Buffalo City",
+    "slug": "buffalo-city-za2920"
+  },
+  "code": {
+    "id": "ZA2920",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA292",
+    "level": 2,
+    "name": {
+      "local": "BUF",
+      "en": "Buffalo City",
+      "slug": "buffalo-city-za292"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA292",
+      "level": 2,
+      "name": {
+        "local": "BUF",
+        "en": "Buffalo City",
+        "slug": "buffalo-city-za292"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 50
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.98",
+    "lon": "27.681"
+  },
+  "metadata": {},
+  "source": {}
+}

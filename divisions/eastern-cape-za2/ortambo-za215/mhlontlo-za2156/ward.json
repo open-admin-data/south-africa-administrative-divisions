@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "ZA2156001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2156001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.314",
+      "lon": "28.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2156010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.23",
+      "lon": "29.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2156011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.239",
+      "lon": "29.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2156012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.136",
+      "lon": "29.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2156013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.171",
+      "lon": "29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2156014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.218",
+      "lon": "28.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2156015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.143",
+      "lon": "28.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2156016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.168",
+      "lon": "28.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2156017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.078",
+      "lon": "28.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2156018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.025",
+      "lon": "28.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2156019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.965",
+      "lon": "28.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2156002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.426",
+      "lon": "28.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2156020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.879",
+      "lon": "28.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2156021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.99",
+      "lon": "28.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2156022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.072",
+      "lon": "28.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2156023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.101",
+      "lon": "28.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2156024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.2",
+      "lon": "28.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2156025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.06",
+      "lon": "29.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2156026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.369",
+      "lon": "28.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2156003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.298",
+      "lon": "28.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2156004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.432",
+      "lon": "28.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2156005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.4",
+      "lon": "28.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2156006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.333",
+      "lon": "28.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2156007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.291",
+      "lon": "28.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2156008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.27",
+      "lon": "28.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2156009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2156009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2156",
+      "level": 3,
+      "name": {
+        "local": "EC156",
+        "en": "Mhlontlo",
+        "slug": "mhlontlo-za2156"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2156",
+        "level": 3,
+        "name": {
+          "local": "EC156",
+          "en": "Mhlontlo",
+          "slug": "mhlontlo-za2156"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.246",
+      "lon": "28.967"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

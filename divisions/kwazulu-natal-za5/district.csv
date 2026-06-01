@@ -1,0 +1,12 @@
+id,name.local,name.en,name.slug,code.id,children_count.municipality,children_count.ward,geo.lat,geo.lon
+ZA525,DC25,Amajuba,amajuba-za525,ZA525,3,53,-27.741,30.166
+ZA595,ETH,eThekwini,ethekwini-za595,ZA595,1,110,-29.885,30.838
+ZA529,DC29,iLembe,ilembe-za529,ZA529,4,77,-29.241,31.234
+ZA543,DC43,Sisonke,sisonke-za543,ZA543,4,61,-30.084,29.746
+ZA521,DC21,Ugu,ugu-za521,ZA521,4,85,-30.583,30.264
+ZA522,DC22,Umgungundlovu,umgungundlovu-za522,ZA522,7,88,-29.53,30.057
+ZA527,DC27,Umkhanyakude,umkhanyakude-za527,ZA527,4,71,-27.662,32.331
+ZA524,DC24,Umzinyathi,umzinyathi-za524,ZA524,4,56,-28.614,30.518
+ZA523,DC23,Uthukela,uthukela-za523,ZA523,3,74,-28.737,29.586
+ZA528,DC28,Uthungulu,uthungulu-za528,ZA528,5,105,-28.763,31.516
+ZA526,DC26,Zululand,zululand-za526,ZA526,5,90,-27.898,31.294

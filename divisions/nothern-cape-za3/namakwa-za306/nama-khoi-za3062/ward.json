@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZA3062001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3062001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.24",
+      "lon": "18.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3062002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.978",
+      "lon": "17.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3062003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.199",
+      "lon": "17.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3062004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.726",
+      "lon": "18.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3062005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.631",
+      "lon": "17.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3062006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.528",
+      "lon": "17.861"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3062007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.865",
+      "lon": "17.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA3062008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.667",
+      "lon": "17.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3062009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA3062009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3062",
+      "level": 3,
+      "name": {
+        "local": "NC062",
+        "en": "Nama Khoi",
+        "slug": "nama-khoi-za3062"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA306",
+        "level": 2,
+        "name": {
+          "local": "DC6",
+          "en": "Namakwa",
+          "slug": "namakwa-za306"
+        }
+      },
+      {
+        "id": "ZA3062",
+        "level": 3,
+        "name": {
+          "local": "NC062",
+          "en": "Nama Khoi",
+          "slug": "nama-khoi-za3062"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.582",
+      "lon": "17.654"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

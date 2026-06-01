@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ZA7980",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "JHB",
+      "en": "City of Johannesburg",
+      "slug": "city-of-johannesburg-za7980"
+    },
+    "code": {
+      "id": "ZA7980",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA798",
+      "level": 2,
+      "name": {
+        "local": "JHB",
+        "en": "City of Johannesburg",
+        "slug": "city-of-johannesburg-za798"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA798",
+        "level": 2,
+        "name": {
+          "local": "JHB",
+          "en": "City of Johannesburg",
+          "slug": "city-of-johannesburg-za798"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 135
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.215",
+      "lon": "27.919"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

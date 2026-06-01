@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA3072001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3072001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3072",
+      "level": 3,
+      "name": {
+        "local": "NC072",
+        "en": "Umsobomvu",
+        "slug": "umsobomvu-za3072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3072",
+        "level": 3,
+        "name": {
+          "local": "NC072",
+          "en": "Umsobomvu",
+          "slug": "umsobomvu-za3072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.088",
+      "lon": "24.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3072002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3072002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3072",
+      "level": 3,
+      "name": {
+        "local": "NC072",
+        "en": "Umsobomvu",
+        "slug": "umsobomvu-za3072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3072",
+        "level": 3,
+        "name": {
+          "local": "NC072",
+          "en": "Umsobomvu",
+          "slug": "umsobomvu-za3072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.046",
+      "lon": "25.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3072003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3072003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3072",
+      "level": 3,
+      "name": {
+        "local": "NC072",
+        "en": "Umsobomvu",
+        "slug": "umsobomvu-za3072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3072",
+        "level": 3,
+        "name": {
+          "local": "NC072",
+          "en": "Umsobomvu",
+          "slug": "umsobomvu-za3072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.72",
+      "lon": "25.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3072004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3072004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3072",
+      "level": 3,
+      "name": {
+        "local": "NC072",
+        "en": "Umsobomvu",
+        "slug": "umsobomvu-za3072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3072",
+        "level": 3,
+        "name": {
+          "local": "NC072",
+          "en": "Umsobomvu",
+          "slug": "umsobomvu-za3072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.573",
+      "lon": "24.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3072005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3072005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3072",
+      "level": 3,
+      "name": {
+        "local": "NC072",
+        "en": "Umsobomvu",
+        "slug": "umsobomvu-za3072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3072",
+        "level": 3,
+        "name": {
+          "local": "NC072",
+          "en": "Umsobomvu",
+          "slug": "umsobomvu-za3072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.723",
+      "lon": "25.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3072006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3072006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3072",
+      "level": 3,
+      "name": {
+        "local": "NC072",
+        "en": "Umsobomvu",
+        "slug": "umsobomvu-za3072"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3072",
+        "level": 3,
+        "name": {
+          "local": "NC072",
+          "en": "Umsobomvu",
+          "slug": "umsobomvu-za3072"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.79",
+      "lon": "25.29"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

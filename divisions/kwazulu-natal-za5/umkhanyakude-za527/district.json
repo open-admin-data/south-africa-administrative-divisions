@@ -1,0 +1,48 @@
+{
+  "id": "ZA527",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC27",
+    "en": "Umkhanyakude",
+    "slug": "umkhanyakude-za527"
+  },
+  "code": {
+    "id": "ZA527",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 4,
+    "ward": 71
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.662",
+    "lon": "32.331"
+  },
+  "metadata": {},
+  "source": {}
+}

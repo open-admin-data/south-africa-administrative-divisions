@@ -1,0 +1,2207 @@
+[
+  {
+    "id": "ZA6383001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6383001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.91",
+      "lon": "25.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6383010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.842",
+      "lon": "25.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6383011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.865",
+      "lon": "25.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6383012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.857",
+      "lon": "25.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6383013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.849",
+      "lon": "25.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6383014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.88",
+      "lon": "25.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6383015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.879",
+      "lon": "25.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA6383016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.864",
+      "lon": "25.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA6383017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.879",
+      "lon": "25.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA6383018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.899",
+      "lon": "25.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA6383019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.904",
+      "lon": "25.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6383002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.826",
+      "lon": "25.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA6383020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.856",
+      "lon": "25.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA6383021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.903",
+      "lon": "25.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA6383022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.908",
+      "lon": "25.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA6383023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.037",
+      "lon": "25.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA6383024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.22",
+      "lon": "25.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA6383025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.177",
+      "lon": "25.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA6383026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.013",
+      "lon": "25.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA6383027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.997",
+      "lon": "25.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA6383028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.803",
+      "lon": "25.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA6383029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.841",
+      "lon": "25.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6383003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.69",
+      "lon": "25.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA6383030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.852",
+      "lon": "25.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA6383031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.981",
+      "lon": "25.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA6383032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.828",
+      "lon": "25.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA6383033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.832",
+      "lon": "25.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA6383034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.903",
+      "lon": "25.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA6383035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.929",
+      "lon": "25.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6383004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.7",
+      "lon": "25.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6383005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.898",
+      "lon": "25.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6383006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.758",
+      "lon": "25.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6383007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.853",
+      "lon": "25.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6383008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.836",
+      "lon": "25.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6383009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6383009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6383",
+      "level": 3,
+      "name": {
+        "local": "NW383",
+        "en": "Mafikeng",
+        "slug": "mafikeng-za6383"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6383",
+        "level": 3,
+        "name": {
+          "local": "NW383",
+          "en": "Mafikeng",
+          "slug": "mafikeng-za6383"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.869",
+      "lon": "25.814"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

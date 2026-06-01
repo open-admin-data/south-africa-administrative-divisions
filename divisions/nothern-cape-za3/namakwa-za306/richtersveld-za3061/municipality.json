@@ -1,0 +1,56 @@
+{
+  "id": "ZA3061",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "NC061",
+    "en": "Richtersveld",
+    "slug": "richtersveld-za3061"
+  },
+  "code": {
+    "id": "ZA3061",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA306",
+    "level": 2,
+    "name": {
+      "local": "DC6",
+      "en": "Namakwa",
+      "slug": "namakwa-za306"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    {
+      "id": "ZA306",
+      "level": 2,
+      "name": {
+        "local": "DC6",
+        "en": "Namakwa",
+        "slug": "namakwa-za306"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.774",
+    "lon": "16.971"
+  },
+  "metadata": {},
+  "source": {}
+}

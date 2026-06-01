@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZA4193001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4193001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.69",
+      "lon": "28.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4193002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.659",
+      "lon": "28.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4193003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.766",
+      "lon": "27.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4193004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.947",
+      "lon": "28.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4193005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.068",
+      "lon": "28.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4193006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.676",
+      "lon": "28.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4193007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.926",
+      "lon": "28.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4193008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.802",
+      "lon": "28.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4193009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4193",
+      "level": 3,
+      "name": {
+        "local": "FS193",
+        "en": "Nketoana",
+        "slug": "nketoana-za4193"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4193",
+        "level": 3,
+        "name": {
+          "local": "FS193",
+          "en": "Nketoana",
+          "slug": "nketoana-za4193"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.866",
+      "lon": "28.611"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "ZA1044001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1044001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.943",
+      "lon": "22.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA1044010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.009",
+      "lon": "22.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA1044011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.913",
+      "lon": "22.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA1044012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.007",
+      "lon": "22.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA1044013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34",
+      "lon": "22.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA1044014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.009",
+      "lon": "22.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA1044015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.001",
+      "lon": "22.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA1044016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.021",
+      "lon": "22.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA1044017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.978",
+      "lon": "22.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA1044018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.944",
+      "lon": "22.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA1044019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.965",
+      "lon": "22.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1044002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.941",
+      "lon": "22.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA1044020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.991",
+      "lon": "22.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA1044021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.023",
+      "lon": "22.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA1044022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.933",
+      "lon": "22.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA1044023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.014",
+      "lon": "22.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA1044024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.729",
+      "lon": "23.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA1044025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.617",
+      "lon": "23.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA1044026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.964",
+      "lon": "22.419"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA1044027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.018",
+      "lon": "22.443"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1044003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.954",
+      "lon": "22.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1044004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.991",
+      "lon": "22.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1044005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.965",
+      "lon": "22.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1044006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.979",
+      "lon": "22.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1044007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.991",
+      "lon": "22.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1044008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.99",
+      "lon": "22.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1044009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA1044009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1044",
+      "level": 3,
+      "name": {
+        "local": "WC044",
+        "en": "George",
+        "slug": "george-za1044"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA104",
+        "level": 2,
+        "name": {
+          "local": "DC4",
+          "en": "Eden",
+          "slug": "eden-za104"
+        }
+      },
+      {
+        "id": "ZA1044",
+        "level": 3,
+        "name": {
+          "local": "WC044",
+          "en": "George",
+          "slug": "george-za1044"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.009",
+      "lon": "22.487"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

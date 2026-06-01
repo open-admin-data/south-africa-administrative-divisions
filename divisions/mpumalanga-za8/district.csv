@@ -1,0 +1,4 @@
+id,name.local,name.en,name.slug,code.id,children_count.municipality,children_count.ward,geo.lat,geo.lon
+ZA832,DC32,Ehlanzeni,ehlanzeni-za832,ZA832,4,130,-24.993,31.101
+ZA830,DC30,Gert Sibande,gert-sibande-za830,ZA830,7,127,-26.609,29.642
+ZA831,DC31,Nkangala,nkangala-za831,ZA831,6,143,-25.643,29.839

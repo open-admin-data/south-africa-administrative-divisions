@@ -1,0 +1,48 @@
+{
+  "id": "ZA522",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC22",
+    "en": "Umgungundlovu",
+    "slug": "umgungundlovu-za522"
+  },
+  "code": {
+    "id": "ZA522",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA5",
+    "level": 1,
+    "name": {
+      "local": "KZN",
+      "en": "KwaZulu-Natal",
+      "slug": "kwazulu-natal-za5"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 7,
+    "ward": 88
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.53",
+    "lon": "30.057"
+  },
+  "metadata": {},
+  "source": {}
+}

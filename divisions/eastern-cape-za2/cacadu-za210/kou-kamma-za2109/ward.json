@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ZA2109001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2109001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2109",
+      "level": 3,
+      "name": {
+        "local": "EC109",
+        "en": "Kou-Kamma",
+        "slug": "kou-kamma-za2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2109",
+        "level": 3,
+        "name": {
+          "local": "EC109",
+          "en": "Kou-Kamma",
+          "slug": "kou-kamma-za2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.758",
+      "lon": "23.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2109002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2109002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2109",
+      "level": 3,
+      "name": {
+        "local": "EC109",
+        "en": "Kou-Kamma",
+        "slug": "kou-kamma-za2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2109",
+        "level": 3,
+        "name": {
+          "local": "EC109",
+          "en": "Kou-Kamma",
+          "slug": "kou-kamma-za2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.79",
+      "lon": "23.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2109003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2109003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2109",
+      "level": 3,
+      "name": {
+        "local": "EC109",
+        "en": "Kou-Kamma",
+        "slug": "kou-kamma-za2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2109",
+        "level": 3,
+        "name": {
+          "local": "EC109",
+          "en": "Kou-Kamma",
+          "slug": "kou-kamma-za2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.792",
+      "lon": "24.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2109004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2109004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2109",
+      "level": 3,
+      "name": {
+        "local": "EC109",
+        "en": "Kou-Kamma",
+        "slug": "kou-kamma-za2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2109",
+        "level": 3,
+        "name": {
+          "local": "EC109",
+          "en": "Kou-Kamma",
+          "slug": "kou-kamma-za2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.891",
+      "lon": "24.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2109005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2109005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2109",
+      "level": 3,
+      "name": {
+        "local": "EC109",
+        "en": "Kou-Kamma",
+        "slug": "kou-kamma-za2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2109",
+        "level": 3,
+        "name": {
+          "local": "EC109",
+          "en": "Kou-Kamma",
+          "slug": "kou-kamma-za2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.031",
+      "lon": "24.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2109006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2109006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2109",
+      "level": 3,
+      "name": {
+        "local": "EC109",
+        "en": "Kou-Kamma",
+        "slug": "kou-kamma-za2109"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2109",
+        "level": 3,
+        "name": {
+          "local": "EC109",
+          "en": "Kou-Kamma",
+          "slug": "kou-kamma-za2109"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.974",
+      "lon": "23.934"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

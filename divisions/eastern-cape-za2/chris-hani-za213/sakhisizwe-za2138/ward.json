@@ -1,0 +1,569 @@
+[
+  {
+    "id": "ZA2138001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2138001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.392",
+      "lon": "27.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2138002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.271",
+      "lon": "27.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2138003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.391",
+      "lon": "27.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2138004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.515",
+      "lon": "27.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2138005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.557",
+      "lon": "27.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2138006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.544",
+      "lon": "27.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2138007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.552",
+      "lon": "27.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2138008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.663",
+      "lon": "27.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2138009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2138",
+      "level": 3,
+      "name": {
+        "local": "EC138",
+        "en": "Sakhisizwe",
+        "slug": "sakhisizwe-za2138"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2138",
+        "level": 3,
+        "name": {
+          "local": "EC138",
+          "en": "Sakhisizwe",
+          "slug": "sakhisizwe-za2138"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.654",
+      "lon": "27.69"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

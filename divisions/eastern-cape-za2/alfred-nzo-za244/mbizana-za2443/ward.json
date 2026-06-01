@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "ZA2443001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2443001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.854",
+      "lon": "29.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2443010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.999",
+      "lon": "29.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2443011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.008",
+      "lon": "29.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2443012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.943",
+      "lon": "29.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2443013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.899",
+      "lon": "29.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2443014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.023",
+      "lon": "29.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2443015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.109",
+      "lon": "29.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2443016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.087",
+      "lon": "29.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2443017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.912",
+      "lon": "29.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2443018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.873",
+      "lon": "30.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2443019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.965",
+      "lon": "29.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2443002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.723",
+      "lon": "29.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2443020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.927",
+      "lon": "30.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2443021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.938",
+      "lon": "30.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2443022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.973",
+      "lon": "29.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2443023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.046",
+      "lon": "30.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2443024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.078",
+      "lon": "30.163"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2443025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.16",
+      "lon": "30.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2443026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.815",
+      "lon": "29.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA2443027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.751",
+      "lon": "29.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA2443028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.064",
+      "lon": "30.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA2443029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.977",
+      "lon": "30.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2443003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.819",
+      "lon": "29.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA2443030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.93",
+      "lon": "29.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA2443031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.884",
+      "lon": "29.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2443004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.808",
+      "lon": "29.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2443005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.747",
+      "lon": "29.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2443006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.825",
+      "lon": "29.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2443007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.834",
+      "lon": "29.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2443008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.911",
+      "lon": "29.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2443009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2443009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2443",
+      "level": 3,
+      "name": {
+        "local": "EC443",
+        "en": "Mbizana",
+        "slug": "mbizana-za2443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2443",
+        "level": 3,
+        "name": {
+          "local": "EC443",
+          "en": "Mbizana",
+          "slug": "mbizana-za2443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.88",
+      "lon": "29.655"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

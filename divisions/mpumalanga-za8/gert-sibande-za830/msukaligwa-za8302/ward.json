@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "ZA8302001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA8302001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.493",
+      "lon": "29.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA8302010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.373",
+      "lon": "29.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA8302011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.726",
+      "lon": "30.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA8302012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.313",
+      "lon": "30.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA8302013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.314",
+      "lon": "29.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA8302014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.3",
+      "lon": "30.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA8302015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.423",
+      "lon": "30.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA8302016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.539",
+      "lon": "30.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA8302017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.501",
+      "lon": "29.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA8302018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.552",
+      "lon": "30.277"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA8302019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.272",
+      "lon": "30.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA8302002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.498",
+      "lon": "29.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA8302003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.522",
+      "lon": "29.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA8302004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.506",
+      "lon": "29.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA8302005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.514",
+      "lon": "30.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA8302006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.516",
+      "lon": "29.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA8302007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.525",
+      "lon": "29.986"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA8302008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.566",
+      "lon": "29.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA8302009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA8302009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8302",
+      "level": 3,
+      "name": {
+        "local": "MP302",
+        "en": "Msukaligwa",
+        "slug": "msukaligwa-za8302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      },
+      {
+        "id": "ZA830",
+        "level": 2,
+        "name": {
+          "local": "DC30",
+          "en": "Gert Sibande",
+          "slug": "gert-sibande-za830"
+        }
+      },
+      {
+        "id": "ZA8302",
+        "level": 3,
+        "name": {
+          "local": "MP302",
+          "en": "Msukaligwa",
+          "slug": "msukaligwa-za8302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.439",
+      "lon": "29.936"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

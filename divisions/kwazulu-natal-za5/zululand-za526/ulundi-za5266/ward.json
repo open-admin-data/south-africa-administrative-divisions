@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "ZA5266001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5266001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.92",
+      "lon": "31.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5266010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.177",
+      "lon": "31.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5266011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.262",
+      "lon": "31.393"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5266012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.282",
+      "lon": "31.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5266013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.142",
+      "lon": "31.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5266014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.312",
+      "lon": "31.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5266015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.288",
+      "lon": "31.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5266016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.381",
+      "lon": "31.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5266017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.281",
+      "lon": "31.315"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5266018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.33",
+      "lon": "31.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5266019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.313",
+      "lon": "31.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5266002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.007",
+      "lon": "31.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5266020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.313",
+      "lon": "31.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5266021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.385",
+      "lon": "31.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5266022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.289",
+      "lon": "31.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA5266023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.334",
+      "lon": "31.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA5266024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.39",
+      "lon": "31.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5266003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.962",
+      "lon": "31.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5266004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.067",
+      "lon": "31.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5266005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.08",
+      "lon": "31.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5266006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.091",
+      "lon": "31.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5266007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.151",
+      "lon": "31.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5266008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.194",
+      "lon": "31.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5266009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5266009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5266",
+      "level": 3,
+      "name": {
+        "local": "KZN266",
+        "en": "Ulundi",
+        "slug": "ulundi-za5266"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5266",
+        "level": 3,
+        "name": {
+          "local": "KZN266",
+          "en": "Ulundi",
+          "slug": "ulundi-za5266"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.226",
+      "lon": "31.422"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

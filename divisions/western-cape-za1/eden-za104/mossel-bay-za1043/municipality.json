@@ -1,0 +1,56 @@
+{
+  "id": "ZA1043",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC043",
+    "en": "Mossel Bay",
+    "slug": "mossel-bay-za1043"
+  },
+  "code": {
+    "id": "ZA1043",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA104",
+    "level": 2,
+    "name": {
+      "local": "DC4",
+      "en": "Eden",
+      "slug": "eden-za104"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA104",
+      "level": 2,
+      "name": {
+        "local": "DC4",
+        "en": "Eden",
+        "slug": "eden-za104"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.096",
+    "lon": "21.947"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ZA104",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC4",
+    "en": "Eden",
+    "slug": "eden-za104"
+  },
+  "code": {
+    "id": "ZA104",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA1",
+    "level": 1,
+    "name": {
+      "local": "WC",
+      "en": "Western Cape",
+      "slug": "western-cape-za1"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 7,
+    "ward": 85
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-33.877",
+    "lon": "22.313"
+  },
+  "metadata": {},
+  "source": {}
+}

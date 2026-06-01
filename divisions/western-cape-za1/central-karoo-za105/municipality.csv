@@ -1,0 +1,4 @@
+id,name.local,name.en,name.slug,code.id,children_count.ward,geo.lat,geo.lon
+ZA1053,WC053,Beaufort West,beaufort-west-za1053,ZA1053,7,-32.307,22.609
+ZA1051,WC051,Laingsburg,laingsburg-za1051,ZA1051,4,-33.016,20.937
+ZA1052,WC052,Prince Albert,prince-albert-za1052,ZA1052,4,-32.993,22.122

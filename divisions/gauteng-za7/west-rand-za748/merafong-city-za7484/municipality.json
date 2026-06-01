@@ -1,0 +1,56 @@
+{
+  "id": "ZA7484",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "GT484",
+    "en": "Merafong City",
+    "slug": "merafong-city-za7484"
+  },
+  "code": {
+    "id": "ZA7484",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA748",
+    "level": 2,
+    "name": {
+      "local": "DC48",
+      "en": "West Rand",
+      "slug": "west-rand-za748"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    },
+    {
+      "id": "ZA748",
+      "level": 2,
+      "name": {
+        "local": "DC48",
+        "en": "West Rand",
+        "slug": "west-rand-za748"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 28
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.369",
+    "lon": "27.374"
+  },
+  "metadata": {},
+  "source": {}
+}

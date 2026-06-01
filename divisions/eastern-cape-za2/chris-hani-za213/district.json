@@ -1,0 +1,48 @@
+{
+  "id": "ZA213",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC13",
+    "en": "Chris Hani",
+    "slug": "chris-hani-za213"
+  },
+  "code": {
+    "id": "ZA213",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA2",
+    "level": 1,
+    "name": {
+      "local": "EC",
+      "en": "Eastern Cape",
+      "slug": "eastern-cape-za2"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 6,
+    "ward": 110
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-31.861",
+    "lon": "26.563"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,2018 @@
+[
+  {
+    "id": "ZA9367001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9367001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.428",
+      "lon": "28.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9367010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.811",
+      "lon": "28.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9367011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.89",
+      "lon": "28.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9367012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.144",
+      "lon": "29.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9367013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.901",
+      "lon": "28.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9367014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.975",
+      "lon": "28.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9367015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.933",
+      "lon": "28.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9367016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.166",
+      "lon": "28.809"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA9367017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.02",
+      "lon": "28.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA9367018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.977",
+      "lon": "29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA9367019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.056",
+      "lon": "28.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9367002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.52",
+      "lon": "28.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA9367020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.055",
+      "lon": "28.983"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA9367021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.091",
+      "lon": "29.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA9367022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.146",
+      "lon": "28.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA9367023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.114",
+      "lon": "28.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA9367024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.124",
+      "lon": "28.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA9367025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.155",
+      "lon": "28.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA9367026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.145",
+      "lon": "28.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA9367027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.141",
+      "lon": "28.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA9367028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.148",
+      "lon": "28.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA9367029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.177",
+      "lon": "28.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9367003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.464",
+      "lon": "28.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA9367030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.171",
+      "lon": "28.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA9367031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.206",
+      "lon": "28.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA9367032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.183",
+      "lon": "29.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9367004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.649",
+      "lon": "28.854"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9367005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.66",
+      "lon": "28.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9367006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.563",
+      "lon": "28.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9367007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.753",
+      "lon": "28.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9367008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.701",
+      "lon": "28.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9367009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9367009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9367",
+      "level": 3,
+      "name": {
+        "local": "LIM367",
+        "en": "Mogalakwena",
+        "slug": "mogalakwena-za9367"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA936",
+        "level": 2,
+        "name": {
+          "local": "DC36",
+          "en": "Waterberg",
+          "slug": "waterberg-za936"
+        }
+      },
+      {
+        "id": "ZA9367",
+        "level": 3,
+        "name": {
+          "local": "LIM367",
+          "en": "Mogalakwena",
+          "slug": "mogalakwena-za9367"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.832",
+      "lon": "28.625"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

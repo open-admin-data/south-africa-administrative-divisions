@@ -1,0 +1,48 @@
+{
+  "id": "ZA307",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC7",
+    "en": "Pixley ka Seme",
+    "slug": "pixley-ka-seme-za307"
+  },
+  "code": {
+    "id": "ZA307",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA3",
+    "level": 1,
+    "name": {
+      "local": "NC",
+      "en": "Nothern Cape",
+      "slug": "nothern-cape-za3"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 8,
+    "ward": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.211",
+    "lon": "23.04"
+  },
+  "metadata": {},
+  "source": {}
+}

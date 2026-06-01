@@ -1,0 +1,2270 @@
+[
+  {
+    "id": "ZA2157001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2157001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.639",
+      "lon": "28.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2157010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.521",
+      "lon": "28.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2157011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.583",
+      "lon": "28.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2157012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.559",
+      "lon": "28.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2157013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.536",
+      "lon": "28.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2157014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.595",
+      "lon": "28.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2157015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.628",
+      "lon": "28.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2157016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.5",
+      "lon": "28.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2157017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.7",
+      "lon": "28.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2157018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.792",
+      "lon": "28.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2157019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.821",
+      "lon": "28.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2157002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.609",
+      "lon": "28.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2157020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.92",
+      "lon": "28.543"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2157021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.984",
+      "lon": "28.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2157022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.901",
+      "lon": "28.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2157023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.897",
+      "lon": "28.686"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2157024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.981",
+      "lon": "29.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2157025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.951",
+      "lon": "29.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2157026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.777",
+      "lon": "28.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA2157027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.893",
+      "lon": "29.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA2157028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.813",
+      "lon": "28.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA2157029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.784",
+      "lon": "28.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2157003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.604",
+      "lon": "28.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA2157030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.627",
+      "lon": "28.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA2157031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.689",
+      "lon": "28.559"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA2157032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.707",
+      "lon": "28.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA2157033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.665",
+      "lon": "28.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA2157034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.561",
+      "lon": "28.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA2157035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.693",
+      "lon": "28.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA2157036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.877",
+      "lon": "28.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2157004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.62",
+      "lon": "28.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2157005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.606",
+      "lon": "28.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2157006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.595",
+      "lon": "28.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2157007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.597",
+      "lon": "28.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2157008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.572",
+      "lon": "28.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2157009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2157009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2157",
+      "level": 3,
+      "name": {
+        "local": "EC157",
+        "en": "King Sabata Dalindyebo",
+        "slug": "king-sabata-dalindyebo-za2157"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA215",
+        "level": 2,
+        "name": {
+          "local": "DC15",
+          "en": "O.R.Tambo",
+          "slug": "ortambo-za215"
+        }
+      },
+      {
+        "id": "ZA2157",
+        "level": 3,
+        "name": {
+          "local": "EC157",
+          "en": "King Sabata Dalindyebo",
+          "slug": "king-sabata-dalindyebo-za2157"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.58",
+      "lon": "28.805"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

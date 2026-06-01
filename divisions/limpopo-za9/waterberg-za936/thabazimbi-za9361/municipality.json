@@ -1,0 +1,56 @@
+{
+  "id": "ZA9361",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "LIM361",
+    "en": "Thabazimbi",
+    "slug": "thabazimbi-za9361"
+  },
+  "code": {
+    "id": "ZA9361",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA936",
+    "level": 2,
+    "name": {
+      "local": "DC36",
+      "en": "Waterberg",
+      "slug": "waterberg-za936"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA9",
+      "level": 1,
+      "name": {
+        "local": "LIM",
+        "en": "Limpopo",
+        "slug": "limpopo-za9"
+      }
+    },
+    {
+      "id": "ZA936",
+      "level": 2,
+      "name": {
+        "local": "DC36",
+        "en": "Waterberg",
+        "slug": "waterberg-za936"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-24.393",
+    "lon": "27.069"
+  },
+  "metadata": {},
+  "source": {}
+}

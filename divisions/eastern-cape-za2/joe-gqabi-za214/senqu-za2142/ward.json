@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZA2142001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2142001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.376",
+      "lon": "27.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2142010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.527",
+      "lon": "27.363"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2142011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.592",
+      "lon": "27.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2142012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.62",
+      "lon": "27.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2142013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.586",
+      "lon": "27.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2142014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.729",
+      "lon": "27.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2142015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.925",
+      "lon": "27.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2142016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.973",
+      "lon": "27.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2142017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.595",
+      "lon": "27.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2142002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.407",
+      "lon": "27.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2142003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.493",
+      "lon": "27.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2142004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.584",
+      "lon": "27.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2142005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.98",
+      "lon": "27.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2142006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.555",
+      "lon": "27.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2142007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.502",
+      "lon": "27.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2142008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.53",
+      "lon": "27.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2142009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2142009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2142",
+      "level": 3,
+      "name": {
+        "local": "EC142",
+        "en": "Senqu",
+        "slug": "senqu-za2142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA214",
+        "level": 2,
+        "name": {
+          "local": "DC14",
+          "en": "Joe Gqabi",
+          "slug": "joe-gqabi-za214"
+        }
+      },
+      {
+        "id": "ZA2142",
+        "level": 3,
+        "name": {
+          "local": "EC142",
+          "en": "Senqu",
+          "slug": "senqu-za2142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.547",
+      "lon": "27.443"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

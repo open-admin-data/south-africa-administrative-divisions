@@ -1,0 +1,2459 @@
+[
+  {
+    "id": "ZA6403001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6403001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.834",
+      "lon": "26.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6403010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.893",
+      "lon": "26.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6403011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.894",
+      "lon": "26.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6403012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.008",
+      "lon": "26.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6403013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.903",
+      "lon": "26.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6403014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.912",
+      "lon": "26.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6403015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.858",
+      "lon": "26.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA6403016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.838",
+      "lon": "26.654"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA6403017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.83",
+      "lon": "26.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA6403018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.674",
+      "lon": "26.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA6403019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.872",
+      "lon": "26.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6403002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.742",
+      "lon": "26.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA6403020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.967",
+      "lon": "26.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA6403021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.931",
+      "lon": "26.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA6403022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.946",
+      "lon": "26.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA6403023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.943",
+      "lon": "26.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA6403024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.963",
+      "lon": "26.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA6403025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.96",
+      "lon": "26.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA6403026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.978",
+      "lon": "26.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA6403027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.981",
+      "lon": "26.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA6403028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.065",
+      "lon": "26.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA6403029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.92",
+      "lon": "26.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6403003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.868",
+      "lon": "26.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA6403030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.871",
+      "lon": "26.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA6403031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.836",
+      "lon": "26.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA6403032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.862",
+      "lon": "26.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA6403033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.9",
+      "lon": "26.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA6403034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.869",
+      "lon": "26.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA6403035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.854",
+      "lon": "26.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA6403036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.919",
+      "lon": "26.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA6403037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.883",
+      "lon": "26.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA6403038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.852",
+      "lon": "26.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA6403039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.842",
+      "lon": "26.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6403004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.955",
+      "lon": "26.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6403005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.882",
+      "lon": "26.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6403006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.908",
+      "lon": "26.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6403007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.896",
+      "lon": "26.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6403008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.889",
+      "lon": "26.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6403009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6403009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6403",
+      "level": 3,
+      "name": {
+        "local": "NW403",
+        "en": "City of Matlosana",
+        "slug": "city-of-matlosana-za6403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA640",
+        "level": 2,
+        "name": {
+          "local": "DC40",
+          "en": "Dr Kenneth Kaunda",
+          "slug": "dr-kenneth-kaunda-za640"
+        }
+      },
+      {
+        "id": "ZA6403",
+        "level": 3,
+        "name": {
+          "local": "NW403",
+          "en": "City of Matlosana",
+          "slug": "city-of-matlosana-za6403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.885",
+      "lon": "26.608"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "ZA2442001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2442001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.66",
+      "lon": "29.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2442010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.651",
+      "lon": "29.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2442011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.781",
+      "lon": "29.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2442012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.735",
+      "lon": "29.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2442013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.709",
+      "lon": "28.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2442014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.744",
+      "lon": "28.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2442015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.83",
+      "lon": "28.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2442016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.912",
+      "lon": "28.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2442017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.888",
+      "lon": "29.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2442018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.902",
+      "lon": "28.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2442019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.944",
+      "lon": "28.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2442002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.7",
+      "lon": "29.331"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2442020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.016",
+      "lon": "28.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2442021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.953",
+      "lon": "28.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2442022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.866",
+      "lon": "28.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2442023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.761",
+      "lon": "28.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2442024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.666",
+      "lon": "28.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2442025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.989",
+      "lon": "29.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2442026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.676",
+      "lon": "29.446"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA2442027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.84",
+      "lon": "29.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2442003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.746",
+      "lon": "29.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2442004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.785",
+      "lon": "29.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2442005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.749",
+      "lon": "29.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2442006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.693",
+      "lon": "29.197"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2442007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.824",
+      "lon": "29.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2442008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.813",
+      "lon": "29.248"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2442009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2442009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2442",
+      "level": 3,
+      "name": {
+        "local": "EC442",
+        "en": "Umzimvubu",
+        "slug": "umzimvubu-za2442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2442",
+        "level": 3,
+        "name": {
+          "local": "EC442",
+          "en": "Umzimvubu",
+          "slug": "umzimvubu-za2442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.846",
+      "lon": "29.231"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

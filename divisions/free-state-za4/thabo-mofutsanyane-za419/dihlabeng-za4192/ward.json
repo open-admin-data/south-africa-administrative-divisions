@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ZA4192001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4192001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.207",
+      "lon": "28.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA4192010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.264",
+      "lon": "28.296"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA4192011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.246",
+      "lon": "28.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA4192012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.653",
+      "lon": "28.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA4192013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.621",
+      "lon": "28.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA4192014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.456",
+      "lon": "28.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA4192015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.416",
+      "lon": "27.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA4192016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.234",
+      "lon": "28.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA4192017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.342",
+      "lon": "28.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA4192018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.262",
+      "lon": "28.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA4192019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.172",
+      "lon": "28.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4192002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.21",
+      "lon": "28.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA4192020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.565",
+      "lon": "28.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4192003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.222",
+      "lon": "28.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4192004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.192",
+      "lon": "28.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4192005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.193",
+      "lon": "28.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4192006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.194",
+      "lon": "28.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4192007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.192",
+      "lon": "28.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4192008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.217",
+      "lon": "28.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4192009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4192009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4192",
+      "level": 3,
+      "name": {
+        "local": "FS192",
+        "en": "Dihlabeng",
+        "slug": "dihlabeng-za4192"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4192",
+        "level": 3,
+        "name": {
+          "local": "FS192",
+          "en": "Dihlabeng",
+          "slug": "dihlabeng-za4192"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.224",
+      "lon": "28.301"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA5950",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "ETH",
+    "en": "eThekwini",
+    "slug": "ethekwini-za5950"
+  },
+  "code": {
+    "id": "ZA5950",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA595",
+    "level": 2,
+    "name": {
+      "local": "ETH",
+      "en": "eThekwini",
+      "slug": "ethekwini-za595"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA595",
+      "level": 2,
+      "name": {
+        "local": "ETH",
+        "en": "eThekwini",
+        "slug": "ethekwini-za595"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 110
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-29.885",
+    "lon": "30.838"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "ZA832",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC32",
+      "en": "Ehlanzeni",
+      "slug": "ehlanzeni-za832"
+    },
+    "code": {
+      "id": "ZA832",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8",
+      "level": 1,
+      "name": {
+        "local": "MP",
+        "en": "Mpumalanga",
+        "slug": "mpumalanga-za8"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 130
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.993",
+      "lon": "31.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA830",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC30",
+      "en": "Gert Sibande",
+      "slug": "gert-sibande-za830"
+    },
+    "code": {
+      "id": "ZA830",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8",
+      "level": 1,
+      "name": {
+        "local": "MP",
+        "en": "Mpumalanga",
+        "slug": "mpumalanga-za8"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 7,
+      "ward": 127
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.609",
+      "lon": "29.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA831",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC31",
+      "en": "Nkangala",
+      "slug": "nkangala-za831"
+    },
+    "code": {
+      "id": "ZA831",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA8",
+      "level": 1,
+      "name": {
+        "local": "MP",
+        "en": "Mpumalanga",
+        "slug": "mpumalanga-za8"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA8",
+        "level": 1,
+        "name": {
+          "local": "MP",
+          "en": "Mpumalanga",
+          "slug": "mpumalanga-za8"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 6,
+      "ward": 143
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.643",
+      "lon": "29.839"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "ZA4203001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4203001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.305",
+      "lon": "27.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA4203010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.917",
+      "lon": "27.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA4203011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.927",
+      "lon": "27.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA4203012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.906",
+      "lon": "27.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA4203013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.927",
+      "lon": "27.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA4203014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.952",
+      "lon": "27.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA4203015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.96",
+      "lon": "27.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA4203016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.205",
+      "lon": "27.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA4203017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.239",
+      "lon": "27.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA4203018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.684",
+      "lon": "27.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4203002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.285",
+      "lon": "27.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4203003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.261",
+      "lon": "27.968"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4203004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.273",
+      "lon": "27.982"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4203005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.26",
+      "lon": "27.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4203006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.921",
+      "lon": "27.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4203007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.902",
+      "lon": "27.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4203008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.316",
+      "lon": "27.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4203009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4203009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4203",
+      "level": 3,
+      "name": {
+        "local": "FS203",
+        "en": "Ngwathe",
+        "slug": "ngwathe-za4203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA420",
+        "level": 2,
+        "name": {
+          "local": "DC20",
+          "en": "Fezile Dabi",
+          "slug": "fezile-dabi-za420"
+        }
+      },
+      {
+        "id": "ZA4203",
+        "level": 3,
+        "name": {
+          "local": "FS203",
+          "en": "Ngwathe",
+          "slug": "ngwathe-za4203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.921",
+      "lon": "27.485"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

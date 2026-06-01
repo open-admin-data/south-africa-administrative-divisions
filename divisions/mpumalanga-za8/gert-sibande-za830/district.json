@@ -1,0 +1,48 @@
+{
+  "id": "ZA830",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC30",
+    "en": "Gert Sibande",
+    "slug": "gert-sibande-za830"
+  },
+  "code": {
+    "id": "ZA830",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA8",
+    "level": 1,
+    "name": {
+      "local": "MP",
+      "en": "Mpumalanga",
+      "slug": "mpumalanga-za8"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA8",
+      "level": 1,
+      "name": {
+        "local": "MP",
+        "en": "Mpumalanga",
+        "slug": "mpumalanga-za8"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 7,
+    "ward": 127
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.609",
+    "lon": "29.642"
+  },
+  "metadata": {},
+  "source": {}
+}

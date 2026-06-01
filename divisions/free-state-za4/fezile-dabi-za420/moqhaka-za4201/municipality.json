@@ -1,0 +1,56 @@
+{
+  "id": "ZA4201",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "FS201",
+    "en": "Moqhaka",
+    "slug": "moqhaka-za4201"
+  },
+  "code": {
+    "id": "ZA4201",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA420",
+    "level": 2,
+    "name": {
+      "local": "DC20",
+      "en": "Fezile Dabi",
+      "slug": "fezile-dabi-za420"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    {
+      "id": "ZA420",
+      "level": 2,
+      "name": {
+        "local": "DC20",
+        "en": "Fezile Dabi",
+        "slug": "fezile-dabi-za420"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 23
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.568",
+    "lon": "27.205"
+  },
+  "metadata": {},
+  "source": {}
+}

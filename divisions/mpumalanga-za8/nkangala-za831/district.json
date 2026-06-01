@@ -1,0 +1,48 @@
+{
+  "id": "ZA831",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC31",
+    "en": "Nkangala",
+    "slug": "nkangala-za831"
+  },
+  "code": {
+    "id": "ZA831",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA8",
+    "level": 1,
+    "name": {
+      "local": "MP",
+      "en": "Mpumalanga",
+      "slug": "mpumalanga-za8"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA8",
+      "level": 1,
+      "name": {
+        "local": "MP",
+        "en": "Mpumalanga",
+        "slug": "mpumalanga-za8"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 6,
+    "ward": 143
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-25.643",
+    "lon": "29.839"
+  },
+  "metadata": {},
+  "source": {}
+}

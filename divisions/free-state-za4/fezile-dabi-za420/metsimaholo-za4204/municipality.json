@@ -1,0 +1,56 @@
+{
+  "id": "ZA4204",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "FS204",
+    "en": "Metsimaholo",
+    "slug": "metsimaholo-za4204"
+  },
+  "code": {
+    "id": "ZA4204",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA420",
+    "level": 2,
+    "name": {
+      "local": "DC20",
+      "en": "Fezile Dabi",
+      "slug": "fezile-dabi-za420"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    },
+    {
+      "id": "ZA420",
+      "level": 2,
+      "name": {
+        "local": "DC20",
+        "en": "Fezile Dabi",
+        "slug": "fezile-dabi-za420"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.928",
+    "lon": "28.031"
+  },
+  "metadata": {},
+  "source": {}
+}

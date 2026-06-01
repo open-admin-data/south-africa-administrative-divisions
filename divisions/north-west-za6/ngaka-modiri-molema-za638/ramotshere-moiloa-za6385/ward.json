@@ -1,0 +1,1199 @@
+[
+  {
+    "id": "ZA6385001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6385001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.861",
+      "lon": "26.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6385010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.457",
+      "lon": "25.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6385011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.482",
+      "lon": "25.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6385012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.49",
+      "lon": "25.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6385013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.451",
+      "lon": "25.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6385014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.5",
+      "lon": "25.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6385015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.563",
+      "lon": "26.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA6385016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.591",
+      "lon": "26.002"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA6385017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.247",
+      "lon": "26.224"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA6385018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.372",
+      "lon": "25.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA6385019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.623",
+      "lon": "26.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6385002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-24.966",
+      "lon": "25.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6385003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.105",
+      "lon": "25.914"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6385004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.252",
+      "lon": "25.945"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6385005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.208",
+      "lon": "25.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6385006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.357",
+      "lon": "25.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6385007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.313",
+      "lon": "26.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6385008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.367",
+      "lon": "26.076"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6385009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6385009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6385",
+      "level": 3,
+      "name": {
+        "local": "NW385",
+        "en": "Ramotshere Moiloa",
+        "slug": "ramotshere-moiloa-za6385"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA638",
+        "level": 2,
+        "name": {
+          "local": "DC38",
+          "en": "Ngaka Modiri Molema",
+          "slug": "ngaka-modiri-molema-za638"
+        }
+      },
+      {
+        "id": "ZA6385",
+        "level": 3,
+        "name": {
+          "local": "NW385",
+          "en": "Ramotshere Moiloa",
+          "slug": "ramotshere-moiloa-za6385"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.401",
+      "lon": "25.892"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

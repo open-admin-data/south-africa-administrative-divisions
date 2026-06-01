@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZA9353001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA9353001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.54",
+      "lon": "29.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA9353010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.389",
+      "lon": "29.295"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA9353011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.352",
+      "lon": "29.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA9353012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.297",
+      "lon": "29.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA9353013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.302",
+      "lon": "29.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA9353014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.36",
+      "lon": "29.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA9353015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.521",
+      "lon": "29.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA9353016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.474",
+      "lon": "29.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA9353002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.511",
+      "lon": "29.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA9353003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.444",
+      "lon": "29.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA9353004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.455",
+      "lon": "29.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA9353005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.475",
+      "lon": "29.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA9353006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.516",
+      "lon": "29.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA9353007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.485",
+      "lon": "29.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA9353008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.449",
+      "lon": "29.676"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA9353009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA9353009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA9353",
+      "level": 3,
+      "name": {
+        "local": "LIM353",
+        "en": "Molemole",
+        "slug": "molemole-za9353"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA9",
+        "level": 1,
+        "name": {
+          "local": "LIM",
+          "en": "Limpopo",
+          "slug": "limpopo-za9"
+        }
+      },
+      {
+        "id": "ZA935",
+        "level": 2,
+        "name": {
+          "local": "DC35",
+          "en": "Capricorn",
+          "slug": "capricorn-za935"
+        }
+      },
+      {
+        "id": "ZA9353",
+        "level": 3,
+        "name": {
+          "local": "LIM353",
+          "en": "Molemole",
+          "slug": "molemole-za9353"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-23.488",
+      "lon": "29.718"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

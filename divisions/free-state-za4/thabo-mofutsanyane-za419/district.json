@@ -1,0 +1,48 @@
+{
+  "id": "ZA419",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC19",
+    "en": "Thabo Mofutsanyane",
+    "slug": "thabo-mofutsanyane-za419"
+  },
+  "code": {
+    "id": "ZA419",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA4",
+    "level": 1,
+    "name": {
+      "local": "FS",
+      "en": "Free State",
+      "slug": "free-state-za4"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA4",
+      "level": 1,
+      "name": {
+        "local": "FS",
+        "en": "Free State",
+        "slug": "free-state-za4"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 6,
+    "ward": 98
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.289",
+    "lon": "28.378"
+  },
+  "metadata": {},
+  "source": {}
+}

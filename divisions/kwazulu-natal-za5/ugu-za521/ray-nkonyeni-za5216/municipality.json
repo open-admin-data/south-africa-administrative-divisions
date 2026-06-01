@@ -1,0 +1,56 @@
+{
+  "id": "ZA5216",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN216",
+    "en": "Ray Nkonyeni",
+    "slug": "ray-nkonyeni-za5216"
+  },
+  "code": {
+    "id": "ZA5216",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA521",
+    "level": 2,
+    "name": {
+      "local": "DC21",
+      "en": "Ugu",
+      "slug": "ugu-za521"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA521",
+      "level": 2,
+      "name": {
+        "local": "DC21",
+        "en": "Ugu",
+        "slug": "ugu-za521"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 36
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.81",
+    "lon": "30.201"
+  },
+  "metadata": {},
+  "source": {}
+}

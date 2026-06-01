@@ -1,0 +1,1640 @@
+[
+  {
+    "id": "ZA2441001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2441001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.257",
+      "lon": "28.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2441010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.355",
+      "lon": "28.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2441011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.217",
+      "lon": "28.615"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2441012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.238",
+      "lon": "28.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2441013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.219",
+      "lon": "28.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2441014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.329",
+      "lon": "28.351"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2441015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.416",
+      "lon": "28.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2441016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.307",
+      "lon": "28.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2441017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.425",
+      "lon": "28.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2441018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.54",
+      "lon": "28.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2441019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.339",
+      "lon": "28.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2441002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.266",
+      "lon": "28.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2441020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.346",
+      "lon": "28.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2441021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.558",
+      "lon": "29.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2441022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.617",
+      "lon": "28.888"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2441023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.516",
+      "lon": "28.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2441024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.598",
+      "lon": "28.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2441025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.268",
+      "lon": "28.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2441026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.383",
+      "lon": "28.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2441003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.287",
+      "lon": "28.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2441004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.201",
+      "lon": "28.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2441005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.255",
+      "lon": "29.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2441006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.286",
+      "lon": "28.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2441007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.126",
+      "lon": "28.805"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2441008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.232",
+      "lon": "28.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2441009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2441009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2441",
+      "level": 3,
+      "name": {
+        "local": "EC441",
+        "en": "Matatiele",
+        "slug": "matatiele-za2441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA244",
+        "level": 2,
+        "name": {
+          "local": "DC44",
+          "en": "Alfred Nzo",
+          "slug": "alfred-nzo-za244"
+        }
+      },
+      {
+        "id": "ZA2441",
+        "level": 3,
+        "name": {
+          "local": "EC441",
+          "en": "Matatiele",
+          "slug": "matatiele-za2441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.153",
+      "lon": "28.957"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

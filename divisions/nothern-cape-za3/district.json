@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ZA309",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC9",
+      "en": "Frances Baard",
+      "slug": "frances-baard-za309"
+    },
+    "code": {
+      "id": "ZA309",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 4,
+      "ward": 55
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.33",
+      "lon": "24.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA345",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC45",
+      "en": "John Taolo Gaetsewe",
+      "slug": "john-taolo-gaetsewe-za345"
+    },
+    "code": {
+      "id": "ZA345",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 3,
+      "ward": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.986",
+      "lon": "22.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA306",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC6",
+      "en": "Namakwa",
+      "slug": "namakwa-za306"
+    },
+    "code": {
+      "id": "ZA306",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 6,
+      "ward": 30
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.489",
+      "lon": "19.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA307",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC7",
+      "en": "Pixley ka Seme",
+      "slug": "pixley-ka-seme-za307"
+    },
+    "code": {
+      "id": "ZA307",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 8,
+      "ward": 42
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.211",
+      "lon": "23.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA308",
+    "level": 2,
+    "level_name": {
+      "local": "District",
+      "en": "District"
+    },
+    "name": {
+      "local": "DC8",
+      "en": "Z F Mgcawu",
+      "slug": "z-f-mgcawu-za308"
+    },
+    "code": {
+      "id": "ZA308",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3",
+      "level": 1,
+      "name": {
+        "local": "NC",
+        "en": "Nothern Cape",
+        "slug": "nothern-cape-za3"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      }
+    ],
+    "children_count": {
+      "municipality": 5,
+      "ward": 41
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.398",
+      "lon": "21.335"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

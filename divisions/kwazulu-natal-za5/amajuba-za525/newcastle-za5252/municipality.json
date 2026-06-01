@@ -1,0 +1,56 @@
+{
+  "id": "ZA5252",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN252",
+    "en": "Newcastle",
+    "slug": "newcastle-za5252"
+  },
+  "code": {
+    "id": "ZA5252",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA525",
+    "level": 2,
+    "name": {
+      "local": "DC25",
+      "en": "Amajuba",
+      "slug": "amajuba-za525"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA525",
+      "level": 2,
+      "name": {
+        "local": "DC25",
+        "en": "Amajuba",
+        "slug": "amajuba-za525"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 34
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-27.696",
+    "lon": "29.873"
+  },
+  "metadata": {},
+  "source": {}
+}

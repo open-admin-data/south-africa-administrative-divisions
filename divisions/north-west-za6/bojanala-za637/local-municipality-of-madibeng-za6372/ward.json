@@ -1,0 +1,2585 @@
+[
+  {
+    "id": "ZA6372001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA6372001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.198",
+      "lon": "27.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA6372010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.542",
+      "lon": "27.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA6372011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.467",
+      "lon": "27.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA6372012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.492",
+      "lon": "27.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA6372013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.605",
+      "lon": "27.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA6372014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.469",
+      "lon": "27.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA6372015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.55",
+      "lon": "28.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA6372016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.542",
+      "lon": "28.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA6372017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.608",
+      "lon": "27.965"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA6372018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.614",
+      "lon": "27.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA6372019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.649",
+      "lon": "27.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA6372002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.341",
+      "lon": "27.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA6372020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.599",
+      "lon": "27.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA6372021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.65",
+      "lon": "27.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA6372022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.621",
+      "lon": "27.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA6372023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.635",
+      "lon": "27.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA6372024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.47",
+      "lon": "27.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA6372025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.658",
+      "lon": "27.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA6372026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.691",
+      "lon": "27.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA6372027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.736",
+      "lon": "27.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA6372028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.721",
+      "lon": "27.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA6372029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.8",
+      "lon": "27.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA6372003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.456",
+      "lon": "27.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA6372030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.734",
+      "lon": "27.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA6372031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.786",
+      "lon": "27.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA6372032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.672",
+      "lon": "27.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA6372033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.7",
+      "lon": "27.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA6372034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.361",
+      "lon": "27.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA6372035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.545",
+      "lon": "27.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA6372036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.479",
+      "lon": "28.005"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA6372037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.5",
+      "lon": "27.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA6372038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.505",
+      "lon": "27.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA6372039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.597",
+      "lon": "27.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA6372004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.434",
+      "lon": "27.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372040",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "40",
+      "en": "40",
+      "slug": "40"
+    },
+    "code": {
+      "id": "ZA6372040",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.616",
+      "lon": "27.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372041",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "41",
+      "en": "41",
+      "slug": "41"
+    },
+    "code": {
+      "id": "ZA6372041",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.538",
+      "lon": "28.009"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA6372005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.432",
+      "lon": "27.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA6372006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.444",
+      "lon": "27.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA6372007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.74",
+      "lon": "27.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA6372008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.451",
+      "lon": "28.003"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA6372009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA6372009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA6372",
+      "level": 3,
+      "name": {
+        "local": "NW372",
+        "en": "Local Municipality of Madibeng",
+        "slug": "local-municipality-of-madibeng-za6372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA6",
+        "level": 1,
+        "name": {
+          "local": "NW",
+          "en": "North West",
+          "slug": "north-west-za6"
+        }
+      },
+      {
+        "id": "ZA637",
+        "level": 2,
+        "name": {
+          "local": "DC37",
+          "en": "Bojanala",
+          "slug": "bojanala-za637"
+        }
+      },
+      {
+        "id": "ZA6372",
+        "level": 3,
+        "name": {
+          "local": "NW372",
+          "en": "Local Municipality of Madibeng",
+          "slug": "local-municipality-of-madibeng-za6372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.475",
+      "lon": "27.863"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "ZA1013",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC013",
+    "en": "Bergrivier",
+    "slug": "bergrivier-za1013"
+  },
+  "code": {
+    "id": "ZA1013",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA101",
+    "level": 2,
+    "name": {
+      "local": "DC1",
+      "en": "West Coast",
+      "slug": "west-coast-za101"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA101",
+      "level": 2,
+      "name": {
+        "local": "DC1",
+        "en": "West Coast",
+        "slug": "west-coast-za101"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-32.811",
+    "lon": "18.585"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "ZA4191001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4191001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.659",
+      "lon": "27.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA4191010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.883",
+      "lon": "27.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA4191011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.909",
+      "lon": "27.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA4191012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.906",
+      "lon": "27.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA4191013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.907",
+      "lon": "27.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA4191014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.899",
+      "lon": "27.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA4191015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.754",
+      "lon": "27.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA4191016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.894",
+      "lon": "27.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA4191017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.901",
+      "lon": "27.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4191002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.681",
+      "lon": "27.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4191003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.475",
+      "lon": "27.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4191004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.335",
+      "lon": "27.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA4191005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.341",
+      "lon": "27.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA4191006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.327",
+      "lon": "27.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA4191007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.345",
+      "lon": "27.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA4191008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.902",
+      "lon": "27.569"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA4191009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4191",
+      "level": 3,
+      "name": {
+        "local": "FS191",
+        "en": "Setsoto",
+        "slug": "setsoto-za4191"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      },
+      {
+        "id": "ZA4191",
+        "level": 3,
+        "name": {
+          "local": "FS191",
+          "en": "Setsoto",
+          "slug": "setsoto-za4191"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.989",
+      "lon": "27.624"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

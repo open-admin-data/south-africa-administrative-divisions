@@ -1,0 +1,72 @@
+# South Africa Administrative Divisions
+
+> Open dataset of South Africa's administrative hierarchy:
+> 9 provinces, 52 districts, 213 municipalitys, 4,392 wards.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total provinces: 9
+- Total districts: 52
+- Total municipalitys: 213
+- Total wards: 4,392
+- Coordinates: included (all levels)
+- Last updated: 2026-06-01
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All provinces (JSON)](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/data/all-province.json)
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/data/all-district.json)
+- [All municipalitys (JSON)](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/data/all-municipality.json)
+- [All wards (JSON)](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/data/all-ward.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/data/schema.json)
+
+## Browse by Province
+
+- [Eastern Cape](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/eastern-cape-za2/) — 8 districts, 33 municipalitys, 705 wards
+- [Free State](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/free-state-za4/) — 5 districts, 19 municipalitys, 309 wards
+- [Gauteng](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/gauteng-za7/) — 5 districts, 9 municipalitys, 529 wards
+- [KwaZulu-Natal](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/kwazulu-natal-za5/) — 11 districts, 44 municipalitys, 870 wards
+- [Limpopo](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/limpopo-za9/) — 5 districts, 22 municipalitys, 566 wards
+- [Mpumalanga](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/mpumalanga-za8/) — 3 districts, 17 municipalitys, 400 wards
+- [North West](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/north-west-za6/) — 4 districts, 18 municipalitys, 407 wards
+- [Nothern Cape](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/nothern-cape-za3/) — 5 districts, 26 municipalitys, 204 wards
+- [Western Cape](https://github.com/open-admin-data/south-africa-administrative-divisions/tree/main/divisions/western-cape-za1/) — 6 districts, 25 municipalitys, 402 wards
+
+## Per-Province Full Data
+
+- [Eastern Cape](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/eastern-cape-za2.txt)
+- [Free State](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/free-state-za4.txt)
+- [Gauteng](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/gauteng-za7.txt)
+- [KwaZulu-Natal](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/kwazulu-natal-za5.txt)
+- [Limpopo](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/limpopo-za9.txt)
+- [Mpumalanga](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/mpumalanga-za8.txt)
+- [North West](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/north-west-za6.txt)
+- [Nothern Cape](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/nothern-cape-za3.txt)
+- [Western Cape](https://raw.githubusercontent.com/open-admin-data/south-africa-administrative-divisions/main/docs/llms-full/western-cape-za1.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (province), 2 (district), 3 (municipality), 4 (ward)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+South Africa Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/south-africa-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

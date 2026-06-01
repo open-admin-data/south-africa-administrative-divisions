@@ -1,0 +1,338 @@
+[
+  {
+    "id": "ZA2136",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC136",
+      "en": "Emalahleni",
+      "slug": "emalahleni-za2136"
+    },
+    "code": {
+      "id": "ZA2136",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA213",
+      "level": 2,
+      "name": {
+        "local": "DC13",
+        "en": "Chris Hani",
+        "slug": "chris-hani-za213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.586",
+      "lon": "27.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC137",
+      "en": "Engcobo",
+      "slug": "engcobo-za2137"
+    },
+    "code": {
+      "id": "ZA2137",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA213",
+      "level": 2,
+      "name": {
+        "local": "DC13",
+        "en": "Chris Hani",
+        "slug": "chris-hani-za213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.707",
+      "lon": "28.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2139",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC139",
+      "en": "Enoch Mgijima",
+      "slug": "enoch-mgijima-za2139"
+    },
+    "code": {
+      "id": "ZA2139",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA213",
+      "level": 2,
+      "name": {
+        "local": "DC13",
+        "en": "Chris Hani",
+        "slug": "chris-hani-za213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 34
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.805",
+      "lon": "26.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2135",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC135",
+      "en": "Intsika Yethu",
+      "slug": "intsika-yethu-za2135"
+    },
+    "code": {
+      "id": "ZA2135",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA213",
+      "level": 2,
+      "name": {
+        "local": "DC13",
+        "en": "Chris Hani",
+        "slug": "chris-hani-za213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.992",
+      "lon": "27.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2131",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC131",
+      "en": "Inxuba Yethemba",
+      "slug": "inxuba-yethemba-za2131"
+    },
+    "code": {
+      "id": "ZA2131",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA213",
+      "level": 2,
+      "name": {
+        "local": "DC13",
+        "en": "Chris Hani",
+        "slug": "chris-hani-za213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.864",
+      "lon": "25.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2138",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "EC138",
+      "en": "Sakhisizwe",
+      "slug": "sakhisizwe-za2138"
+    },
+    "code": {
+      "id": "ZA2138",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA213",
+      "level": 2,
+      "name": {
+        "local": "DC13",
+        "en": "Chris Hani",
+        "slug": "chris-hani-za213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.468",
+      "lon": "27.784"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

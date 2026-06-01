@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ZA3092",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC092",
+      "en": "Dikgatlong",
+      "slug": "dikgatlong-za3092"
+    },
+    "code": {
+      "id": "ZA3092",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA309",
+      "level": 2,
+      "name": {
+        "local": "DC9",
+        "en": "Frances Baard",
+        "slug": "frances-baard-za309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.196",
+      "lon": "24.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3093",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC093",
+      "en": "Magareng",
+      "slug": "magareng-za3093"
+    },
+    "code": {
+      "id": "ZA3093",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA309",
+      "level": 2,
+      "name": {
+        "local": "DC9",
+        "en": "Frances Baard",
+        "slug": "frances-baard-za309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.175",
+      "lon": "24.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3094",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC094",
+      "en": "Phokwane",
+      "slug": "phokwane-za3094"
+    },
+    "code": {
+      "id": "ZA3094",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA309",
+      "level": 2,
+      "name": {
+        "local": "DC9",
+        "en": "Frances Baard",
+        "slug": "frances-baard-za309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.799",
+      "lon": "24.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3091",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "NC091",
+      "en": "Sol Plaatjie",
+      "slug": "sol-plaatjie-za3091"
+    },
+    "code": {
+      "id": "ZA3091",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA309",
+      "level": 2,
+      "name": {
+        "local": "DC9",
+        "en": "Frances Baard",
+        "slug": "frances-baard-za309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA309",
+        "level": 2,
+        "name": {
+          "local": "DC9",
+          "en": "Frances Baard",
+          "slug": "frances-baard-za309"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 33
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.737",
+      "lon": "24.466"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

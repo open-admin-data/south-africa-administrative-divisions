@@ -1,0 +1,394 @@
+# Nothern Cape — South Africa Administrative Divisions
+
+> 5 districts, 26 municipalitys, 204 wards
+> Code: ZA3
+> Coordinates: -28.855, 22.021
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Districts
+
+### DC9 (Frances Baard)
+
+Code: ZA309, Coordinates: -28.33, 24.376
+Municipalitys: 4, Wards: 55
+
+#### NC092 (Dikgatlong)
+
+Code: ZA3092, Coordinates: -28.196, 24.255
+
+Wards:
+- 1 [ZA3092001]
+- 2 [ZA3092002]
+- 3 [ZA3092003]
+- 4 [ZA3092004]
+- 5 [ZA3092005]
+- 6 [ZA3092006]
+- 7 [ZA3092007]
+
+#### NC093 (Magareng)
+
+Code: ZA3093, Coordinates: -28.175, 24.804
+
+Wards:
+- 1 [ZA3093001]
+- 2 [ZA3093002]
+- 3 [ZA3093003]
+- 4 [ZA3093004]
+- 5 [ZA3093005]
+
+#### NC094 (Phokwane)
+
+Code: ZA3094, Coordinates: -27.799, 24.811
+
+Wards:
+- 1 [ZA3094001]
+- 10 [ZA3094010]
+- 2 [ZA3094002]
+- 3 [ZA3094003]
+- 4 [ZA3094004]
+- 5 [ZA3094005]
+- 6 [ZA3094006]
+- 7 [ZA3094007]
+- 8 [ZA3094008]
+- 9 [ZA3094009]
+
+#### NC091 (Sol Plaatjie)
+
+Code: ZA3091, Coordinates: -28.737, 24.466
+
+Wards:
+- 1 [ZA3091001]
+- 10 [ZA3091010]
+- 11 [ZA3091011]
+- 12 [ZA3091012]
+- 13 [ZA3091013]
+- 14 [ZA3091014]
+- 15 [ZA3091015]
+- 16 [ZA3091016]
+- 17 [ZA3091017]
+- 18 [ZA3091018]
+- 19 [ZA3091019]
+- 2 [ZA3091002]
+- 20 [ZA3091020]
+- 21 [ZA3091021]
+- 22 [ZA3091022]
+- 23 [ZA3091023]
+- 24 [ZA3091024]
+- 25 [ZA3091025]
+- 26 [ZA3091026]
+- 27 [ZA3091027]
+- 28 [ZA3091028]
+- 29 [ZA3091029]
+- 3 [ZA3091003]
+- 30 [ZA3091030]
+- 31 [ZA3091031]
+- 32 [ZA3091032]
+- 33 [ZA3091033]
+- 4 [ZA3091004]
+- 5 [ZA3091005]
+- 6 [ZA3091006]
+- 7 [ZA3091007]
+- 8 [ZA3091008]
+- 9 [ZA3091009]
+
+### DC45 (John Taolo Gaetsewe)
+
+Code: ZA345, Coordinates: -26.986, 22.995
+Municipalitys: 3, Wards: 36
+
+#### NC452 (Ga-Segonyana)
+
+Code: ZA3452, Coordinates: -27.549, 23.513
+
+Wards:
+- 1 [ZA3452001]
+- 10 [ZA3452010]
+- 11 [ZA3452011]
+- 12 [ZA3452012]
+- 13 [ZA3452013]
+- 14 [ZA3452014]
+- 2 [ZA3452002]
+- 3 [ZA3452003]
+- 4 [ZA3452004]
+- 5 [ZA3452005]
+- 6 [ZA3452006]
+- 7 [ZA3452007]
+- 8 [ZA3452008]
+- 9 [ZA3452009]
+
+#### NC453 (Gamagara)
+
+Code: ZA3453, Coordinates: -27.672, 22.979
+
+Wards:
+- 1 [ZA3453001]
+- 2 [ZA3453002]
+- 3 [ZA3453003]
+- 4 [ZA3453004]
+- 5 [ZA3453005]
+- 6 [ZA3453006]
+- 7 [ZA3453007]
+
+#### NC451 (Joe Morolong)
+
+Code: ZA3451, Coordinates: -26.768, 22.672
+
+Wards:
+- 1 [ZA3451001]
+- 10 [ZA3451010]
+- 11 [ZA3451011]
+- 12 [ZA3451012]
+- 13 [ZA3451013]
+- 14 [ZA3451014]
+- 15 [ZA3451015]
+- 2 [ZA3451002]
+- 3 [ZA3451003]
+- 4 [ZA3451004]
+- 5 [ZA3451005]
+- 6 [ZA3451006]
+- 7 [ZA3451007]
+- 8 [ZA3451008]
+- 9 [ZA3451009]
+
+### DC6 (Namakwa)
+
+Code: ZA306, Coordinates: -30.489, 19.942
+Municipalitys: 6, Wards: 30
+
+#### NC065 (Hantam)
+
+Code: ZA3065, Coordinates: -31.136, 19.663
+
+Wards:
+- 1 [ZA3065001]
+- 2 [ZA3065002]
+- 3 [ZA3065003]
+- 4 [ZA3065004]
+- 5 [ZA3065005]
+
+#### NC064 (Kamiesberg)
+
+Code: ZA3064, Coordinates: -30.504, 17.89
+
+Wards:
+- 1 [ZA3064001]
+- 2 [ZA3064002]
+- 3 [ZA3064003]
+- 4 [ZA3064004]
+
+#### NC066 (Karoo Hoogland)
+
+Code: ZA3066, Coordinates: -31.671, 21.268
+
+Wards:
+- 1 [ZA3066001]
+- 2 [ZA3066002]
+- 3 [ZA3066003]
+- 4 [ZA3066004]
+
+#### NC067 (Khâi-Ma)
+
+Code: ZA3067, Coordinates: -29.495, 19.267
+
+Wards:
+- 1 [ZA3067001]
+- 2 [ZA3067002]
+- 3 [ZA3067003]
+- 4 [ZA3067004]
+
+#### NC062 (Nama Khoi)
+
+Code: ZA3062, Coordinates: -29.391, 18.102
+
+Wards:
+- 1 [ZA3062001]
+- 2 [ZA3062002]
+- 3 [ZA3062003]
+- 4 [ZA3062004]
+- 5 [ZA3062005]
+- 6 [ZA3062006]
+- 7 [ZA3062007]
+- 8 [ZA3062008]
+- 9 [ZA3062009]
+
+#### NC061 (Richtersveld)
+
+Code: ZA3061, Coordinates: -28.774, 16.971
+
+Wards:
+- 1 [ZA3061001]
+- 2 [ZA3061002]
+- 3 [ZA3061003]
+- 4 [ZA3061004]
+
+### DC7 (Pixley ka Seme)
+
+Code: ZA307, Coordinates: -30.211, 23.04
+Municipalitys: 8, Wards: 42
+
+#### NC073 (Emthanjeni)
+
+Code: ZA3073, Coordinates: -30.692, 23.762
+
+Wards:
+- 1 [ZA3073001]
+- 2 [ZA3073002]
+- 3 [ZA3073003]
+- 4 [ZA3073004]
+- 5 [ZA3073005]
+- 6 [ZA3073006]
+- 7 [ZA3073007]
+- 8 [ZA3073008]
+
+#### NC074 (Kareeberg)
+
+Code: ZA3074, Coordinates: -30.61, 22.192
+
+Wards:
+- 1 [ZA3074001]
+- 2 [ZA3074002]
+- 3 [ZA3074003]
+- 4 [ZA3074004]
+
+#### NC075 (Renosterberg)
+
+Code: ZA3075, Coordinates: -30.285, 24.407
+
+Wards:
+- 1 [ZA3075001]
+- 2 [ZA3075002]
+- 3 [ZA3075003]
+- 4 [ZA3075004]
+
+#### NC078 (Siyancuma)
+
+Code: ZA3078, Coordinates: -29.052, 23.445
+
+Wards:
+- 1 [ZA3078001]
+- 2 [ZA3078002]
+- 3 [ZA3078003]
+- 4 [ZA3078004]
+- 5 [ZA3078005]
+- 6 [ZA3078006]
+- 7 [ZA3078007]
+
+#### NC077 (Siyathemba)
+
+Code: ZA3077, Coordinates: -29.592, 22.52
+
+Wards:
+- 1 [ZA3077001]
+- 2 [ZA3077002]
+- 3 [ZA3077003]
+- 4 [ZA3077004]
+- 5 [ZA3077005]
+
+#### NC076 (Thembelihle)
+
+Code: ZA3076, Coordinates: -29.641, 23.782
+
+Wards:
+- 1 [ZA3076001]
+- 2 [ZA3076002]
+- 3 [ZA3076003]
+- 4 [ZA3076004]
+
+#### NC071 (Ubuntu)
+
+Code: ZA3071, Coordinates: -31.402, 23.141
+
+Wards:
+- 1 [ZA3071001]
+- 2 [ZA3071002]
+- 3 [ZA3071003]
+- 4 [ZA3071004]
+
+#### NC072 (Umsobomvu)
+
+Code: ZA3072, Coordinates: -30.823, 25.08
+
+Wards:
+- 1 [ZA3072001]
+- 2 [ZA3072002]
+- 3 [ZA3072003]
+- 4 [ZA3072004]
+- 5 [ZA3072005]
+- 6 [ZA3072006]
+
+### DC8 (Z F Mgcawu)
+
+Code: ZA308, Coordinates: -27.398, 21.335
+Municipalitys: 5, Wards: 41
+
+#### NC087 (Dawid Kruiper)
+
+Code: ZA3087, Coordinates: -26.739, 20.315
+
+Wards:
+- 1 [ZA3087001]
+- 10 [ZA3087010]
+- 11 [ZA3087011]
+- 12 [ZA3087012]
+- 13 [ZA3087013]
+- 14 [ZA3087014]
+- 15 [ZA3087015]
+- 16 [ZA3087016]
+- 2 [ZA3087002]
+- 3 [ZA3087003]
+- 4 [ZA3087004]
+- 5 [ZA3087005]
+- 6 [ZA3087006]
+- 7 [ZA3087007]
+- 8 [ZA3087008]
+- 9 [ZA3087009]
+
+#### NC082 (Kai Garib)
+
+Code: ZA3082, Coordinates: -28.884, 20.473
+
+Wards:
+- 1 [ZA3082001]
+- 10 [ZA3082010]
+- 2 [ZA3082002]
+- 3 [ZA3082003]
+- 4 [ZA3082004]
+- 5 [ZA3082005]
+- 6 [ZA3082006]
+- 7 [ZA3082007]
+- 8 [ZA3082008]
+- 9 [ZA3082009]
+
+#### NC086 (Kgatelopele)
+
+Code: ZA3086, Coordinates: -28.233, 23.64
+
+Wards:
+- 1 [ZA3086001]
+- 2 [ZA3086002]
+- 3 [ZA3086003]
+- 4 [ZA3086004]
+
+#### NC084 (Kheis)
+
+Code: ZA3084, Coordinates: -29.213, 21.583
+
+Wards:
+- 1 [ZA3084001]
+- 2 [ZA3084002]
+- 3 [ZA3084003]
+- 4 [ZA3084004]
+
+#### NC085 (Tsantsabane)
+
+Code: ZA3085, Coordinates: -27.9, 22.294
+
+Wards:
+- 1 [ZA3085001]
+- 2 [ZA3085002]
+- 3 [ZA3085003]
+- 4 [ZA3085004]
+- 5 [ZA3085005]
+- 6 [ZA3085006]
+- 7 [ZA3085007]
+

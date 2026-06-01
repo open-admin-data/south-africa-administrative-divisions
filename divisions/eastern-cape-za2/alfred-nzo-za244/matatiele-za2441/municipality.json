@@ -1,0 +1,56 @@
+{
+  "id": "ZA2441",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "EC441",
+    "en": "Matatiele",
+    "slug": "matatiele-za2441"
+  },
+  "code": {
+    "id": "ZA2441",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA244",
+    "level": 2,
+    "name": {
+      "local": "DC44",
+      "en": "Alfred Nzo",
+      "slug": "alfred-nzo-za244"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA2",
+      "level": 1,
+      "name": {
+        "local": "EC",
+        "en": "Eastern Cape",
+        "slug": "eastern-cape-za2"
+      }
+    },
+    {
+      "id": "ZA244",
+      "level": 2,
+      "name": {
+        "local": "DC44",
+        "en": "Alfred Nzo",
+        "slug": "alfred-nzo-za244"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 26
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-30.349",
+    "lon": "28.78"
+  },
+  "metadata": {},
+  "source": {}
+}

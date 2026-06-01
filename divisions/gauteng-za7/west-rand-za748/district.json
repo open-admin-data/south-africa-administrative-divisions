@@ -1,0 +1,48 @@
+{
+  "id": "ZA748",
+  "level": 2,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "DC48",
+    "en": "West Rand",
+    "slug": "west-rand-za748"
+  },
+  "code": {
+    "id": "ZA748",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA7",
+    "level": 1,
+    "name": {
+      "local": "GT",
+      "en": "Gauteng",
+      "slug": "gauteng-za7"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA7",
+      "level": 1,
+      "name": {
+        "local": "GT",
+        "en": "Gauteng",
+        "slug": "gauteng-za7"
+      }
+    }
+  ],
+  "children_count": {
+    "municipality": 3,
+    "ward": 102
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.223",
+    "lon": "27.513"
+  },
+  "metadata": {},
+  "source": {}
+}

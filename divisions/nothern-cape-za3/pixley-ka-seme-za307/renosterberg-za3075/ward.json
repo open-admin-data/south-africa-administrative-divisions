@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ZA3075001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3075001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3075",
+      "level": 3,
+      "name": {
+        "local": "NC075",
+        "en": "Renosterberg",
+        "slug": "renosterberg-za3075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3075",
+        "level": 3,
+        "name": {
+          "local": "NC075",
+          "en": "Renosterberg",
+          "slug": "renosterberg-za3075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.376",
+      "lon": "24.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3075002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3075002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3075",
+      "level": 3,
+      "name": {
+        "local": "NC075",
+        "en": "Renosterberg",
+        "slug": "renosterberg-za3075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3075",
+        "level": 3,
+        "name": {
+          "local": "NC075",
+          "en": "Renosterberg",
+          "slug": "renosterberg-za3075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.073",
+      "lon": "24.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3075003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3075003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3075",
+      "level": 3,
+      "name": {
+        "local": "NC075",
+        "en": "Renosterberg",
+        "slug": "renosterberg-za3075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3075",
+        "level": 3,
+        "name": {
+          "local": "NC075",
+          "en": "Renosterberg",
+          "slug": "renosterberg-za3075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.144",
+      "lon": "24.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3075004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3075004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3075",
+      "level": 3,
+      "name": {
+        "local": "NC075",
+        "en": "Renosterberg",
+        "slug": "renosterberg-za3075"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA307",
+        "level": 2,
+        "name": {
+          "local": "DC7",
+          "en": "Pixley ka Seme",
+          "slug": "pixley-ka-seme-za307"
+        }
+      },
+      {
+        "id": "ZA3075",
+        "level": 3,
+        "name": {
+          "local": "NC075",
+          "en": "Renosterberg",
+          "slug": "renosterberg-za3075"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-30.286",
+      "lon": "24.096"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

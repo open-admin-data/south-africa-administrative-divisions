@@ -1,0 +1,338 @@
+[
+  {
+    "id": "ZA4192",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS192",
+      "en": "Dihlabeng",
+      "slug": "dihlabeng-za4192"
+    },
+    "code": {
+      "id": "ZA4192",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA419",
+      "level": 2,
+      "name": {
+        "local": "DC19",
+        "en": "Thabo Mofutsanyane",
+        "slug": "thabo-mofutsanyane-za419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 20
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.371",
+      "lon": "28.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4194",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS194",
+      "en": "Maluti a Phofung",
+      "slug": "maluti-a-phofung-za4194"
+    },
+    "code": {
+      "id": "ZA4194",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA419",
+      "level": 2,
+      "name": {
+        "local": "DC19",
+        "en": "Thabo Mofutsanyane",
+        "slug": "thabo-mofutsanyane-za419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 35
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.374",
+      "lon": "29.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4196",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS196",
+      "en": "Mantsopa",
+      "slug": "mantsopa-za4196"
+    },
+    "code": {
+      "id": "ZA4196",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA419",
+      "level": 2,
+      "name": {
+        "local": "DC19",
+        "en": "Thabo Mofutsanyane",
+        "slug": "thabo-mofutsanyane-za419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.15",
+      "lon": "27.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4193",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS193",
+      "en": "Nketoana",
+      "slug": "nketoana-za4193"
+    },
+    "code": {
+      "id": "ZA4193",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA419",
+      "level": 2,
+      "name": {
+        "local": "DC19",
+        "en": "Thabo Mofutsanyane",
+        "slug": "thabo-mofutsanyane-za419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.865",
+      "lon": "28.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4195",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS195",
+      "en": "Phumelela",
+      "slug": "phumelela-za4195"
+    },
+    "code": {
+      "id": "ZA4195",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA419",
+      "level": 2,
+      "name": {
+        "local": "DC19",
+        "en": "Thabo Mofutsanyane",
+        "slug": "thabo-mofutsanyane-za419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.635",
+      "lon": "29.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4191",
+    "level": 3,
+    "level_name": {
+      "local": "Municipality",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "FS191",
+      "en": "Setsoto",
+      "slug": "setsoto-za4191"
+    },
+    "code": {
+      "id": "ZA4191",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA419",
+      "level": 2,
+      "name": {
+        "local": "DC19",
+        "en": "Thabo Mofutsanyane",
+        "slug": "thabo-mofutsanyane-za419"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA419",
+        "level": 2,
+        "name": {
+          "local": "DC19",
+          "en": "Thabo Mofutsanyane",
+          "slug": "thabo-mofutsanyane-za419"
+        }
+      }
+    ],
+    "children_count": {
+      "ward": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.57",
+      "lon": "27.552"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

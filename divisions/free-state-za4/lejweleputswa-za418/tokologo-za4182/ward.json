@@ -1,0 +1,254 @@
+[
+  {
+    "id": "ZA4182001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA4182001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4182",
+      "level": 3,
+      "name": {
+        "local": "FS182",
+        "en": "Tokologo",
+        "slug": "tokologo-za4182"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4182",
+        "level": 3,
+        "name": {
+          "local": "FS182",
+          "en": "Tokologo",
+          "slug": "tokologo-za4182"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.518",
+      "lon": "25.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4182002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA4182002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4182",
+      "level": 3,
+      "name": {
+        "local": "FS182",
+        "en": "Tokologo",
+        "slug": "tokologo-za4182"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4182",
+        "level": 3,
+        "name": {
+          "local": "FS182",
+          "en": "Tokologo",
+          "slug": "tokologo-za4182"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.541",
+      "lon": "25.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4182003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA4182003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4182",
+      "level": 3,
+      "name": {
+        "local": "FS182",
+        "en": "Tokologo",
+        "slug": "tokologo-za4182"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4182",
+        "level": 3,
+        "name": {
+          "local": "FS182",
+          "en": "Tokologo",
+          "slug": "tokologo-za4182"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.541",
+      "lon": "25.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA4182004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA4182004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA4182",
+      "level": 3,
+      "name": {
+        "local": "FS182",
+        "en": "Tokologo",
+        "slug": "tokologo-za4182"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA4",
+        "level": 1,
+        "name": {
+          "local": "FS",
+          "en": "Free State",
+          "slug": "free-state-za4"
+        }
+      },
+      {
+        "id": "ZA418",
+        "level": 2,
+        "name": {
+          "local": "DC18",
+          "en": "Lejweleputswa",
+          "slug": "lejweleputswa-za418"
+        }
+      },
+      {
+        "id": "ZA4182",
+        "level": 3,
+        "name": {
+          "local": "FS182",
+          "en": "Tokologo",
+          "slug": "tokologo-za4182"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.109",
+      "lon": "25.307"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

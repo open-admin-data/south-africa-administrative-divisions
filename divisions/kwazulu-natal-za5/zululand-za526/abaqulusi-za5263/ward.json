@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "ZA5263001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5263001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.553",
+      "lon": "31.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5263010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.781",
+      "lon": "30.824"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5263011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.781",
+      "lon": "30.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5263012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.988",
+      "lon": "30.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5263013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.842",
+      "lon": "30.873"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5263014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.083",
+      "lon": "30.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5263015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.085",
+      "lon": "30.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5263016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.013",
+      "lon": "30.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5263017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.022",
+      "lon": "30.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5263018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.994",
+      "lon": "30.738"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5263019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.964",
+      "lon": "30.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5263002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.753",
+      "lon": "31.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5263020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.973",
+      "lon": "30.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5263021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.04",
+      "lon": "30.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5263022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.802",
+      "lon": "30.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5263003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.766",
+      "lon": "31.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5263004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.927",
+      "lon": "31.234"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5263005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.835",
+      "lon": "31.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5263006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.691",
+      "lon": "31.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5263007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.688",
+      "lon": "30.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5263008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.717",
+      "lon": "30.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5263009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5263009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5263",
+      "level": 3,
+      "name": {
+        "local": "KZN263",
+        "en": "Abaqulusi",
+        "slug": "abaqulusi-za5263"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA526",
+        "level": 2,
+        "name": {
+          "local": "DC26",
+          "en": "Zululand",
+          "slug": "zululand-za526"
+        }
+      },
+      {
+        "id": "ZA5263",
+        "level": 3,
+        "name": {
+          "local": "KZN263",
+          "en": "Abaqulusi",
+          "slug": "abaqulusi-za5263"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.765",
+      "lon": "30.748"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

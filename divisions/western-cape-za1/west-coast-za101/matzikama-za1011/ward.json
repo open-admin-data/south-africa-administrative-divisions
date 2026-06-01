@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ZA1011001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA1011001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1011",
+      "level": 3,
+      "name": {
+        "local": "WC011",
+        "en": "Matzikama",
+        "slug": "matzikama-za1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA101",
+        "level": 2,
+        "name": {
+          "local": "DC1",
+          "en": "West Coast",
+          "slug": "west-coast-za101"
+        }
+      },
+      {
+        "id": "ZA1011",
+        "level": 3,
+        "name": {
+          "local": "WC011",
+          "en": "Matzikama",
+          "slug": "matzikama-za1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.602",
+      "lon": "18.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1011002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA1011002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1011",
+      "level": 3,
+      "name": {
+        "local": "WC011",
+        "en": "Matzikama",
+        "slug": "matzikama-za1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA101",
+        "level": 2,
+        "name": {
+          "local": "DC1",
+          "en": "West Coast",
+          "slug": "west-coast-za101"
+        }
+      },
+      {
+        "id": "ZA1011",
+        "level": 3,
+        "name": {
+          "local": "WC011",
+          "en": "Matzikama",
+          "slug": "matzikama-za1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.71",
+      "lon": "18.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1011003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA1011003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1011",
+      "level": 3,
+      "name": {
+        "local": "WC011",
+        "en": "Matzikama",
+        "slug": "matzikama-za1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA101",
+        "level": 2,
+        "name": {
+          "local": "DC1",
+          "en": "West Coast",
+          "slug": "west-coast-za101"
+        }
+      },
+      {
+        "id": "ZA1011",
+        "level": 3,
+        "name": {
+          "local": "WC011",
+          "en": "Matzikama",
+          "slug": "matzikama-za1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.561",
+      "lon": "18.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1011004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA1011004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1011",
+      "level": 3,
+      "name": {
+        "local": "WC011",
+        "en": "Matzikama",
+        "slug": "matzikama-za1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA101",
+        "level": 2,
+        "name": {
+          "local": "DC1",
+          "en": "West Coast",
+          "slug": "west-coast-za101"
+        }
+      },
+      {
+        "id": "ZA1011",
+        "level": 3,
+        "name": {
+          "local": "WC011",
+          "en": "Matzikama",
+          "slug": "matzikama-za1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.659",
+      "lon": "18.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1011005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA1011005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1011",
+      "level": 3,
+      "name": {
+        "local": "WC011",
+        "en": "Matzikama",
+        "slug": "matzikama-za1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA101",
+        "level": 2,
+        "name": {
+          "local": "DC1",
+          "en": "West Coast",
+          "slug": "west-coast-za101"
+        }
+      },
+      {
+        "id": "ZA1011",
+        "level": 3,
+        "name": {
+          "local": "WC011",
+          "en": "Matzikama",
+          "slug": "matzikama-za1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.83",
+      "lon": "18.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1011006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA1011006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1011",
+      "level": 3,
+      "name": {
+        "local": "WC011",
+        "en": "Matzikama",
+        "slug": "matzikama-za1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA101",
+        "level": 2,
+        "name": {
+          "local": "DC1",
+          "en": "West Coast",
+          "slug": "west-coast-za101"
+        }
+      },
+      {
+        "id": "ZA1011",
+        "level": 3,
+        "name": {
+          "local": "WC011",
+          "en": "Matzikama",
+          "slug": "matzikama-za1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.838",
+      "lon": "18.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1011007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA1011007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1011",
+      "level": 3,
+      "name": {
+        "local": "WC011",
+        "en": "Matzikama",
+        "slug": "matzikama-za1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA101",
+        "level": 2,
+        "name": {
+          "local": "DC1",
+          "en": "West Coast",
+          "slug": "west-coast-za101"
+        }
+      },
+      {
+        "id": "ZA1011",
+        "level": 3,
+        "name": {
+          "local": "WC011",
+          "en": "Matzikama",
+          "slug": "matzikama-za1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.557",
+      "lon": "18.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA1011008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA1011008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA1011",
+      "level": 3,
+      "name": {
+        "local": "WC011",
+        "en": "Matzikama",
+        "slug": "matzikama-za1011"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA1",
+        "level": 1,
+        "name": {
+          "local": "WC",
+          "en": "Western Cape",
+          "slug": "western-cape-za1"
+        }
+      },
+      {
+        "id": "ZA101",
+        "level": 2,
+        "name": {
+          "local": "DC1",
+          "en": "West Coast",
+          "slug": "west-coast-za101"
+        }
+      },
+      {
+        "id": "ZA1011",
+        "level": 3,
+        "name": {
+          "local": "WC011",
+          "en": "Matzikama",
+          "slug": "matzikama-za1011"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.088",
+      "lon": "18.373"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

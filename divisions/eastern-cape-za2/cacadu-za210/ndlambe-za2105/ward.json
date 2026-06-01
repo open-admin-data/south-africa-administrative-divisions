@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ZA2105001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2105001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.695",
+      "lon": "26.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2105010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.604",
+      "lon": "26.887"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2105002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.622",
+      "lon": "26.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2105003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.644",
+      "lon": "26.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2105004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.589",
+      "lon": "26.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2105005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.512",
+      "lon": "26.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2105006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.47",
+      "lon": "26.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2105007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.565",
+      "lon": "26.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2105008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.576",
+      "lon": "26.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2105009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2105009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2105",
+      "level": 3,
+      "name": {
+        "local": "EC105",
+        "en": "Ndlambe",
+        "slug": "ndlambe-za2105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA210",
+        "level": 2,
+        "name": {
+          "local": "DC10",
+          "en": "Cacadu",
+          "slug": "cacadu-za210"
+        }
+      },
+      {
+        "id": "ZA2105",
+        "level": 3,
+        "name": {
+          "local": "EC105",
+          "en": "Ndlambe",
+          "slug": "ndlambe-za2105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.583",
+      "lon": "26.891"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

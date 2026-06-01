@@ -1,0 +1,31 @@
+{
+  "id": "ZA6",
+  "level": 1,
+  "level_name": {
+    "local": "Province",
+    "en": "Province"
+  },
+  "name": {
+    "local": "NW",
+    "en": "North West",
+    "slug": "north-west-za6"
+  },
+  "code": {
+    "id": "ZA6",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 4,
+    "ward": 407,
+    "municipality": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-26.371",
+    "lon": "25.237"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,3782 @@
+[
+  {
+    "id": "ZA2930001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2930001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-34.01",
+      "lon": "25.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2930010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.922",
+      "lon": "25.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2930011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.918",
+      "lon": "25.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2930012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.922",
+      "lon": "25.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2930013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.908",
+      "lon": "25.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2930014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.905",
+      "lon": "25.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2930015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.923",
+      "lon": "25.604"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2930016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.87",
+      "lon": "25.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2930017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.894",
+      "lon": "25.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2930018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.89",
+      "lon": "25.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2930019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.883",
+      "lon": "25.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2930002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.989",
+      "lon": "25.648"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2930020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.882",
+      "lon": "25.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA2930021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.877",
+      "lon": "25.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA2930022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.873",
+      "lon": "25.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA2930023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.808",
+      "lon": "25.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA2930024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.868",
+      "lon": "25.589"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA2930025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.887",
+      "lon": "25.566"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA2930026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.867",
+      "lon": "25.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA2930027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.857",
+      "lon": "25.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA2930028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.862",
+      "lon": "25.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA2930029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.854",
+      "lon": "25.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2930003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.982",
+      "lon": "25.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA2930030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.83",
+      "lon": "25.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA2930031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.881",
+      "lon": "25.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA2930032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.896",
+      "lon": "25.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA2930033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.867",
+      "lon": "25.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA2930034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.87",
+      "lon": "25.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA2930035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.875",
+      "lon": "25.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA2930036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.843",
+      "lon": "25.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA2930037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.857",
+      "lon": "25.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA2930038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.873",
+      "lon": "25.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA2930039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.951",
+      "lon": "25.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2930004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.997",
+      "lon": "25.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930040",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "40",
+      "en": "40",
+      "slug": "40"
+    },
+    "code": {
+      "id": "ZA2930040",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.913",
+      "lon": "25.325"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930041",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "41",
+      "en": "41",
+      "slug": "41"
+    },
+    "code": {
+      "id": "ZA2930041",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.823",
+      "lon": "25.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930042",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "42",
+      "en": "42",
+      "slug": "42"
+    },
+    "code": {
+      "id": "ZA2930042",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.833",
+      "lon": "25.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930043",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "43",
+      "en": "43",
+      "slug": "43"
+    },
+    "code": {
+      "id": "ZA2930043",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.823",
+      "lon": "25.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930044",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "44",
+      "en": "44",
+      "slug": "44"
+    },
+    "code": {
+      "id": "ZA2930044",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.814",
+      "lon": "25.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930045",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "45",
+      "en": "45",
+      "slug": "45"
+    },
+    "code": {
+      "id": "ZA2930045",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.768",
+      "lon": "25.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930046",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "46",
+      "en": "46",
+      "slug": "46"
+    },
+    "code": {
+      "id": "ZA2930046",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.796",
+      "lon": "25.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930047",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "47",
+      "en": "47",
+      "slug": "47"
+    },
+    "code": {
+      "id": "ZA2930047",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.798",
+      "lon": "25.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930048",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "48",
+      "en": "48",
+      "slug": "48"
+    },
+    "code": {
+      "id": "ZA2930048",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.766",
+      "lon": "25.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930049",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "49",
+      "en": "49",
+      "slug": "49"
+    },
+    "code": {
+      "id": "ZA2930049",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.738",
+      "lon": "25.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2930005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.956",
+      "lon": "25.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930050",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "50",
+      "en": "50",
+      "slug": "50"
+    },
+    "code": {
+      "id": "ZA2930050",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.743",
+      "lon": "25.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930051",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "51",
+      "en": "51",
+      "slug": "51"
+    },
+    "code": {
+      "id": "ZA2930051",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.724",
+      "lon": "25.441"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930052",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "52",
+      "en": "52",
+      "slug": "52"
+    },
+    "code": {
+      "id": "ZA2930052",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.792",
+      "lon": "25.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930053",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "53",
+      "en": "53",
+      "slug": "53"
+    },
+    "code": {
+      "id": "ZA2930053",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.681",
+      "lon": "25.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930054",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "54",
+      "en": "54",
+      "slug": "54"
+    },
+    "code": {
+      "id": "ZA2930054",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.781",
+      "lon": "25.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930055",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "55",
+      "en": "55",
+      "slug": "55"
+    },
+    "code": {
+      "id": "ZA2930055",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.79",
+      "lon": "25.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930056",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "56",
+      "en": "56",
+      "slug": "56"
+    },
+    "code": {
+      "id": "ZA2930056",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.798",
+      "lon": "25.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930057",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "57",
+      "en": "57",
+      "slug": "57"
+    },
+    "code": {
+      "id": "ZA2930057",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.806",
+      "lon": "25.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930058",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "58",
+      "en": "58",
+      "slug": "58"
+    },
+    "code": {
+      "id": "ZA2930058",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.811",
+      "lon": "25.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930059",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "59",
+      "en": "59",
+      "slug": "59"
+    },
+    "code": {
+      "id": "ZA2930059",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.825",
+      "lon": "25.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2930006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.97",
+      "lon": "25.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930060",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "60",
+      "en": "60",
+      "slug": "60"
+    },
+    "code": {
+      "id": "ZA2930060",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.821",
+      "lon": "25.646"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2930007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.946",
+      "lon": "25.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2930008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.967",
+      "lon": "25.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2930009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2930009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2930",
+      "level": 3,
+      "name": {
+        "local": "NMA",
+        "en": "Nelson Mandela Bay",
+        "slug": "nelson-mandela-bay-za2930"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA293",
+        "level": 2,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za293"
+        }
+      },
+      {
+        "id": "ZA2930",
+        "level": 3,
+        "name": {
+          "local": "NMA",
+          "en": "Nelson Mandela Bay",
+          "slug": "nelson-mandela-bay-za2930"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-33.945",
+      "lon": "25.521"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ZA2137001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA2137001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.981",
+      "lon": "28.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA2137010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.665",
+      "lon": "28.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA2137011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.606",
+      "lon": "27.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA2137012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.609",
+      "lon": "27.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA2137013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.556",
+      "lon": "28.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA2137014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.7",
+      "lon": "28.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA2137015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.613",
+      "lon": "28.131"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA2137016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.775",
+      "lon": "28.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA2137017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.678",
+      "lon": "28.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA2137018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.604",
+      "lon": "28.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA2137019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.505",
+      "lon": "28.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA2137002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.922",
+      "lon": "28.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA2137020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.472",
+      "lon": "28.159"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA2137003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.902",
+      "lon": "28.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA2137004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.816",
+      "lon": "28.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA2137005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.765",
+      "lon": "28.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA2137006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.818",
+      "lon": "28.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA2137007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.77",
+      "lon": "27.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA2137008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.707",
+      "lon": "27.899"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA2137009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA2137009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA2137",
+      "level": 3,
+      "name": {
+        "local": "EC137",
+        "en": "Engcobo",
+        "slug": "engcobo-za2137"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA2",
+        "level": 1,
+        "name": {
+          "local": "EC",
+          "en": "Eastern Cape",
+          "slug": "eastern-cape-za2"
+        }
+      },
+      {
+        "id": "ZA213",
+        "level": 2,
+        "name": {
+          "local": "DC13",
+          "en": "Chris Hani",
+          "slug": "chris-hani-za213"
+        }
+      },
+      {
+        "id": "ZA2137",
+        "level": 3,
+        "name": {
+          "local": "EC137",
+          "en": "Engcobo",
+          "slug": "engcobo-za2137"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-31.72",
+      "lon": "28.025"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

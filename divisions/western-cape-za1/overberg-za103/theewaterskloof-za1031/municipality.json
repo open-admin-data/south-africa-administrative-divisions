@@ -1,0 +1,56 @@
+{
+  "id": "ZA1031",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "WC031",
+    "en": "Theewaterskloof",
+    "slug": "theewaterskloof-za1031"
+  },
+  "code": {
+    "id": "ZA1031",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA103",
+    "level": 2,
+    "name": {
+      "local": "DC3",
+      "en": "Overberg",
+      "slug": "overberg-za103"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA1",
+      "level": 1,
+      "name": {
+        "local": "WC",
+        "en": "Western Cape",
+        "slug": "western-cape-za1"
+      }
+    },
+    {
+      "id": "ZA103",
+      "level": 2,
+      "name": {
+        "local": "DC3",
+        "en": "Overberg",
+        "slug": "overberg-za103"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-34.154",
+    "lon": "19.48"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,2459 @@
+[
+  {
+    "id": "ZA7481001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA7481001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.19",
+      "lon": "27.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA7481010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.159",
+      "lon": "27.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA7481011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.17",
+      "lon": "27.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA7481012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.158",
+      "lon": "27.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA7481013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.149",
+      "lon": "27.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA7481014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.128",
+      "lon": "27.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA7481015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.141",
+      "lon": "27.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA7481016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.129",
+      "lon": "27.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA7481017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.083",
+      "lon": "27.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA7481018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.112",
+      "lon": "27.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA7481019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.15",
+      "lon": "27.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA7481002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.202",
+      "lon": "27.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA7481020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.099",
+      "lon": "27.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA7481021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.098",
+      "lon": "27.817"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA7481022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.087",
+      "lon": "27.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA7481023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.029",
+      "lon": "27.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA7481024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.077",
+      "lon": "27.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA7481025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.069",
+      "lon": "27.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA7481026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.104",
+      "lon": "27.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA7481027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.063",
+      "lon": "27.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481028",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "28",
+      "en": "28",
+      "slug": "28"
+    },
+    "code": {
+      "id": "ZA7481028",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.073",
+      "lon": "27.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481029",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "29",
+      "en": "29",
+      "slug": "29"
+    },
+    "code": {
+      "id": "ZA7481029",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.072",
+      "lon": "27.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA7481003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.162",
+      "lon": "27.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481030",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "30",
+      "en": "30",
+      "slug": "30"
+    },
+    "code": {
+      "id": "ZA7481030",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.055",
+      "lon": "27.673"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481031",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "31",
+      "en": "31",
+      "slug": "31"
+    },
+    "code": {
+      "id": "ZA7481031",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.037",
+      "lon": "27.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481032",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "32",
+      "en": "32",
+      "slug": "32"
+    },
+    "code": {
+      "id": "ZA7481032",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.911",
+      "lon": "27.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481033",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "33",
+      "en": "33",
+      "slug": "33"
+    },
+    "code": {
+      "id": "ZA7481033",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.928",
+      "lon": "27.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481034",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "34",
+      "en": "34",
+      "slug": "34"
+    },
+    "code": {
+      "id": "ZA7481034",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.194",
+      "lon": "27.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481035",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "35",
+      "en": "35",
+      "slug": "35"
+    },
+    "code": {
+      "id": "ZA7481035",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.199",
+      "lon": "27.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481036",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "36",
+      "en": "36",
+      "slug": "36"
+    },
+    "code": {
+      "id": "ZA7481036",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.177",
+      "lon": "27.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481037",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "37",
+      "en": "37",
+      "slug": "37"
+    },
+    "code": {
+      "id": "ZA7481037",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.102",
+      "lon": "27.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481038",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "38",
+      "en": "38",
+      "slug": "38"
+    },
+    "code": {
+      "id": "ZA7481038",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.091",
+      "lon": "27.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481039",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "39",
+      "en": "39",
+      "slug": "39"
+    },
+    "code": {
+      "id": "ZA7481039",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-25.967",
+      "lon": "27.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA7481004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.175",
+      "lon": "27.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA7481005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.177",
+      "lon": "27.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA7481006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.153",
+      "lon": "27.758"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA7481007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.169",
+      "lon": "27.792"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA7481008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.163",
+      "lon": "27.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA7481009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA7481009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA7481",
+      "level": 3,
+      "name": {
+        "local": "GT481",
+        "en": "Mogale City",
+        "slug": "mogale-city-za7481"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA7",
+        "level": 1,
+        "name": {
+          "local": "GT",
+          "en": "Gauteng",
+          "slug": "gauteng-za7"
+        }
+      },
+      {
+        "id": "ZA748",
+        "level": 2,
+        "name": {
+          "local": "DC48",
+          "en": "West Rand",
+          "slug": "west-rand-za748"
+        }
+      },
+      {
+        "id": "ZA7481",
+        "level": 3,
+        "name": {
+          "local": "GT481",
+          "en": "Mogale City",
+          "slug": "mogale-city-za7481"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.149",
+      "lon": "27.806"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

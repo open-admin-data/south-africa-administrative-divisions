@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "ZA5284001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA5284001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.826",
+      "lon": "31.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA5284010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.836",
+      "lon": "31.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA5284011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.888",
+      "lon": "31.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA5284012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.889",
+      "lon": "31.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA5284013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.891",
+      "lon": "31.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA5284014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.874",
+      "lon": "31.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA5284015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.964",
+      "lon": "31.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA5284016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.938",
+      "lon": "31.548"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284017",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "17",
+      "en": "17",
+      "slug": "17"
+    },
+    "code": {
+      "id": "ZA5284017",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.96",
+      "lon": "31.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284018",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "18",
+      "en": "18",
+      "slug": "18"
+    },
+    "code": {
+      "id": "ZA5284018",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.016",
+      "lon": "31.582"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284019",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "19",
+      "en": "19",
+      "slug": "19"
+    },
+    "code": {
+      "id": "ZA5284019",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.965",
+      "lon": "31.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA5284002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.905",
+      "lon": "31.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284020",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "20",
+      "en": "20",
+      "slug": "20"
+    },
+    "code": {
+      "id": "ZA5284020",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.921",
+      "lon": "31.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284021",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "21",
+      "en": "21",
+      "slug": "21"
+    },
+    "code": {
+      "id": "ZA5284021",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.893",
+      "lon": "31.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284022",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "22",
+      "en": "22",
+      "slug": "22"
+    },
+    "code": {
+      "id": "ZA5284022",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.854",
+      "lon": "31.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284023",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "23",
+      "en": "23",
+      "slug": "23"
+    },
+    "code": {
+      "id": "ZA5284023",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.805",
+      "lon": "31.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284024",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "24",
+      "en": "24",
+      "slug": "24"
+    },
+    "code": {
+      "id": "ZA5284024",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.777",
+      "lon": "31.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284025",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "25",
+      "en": "25",
+      "slug": "25"
+    },
+    "code": {
+      "id": "ZA5284025",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.736",
+      "lon": "31.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284026",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "26",
+      "en": "26",
+      "slug": "26"
+    },
+    "code": {
+      "id": "ZA5284026",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.811",
+      "lon": "31.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284027",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "27",
+      "en": "27",
+      "slug": "27"
+    },
+    "code": {
+      "id": "ZA5284027",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.764",
+      "lon": "31.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA5284003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.97",
+      "lon": "31.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA5284004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.929",
+      "lon": "31.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA5284005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.039",
+      "lon": "31.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA5284006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-29.063",
+      "lon": "31.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA5284007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.905",
+      "lon": "31.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA5284008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.825",
+      "lon": "31.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA5284009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA5284009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA5284",
+      "level": 3,
+      "name": {
+        "local": "KZN284",
+        "en": "uMlalazi",
+        "slug": "umlalazi-za5284"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA5",
+        "level": 1,
+        "name": {
+          "local": "KZN",
+          "en": "KwaZulu-Natal",
+          "slug": "kwazulu-natal-za5"
+        }
+      },
+      {
+        "id": "ZA528",
+        "level": 2,
+        "name": {
+          "local": "DC28",
+          "en": "Uthungulu",
+          "slug": "uthungulu-za528"
+        }
+      },
+      {
+        "id": "ZA5284",
+        "level": 3,
+        "name": {
+          "local": "KZN284",
+          "en": "uMlalazi",
+          "slug": "umlalazi-za5284"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.809",
+      "lon": "31.449"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

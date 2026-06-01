@@ -1,0 +1,56 @@
+{
+  "id": "ZA5242",
+  "level": 3,
+  "level_name": {
+    "local": "Municipality",
+    "en": "Municipality"
+  },
+  "name": {
+    "local": "KZN242",
+    "en": "Nqutu",
+    "slug": "nqutu-za5242"
+  },
+  "code": {
+    "id": "ZA5242",
+    "iso": null
+  },
+  "parent": {
+    "id": "ZA524",
+    "level": 2,
+    "name": {
+      "local": "DC24",
+      "en": "Umzinyathi",
+      "slug": "umzinyathi-za524"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "ZA5",
+      "level": 1,
+      "name": {
+        "local": "KZN",
+        "en": "KwaZulu-Natal",
+        "slug": "kwazulu-natal-za5"
+      }
+    },
+    {
+      "id": "ZA524",
+      "level": 2,
+      "name": {
+        "local": "DC24",
+        "en": "Umzinyathi",
+        "slug": "umzinyathi-za524"
+      }
+    }
+  ],
+  "children_count": {
+    "ward": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-28.298",
+    "lon": "30.742"
+  },
+  "metadata": {},
+  "source": {}
+}

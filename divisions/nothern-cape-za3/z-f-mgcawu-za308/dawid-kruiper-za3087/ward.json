@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ZA3087001",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "1",
+      "en": "1",
+      "slug": "1"
+    },
+    "code": {
+      "id": "ZA3087001",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.48",
+      "lon": "21.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087010",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "10",
+      "en": "10",
+      "slug": "10"
+    },
+    "code": {
+      "id": "ZA3087010",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.452",
+      "lon": "21.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087011",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "11",
+      "en": "11",
+      "slug": "11"
+    },
+    "code": {
+      "id": "ZA3087011",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-27.687",
+      "lon": "20.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087012",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "12",
+      "en": "12",
+      "slug": "12"
+    },
+    "code": {
+      "id": "ZA3087012",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.585",
+      "lon": "21.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087013",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "13",
+      "en": "13",
+      "slug": "13"
+    },
+    "code": {
+      "id": "ZA3087013",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.381",
+      "lon": "21.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087014",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "14",
+      "en": "14",
+      "slug": "14"
+    },
+    "code": {
+      "id": "ZA3087014",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.501",
+      "lon": "21.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087015",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "15",
+      "en": "15",
+      "slug": "15"
+    },
+    "code": {
+      "id": "ZA3087015",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.448",
+      "lon": "21.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087016",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "16",
+      "en": "16",
+      "slug": "16"
+    },
+    "code": {
+      "id": "ZA3087016",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-26.077",
+      "lon": "20.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087002",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "2",
+      "en": "2",
+      "slug": "2"
+    },
+    "code": {
+      "id": "ZA3087002",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.461",
+      "lon": "21.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087003",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "3",
+      "en": "3",
+      "slug": "3"
+    },
+    "code": {
+      "id": "ZA3087003",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.467",
+      "lon": "21.211"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087004",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "4",
+      "en": "4",
+      "slug": "4"
+    },
+    "code": {
+      "id": "ZA3087004",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.459",
+      "lon": "21.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087005",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "5",
+      "en": "5",
+      "slug": "5"
+    },
+    "code": {
+      "id": "ZA3087005",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.481",
+      "lon": "21.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087006",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "6",
+      "en": "6",
+      "slug": "6"
+    },
+    "code": {
+      "id": "ZA3087006",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.434",
+      "lon": "21.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087007",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "7",
+      "en": "7",
+      "slug": "7"
+    },
+    "code": {
+      "id": "ZA3087007",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.453",
+      "lon": "21.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087008",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "8",
+      "en": "8",
+      "slug": "8"
+    },
+    "code": {
+      "id": "ZA3087008",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.437",
+      "lon": "21.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "ZA3087009",
+    "level": 4,
+    "level_name": {
+      "local": "Ward",
+      "en": "Ward"
+    },
+    "name": {
+      "local": "9",
+      "en": "9",
+      "slug": "9"
+    },
+    "code": {
+      "id": "ZA3087009",
+      "iso": null
+    },
+    "parent": {
+      "id": "ZA3087",
+      "level": 3,
+      "name": {
+        "local": "NC087",
+        "en": "Dawid Kruiper",
+        "slug": "dawid-kruiper-za3087"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "ZA3",
+        "level": 1,
+        "name": {
+          "local": "NC",
+          "en": "Nothern Cape",
+          "slug": "nothern-cape-za3"
+        }
+      },
+      {
+        "id": "ZA308",
+        "level": 2,
+        "name": {
+          "local": "DC8",
+          "en": "Z F Mgcawu",
+          "slug": "z-f-mgcawu-za308"
+        }
+      },
+      {
+        "id": "ZA3087",
+        "level": 3,
+        "name": {
+          "local": "NC087",
+          "en": "Dawid Kruiper",
+          "slug": "dawid-kruiper-za3087"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-28.37",
+      "lon": "21.57"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
